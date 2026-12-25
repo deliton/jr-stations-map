@@ -60,32 +60,21 @@ object Motion {
 
     fun <T> draw(): FiniteAnimationSpec<T> = timed(seconds = DRAW_SECONDS, easing = easeInOut)
 
-    fun <T> respecting(
-        reduceMotion: Boolean,
-        animation: FiniteAnimationSpec<T>,
-    ): FiniteAnimationSpec<T> = if (reduceMotion) fade() else animation
+    fun <T> respecting(reduceMotion: Boolean, animation: FiniteAnimationSpec<T>): FiniteAnimationSpec<T> =
+        if (reduceMotion) fade() else animation
 
     fun staggerMillis(order: Int): Long = (maxOf(0, order) * STAGGER_SECONDS * 1000).toLong()
 
-    fun <T> bouncing(
-        seconds: Double,
-        bounce: Double,
-    ): SpringSpec<T> =
-        spring(
-            dampingRatio = (1 - bounce).toFloat(),
-            stiffness = (2 * PI / seconds).pow(2).toFloat(),
-        )
+    fun <T> bouncing(seconds: Double, bounce: Double): SpringSpec<T> = spring(
+        dampingRatio = (1 - bounce).toFloat(),
+        stiffness = (2 * PI / seconds).pow(2).toFloat()
+    )
 
-    fun <T> timed(
-        seconds: Double,
-        easing: Easing,
-    ): FiniteAnimationSpec<T> = tween(durationMillis = (seconds * 1000).toInt(), easing = easing)
+    fun <T> timed(seconds: Double, easing: Easing): FiniteAnimationSpec<T> =
+        tween(durationMillis = (seconds * 1000).toInt(), easing = easing)
 }
 
-class ScreenTransition(
-    val enter: EnterTransition,
-    val exit: ExitTransition,
-)
+class ScreenTransition(val enter: EnterTransition, val exit: ExitTransition)
 
 object Transitions {
     @Composable
@@ -93,7 +82,7 @@ object Transitions {
         val lift = with(LocalDensity.current) { 16.dp.roundToPx() }
         return ScreenTransition(
             enter = fadeIn(Motion.screen()) + slideInVertically(Motion.screen()) { lift },
-            exit = fadeOut(Motion.screen()),
+            exit = fadeOut(Motion.screen())
         )
     }
 
@@ -101,15 +90,14 @@ object Transitions {
         if (!animation) return ScreenTransition(fadeIn(Motion.fade()), fadeOut(Motion.fade()))
         return ScreenTransition(
             enter = fadeIn(Motion.screen()) + slideInVertically(Motion.screen()) { it },
-            exit = fadeOut(Motion.screen()) + slideOutVertically(Motion.screen()) { it },
+            exit = fadeOut(Motion.screen()) + slideOutVertically(Motion.screen()) { it }
         )
     }
 
-    fun settle(): ScreenTransition =
-        ScreenTransition(
-            enter = fadeIn(Motion.fade()) + scaleIn(Motion.fade(), initialScale = 0.96f),
-            exit = fadeOut(Motion.fade()) + scaleOut(Motion.fade(), targetScale = 0.96f),
-        )
+    fun settle(): ScreenTransition = ScreenTransition(
+        enter = fadeIn(Motion.fade()) + scaleIn(Motion.fade(), initialScale = 0.96f),
+        exit = fadeOut(Motion.fade()) + scaleOut(Motion.fade(), targetScale = 0.96f)
+    )
 }
 
 val LocalReduceMotion = compositionLocalOf<Boolean?> { null }

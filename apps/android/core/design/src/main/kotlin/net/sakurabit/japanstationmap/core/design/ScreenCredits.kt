@@ -4,24 +4,14 @@ import net.sakurabit.japanstationmap.core.data.Photo
 import net.sakurabit.japanstationmap.core.data.PlaceSummary
 import net.sakurabit.japanstationmap.core.data.TextSource
 
-data class CreditLink(
-    val text: String,
-    val url: String? = null,
-)
+data class CreditLink(val text: String, val url: String? = null)
 
-data class CreditLine(
-    val id: String,
-    val kind: Kind,
-    val name: CreditLink,
-    val license: CreditLink,
-) {
-    enum class Kind(
-        val identifier: String,
-    ) {
+data class CreditLine(val id: String, val kind: Kind, val name: CreditLink, val license: CreditLink) {
+    enum class Kind(val identifier: String) {
         Photo("photo"),
         Text("text"),
         OpenStreetMap("openStreetMap"),
-        LineShapes("lineShapes"),
+        LineShapes("lineShapes")
     }
 
     companion object {
@@ -30,7 +20,7 @@ data class CreditLine(
                 id = "openStreetMap",
                 kind = Kind.OpenStreetMap,
                 name = CreditLink("© OpenStreetMap contributors", ScreenCredits.OPEN_STREET_MAP_COPYRIGHT),
-                license = CreditLink("ODbL", ScreenCredits.OPEN_DATABASE_LICENSE),
+                license = CreditLink("ODbL", ScreenCredits.OPEN_DATABASE_LICENSE)
             )
 
         val lineShapes =
@@ -38,24 +28,22 @@ data class CreditLine(
                 id = "lineShapes",
                 kind = Kind.LineShapes,
                 name = CreditLink("国土数値情報（鉄道データ）"),
-                license = CreditLink(unbroken("CC BY 4.0"), ScreenCredits.LINE_SHAPES_LICENSE),
+                license = CreditLink(unbroken("CC BY 4.0"), ScreenCredits.LINE_SHAPES_LICENSE)
             )
 
-        fun of(photo: Photo): CreditLine =
-            CreditLine(
-                id = "photo." + ScreenCredits.key(photo),
-                kind = Kind.Photo,
-                name = CreditLink(photo.author),
-                license = CreditLink(unbroken(photo.license), photo.sourceUrl),
-            )
+        fun of(photo: Photo): CreditLine = CreditLine(
+            id = "photo." + ScreenCredits.key(photo),
+            kind = Kind.Photo,
+            name = CreditLink(photo.author),
+            license = CreditLink(unbroken(photo.license), photo.sourceUrl)
+        )
 
-        fun of(source: TextSource): CreditLine =
-            CreditLine(
-                id = "text." + (source.url ?: source.title),
-                kind = Kind.Text,
-                name = CreditLink(source.title, source.url),
-                license = CreditLink(unbroken(source.license), source.licenseUrl),
-            )
+        fun of(source: TextSource): CreditLine = CreditLine(
+            id = "text." + (source.url ?: source.title),
+            kind = Kind.Text,
+            name = CreditLink(source.title, source.url),
+            license = CreditLink(unbroken(source.license), source.licenseUrl)
+        )
 
         fun unbroken(text: String): String = text.replace(" ", "\u00A0").replace("-", "-\u2060")
     }
@@ -65,7 +53,7 @@ data class ScreenCredits(
     val photos: List<Photo>,
     val sources: List<TextSource>,
     val openStreetMap: Boolean,
-    val lineShapes: Boolean,
+    val lineShapes: Boolean
 ) {
     val isEmpty: Boolean get() = photos.isEmpty() && sources.isEmpty() && !openStreetMap && !lineShapes
 
@@ -75,7 +63,7 @@ data class ScreenCredits(
                 sources.map { CreditLine.of(it) } +
                 listOfNotNull(
                     CreditLine.openStreetMap.takeIf { openStreetMap },
-                    CreditLine.lineShapes.takeIf { lineShapes },
+                    CreditLine.lineShapes.takeIf { lineShapes }
                 )
 
     companion object {
@@ -89,14 +77,13 @@ data class ScreenCredits(
             sources: List<TextSource> = emptyList(),
             places: List<PlaceSummary> = emptyList(),
             openStreetMap: Boolean = false,
-            lineShapes: Boolean = false,
-        ): ScreenCredits =
-            ScreenCredits(
-                photos = (photos + places.mapNotNull { it.photo }).distinctBy(::key),
-                sources = sources.distinctBy { it.url ?: it.title },
-                openStreetMap = openStreetMap || places.any { it.id.startsWith(OPEN_STREET_MAP_PREFIX) },
-                lineShapes = lineShapes,
-            )
+            lineShapes: Boolean = false
+        ): ScreenCredits = ScreenCredits(
+            photos = (photos + places.mapNotNull { it.photo }).distinctBy(::key),
+            sources = sources.distinctBy { it.url ?: it.title },
+            openStreetMap = openStreetMap || places.any { it.id.startsWith(OPEN_STREET_MAP_PREFIX) },
+            lineShapes = lineShapes
+        )
 
         fun key(photo: Photo): String = listOf(photo.author, photo.license, photo.sourceUrl ?: "").joinToString("|")
     }

@@ -23,17 +23,12 @@ private const val METRIC_ROOM = 213
 private val shrinking = TextFit(maxLines = 1, minScale = 0.6f)
 
 @Composable
-private fun <T> PreviewGrid(
-    items: List<T>,
-    columns: Int,
-    gap: Dp,
-    cell: @Composable RowScope.(T) -> Unit,
-) {
+private fun <T> PreviewGrid(items: List<T>, columns: Int, gap: Dp, cell: @Composable RowScope.(T) -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(gap)) {
         for (row in items.chunked(columns)) {
             Row(
                 horizontalArrangement = Arrangement.spacedBy(Space.pt8),
-                verticalAlignment = Alignment.CenterVertically,
+                verticalAlignment = Alignment.CenterVertically
             ) {
                 for (item in row) cell(item)
                 repeat(columns - row.size) { Spacer(Modifier.weight(1f)) }
@@ -49,14 +44,14 @@ internal fun ColorTokensPreview() {
         Row(
             modifier = Modifier.weight(1f),
             horizontalArrangement = Arrangement.spacedBy(Space.pt6),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             val shape = ContinuousShape(Radius.pt6)
             Box(
                 Modifier
                     .size(24.dp)
                     .background(color.color, shape)
-                    .innerBorder(1.dp, JRColor.Divider.color, shape),
+                    .innerBorder(1.dp, JRColor.Divider.color, shape)
             )
             JRText(color.token, JRTextStyle.SmallLabel, JRColor.TextLabel.color, fit = shrinking)
         }
@@ -72,14 +67,14 @@ internal fun TypeScalePreview() {
                     text = style.token,
                     style = JRTextStyle.SmallLabel,
                     color = JRColor.TextSecondary.color,
-                    modifier = Modifier.width(96.dp).alignByBaseline(),
+                    modifier = Modifier.width(96.dp).alignByBaseline()
                 )
                 JRText(
                     text = if (style.face.isJapanese) "京都駅" else "Kyoto",
                     style = style,
                     color = JRColor.Ink.color,
                     modifier = Modifier.alignByBaseline(),
-                    fit = TextFit.oneLine,
+                    fit = TextFit.oneLine
                 )
             }
         }
@@ -87,21 +82,18 @@ internal fun TypeScalePreview() {
 }
 
 @Composable
-internal fun MetricScalePreview(
-    scale: List<Pair<String, Dp>>,
-    showsRadius: Boolean = false,
-) {
+internal fun MetricScalePreview(scale: List<Pair<String, Dp>>, showsRadius: Boolean = false) {
     val accent = JRColor.Accent.color
     val overflows = !showsRadius && scale.maxOf { it.second } * 3 > METRIC_ROOM.dp
     val side = if (overflows) Alignment.CenterHorizontally else Alignment.Start
     Column(
         modifier = Modifier.fillMaxWidth().wrapContentWidth(side, unbounded = true),
-        verticalArrangement = Arrangement.spacedBy(Space.pt6),
+        verticalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
         for ((name, value) in scale) {
             Row(
                 horizontalArrangement = Arrangement.spacedBy(Space.pt10),
-                verticalAlignment = Alignment.CenterVertically,
+                verticalAlignment = Alignment.CenterVertically
             ) {
                 JRText(name, JRTextStyle.SmallLabel, JRColor.TextSecondary.color, Modifier.width(120.dp))
                 if (showsRadius) {
@@ -120,14 +112,14 @@ internal fun IconSetPreview() {
         Column(
             modifier = Modifier.weight(1f),
             verticalArrangement = Arrangement.spacedBy(Space.pt4),
-            horizontalAlignment = Alignment.CenterHorizontally,
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
             JRIcon(icon, Size.iconLG, JRColor.Ink.color)
             JRText(
                 text = icon.token,
                 style = JRTextStyle.SmallLabel,
                 color = JRColor.TextSecondary.color,
-                fit = shrinking.copy(align = TextAlign.Center),
+                fit = shrinking.copy(align = TextAlign.Center)
             )
         }
     }

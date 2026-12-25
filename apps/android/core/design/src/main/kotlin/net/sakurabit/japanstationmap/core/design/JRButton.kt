@@ -27,26 +27,20 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
-data class JRButtonFrame(
-    val height: Dp,
-    val radius: Dp,
-    val padding: Dp,
-    val gap: Dp,
-    val iconSize: Dp,
-)
+data class JRButtonFrame(val height: Dp, val radius: Dp, val padding: Dp, val gap: Dp, val iconSize: Dp)
 
 data class JRButtonPaint(
     val background: JRColor?,
     val foreground: JRColor,
     val iconTint: JRColor = foreground,
-    val border: JRColor? = null,
+    val border: JRColor? = null
 )
 
 data class JRButtonKind(
     val frame: JRButtonFrame,
     val text: JRTextStyle,
     val paint: JRButtonPaint,
-    val fillsWidth: Boolean = true,
+    val fillsWidth: Boolean = true
 ) {
     companion object {
         private val sheetFrame = JRButtonFrame(Size.button, Radius.pt14, Space.pt20, Space.pt8, Size.iconMD)
@@ -67,7 +61,7 @@ data class JRButtonKind(
             JRButtonKind(
                 ctaFrame,
                 JRTextStyle.Cta,
-                JRButtonPaint(background = null, foreground = JRColor.OnColored, border = JRColor.ChromeBorder),
+                JRButtonPaint(background = null, foreground = JRColor.OnColored, border = JRColor.ChromeBorder)
             )
         val small = JRButtonKind(smallFrame, JRTextStyle.Chip, floatingPaint, fillsWidth = false)
         val chip = JRButtonKind(chipFrame, JRTextStyle.Chip, floatingPaint, fillsWidth = false)
@@ -76,7 +70,7 @@ data class JRButtonKind(
                 chipFrame,
                 JRTextStyle.Chip,
                 JRButtonPaint(JRColor.ChromeButton, JRColor.OnDark),
-                fillsWidth = false,
+                fillsWidth = false
             )
     }
 }
@@ -89,7 +83,7 @@ fun JRButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     kind: JRButtonKind = JRButtonKind.primary,
-    icon: JRIcons? = null,
+    icon: JRIcons? = null
 ) {
     val interaction = remember { MutableInteractionSource() }
     val isPressed by interaction.collectIsPressedAsState()
@@ -101,21 +95,18 @@ fun JRButton(
             modifier
                 .alpha(if (isEnabled) 1f else DISABLED_OPACITY)
                 .clip(ContinuousShape(kind.frame.radius))
-                .clickable(interaction, null, isEnabled, role = Role.Button, onClick = onClick),
+                .clickable(interaction, null, isEnabled, role = Role.Button, onClick = onClick)
     ) {
         JRButtonLabel(title, icon, kind)
     }
 }
 
 @Composable
-fun JRButtonLabel(
-    title: String,
-    icon: JRIcons?,
-    kind: JRButtonKind,
-) {
+fun JRButtonLabel(title: String, icon: JRIcons?, kind: JRButtonKind, modifier: Modifier = Modifier) {
     Row(
+        modifier = modifier,
         horizontalArrangement = Arrangement.spacedBy(kind.frame.gap),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         if (icon != null) JRIcon(icon, kind.frame.iconSize, kind.paint.iconTint.color)
         JRText(
@@ -123,7 +114,7 @@ fun JRButtonLabel(
             style = kind.text,
             color = kind.paint.foreground.color,
             modifier = Modifier.weight(1f, fill = false),
-            fit = TextFit(maxLines = 2, align = TextAlign.Center),
+            fit = TextFit(maxLines = 2, align = TextAlign.Center)
         )
     }
 }
@@ -133,7 +124,7 @@ fun JRButtonChrome(
     kind: JRButtonKind,
     isPressed: Boolean,
     modifier: Modifier = Modifier,
-    label: @Composable () -> Unit,
+    label: @Composable () -> Unit
 ) {
     val shape = ContinuousShape(kind.frame.radius)
     val fill = kind.paint.background?.color ?: Color.Transparent
@@ -148,7 +139,7 @@ fun JRButtonChrome(
                 .heightIn(min = kind.frame.height)
                 .padding(horizontal = kind.frame.padding),
         horizontalArrangement = Arrangement.Center,
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) { label() }
 }
 

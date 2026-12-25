@@ -23,33 +23,23 @@ import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.PinLayer
 import net.sakurabit.japanstationmap.core.design.Size as JRSize
 
-data class PinTail(
-    val pointsUp: Boolean = false,
-) : Shape {
-    override fun createOutline(
-        size: Size,
-        layoutDirection: LayoutDirection,
-        density: Density,
-    ): Outline {
+data class PinTail(val pointsUp: Boolean = false) : Shape {
+    override fun createOutline(size: Size, layoutDirection: LayoutDirection, density: Density): Outline {
         val base = if (pointsUp) size.height else 0f
         return Outline.Generic(tail(Rect(0f, base, size.width, size.height - base)))
     }
 
     companion object {
-        fun tail(box: Rect): Path =
-            Path().apply {
-                moveTo(box.left, box.top)
-                lineTo(box.right, box.top)
-                lineTo(box.left + box.width / 2, box.bottom)
-                close()
-            }
+        fun tail(box: Rect): Path = Path().apply {
+            moveTo(box.left, box.top)
+            lineTo(box.right, box.top)
+            lineTo(box.left + box.width / 2, box.bottom)
+            close()
+        }
     }
 }
 
-data class MapPinSize(
-    val diameter: Dp,
-    val icon: Dp,
-) {
+data class MapPinSize(val diameter: Dp, val icon: Dp) {
     companion object {
         val tailWidth = 12.dp
         val tailHeight = 8.dp
@@ -59,19 +49,10 @@ data class MapPinSize(
     }
 }
 
-data class MapPlace(
-    val name: LocalizedText,
-    val icon: JRIcons,
-    val layer: PinLayer,
-    val id: String = name.japanese,
-)
+data class MapPlace(val name: LocalizedText, val icon: JRIcons, val layer: PinLayer, val id: String = name.japanese)
 
 @Composable
-fun MapPin(
-    place: MapPlace,
-    size: MapPinSize,
-    modifier: Modifier = Modifier,
-) {
+fun MapPin(place: MapPlace, size: MapPinSize, modifier: Modifier = Modifier) {
     val label = place.name.resolved()
     val white = JRColor.OnColored.color
     Box(
@@ -79,7 +60,7 @@ fun MapPin(
             modifier
                 .clearAndSetSemantics { contentDescription = label }
                 .size(size.diameter, size.diameter + MapPinSize.tailHeight - MapPinSize.overlap),
-        contentAlignment = Alignment.TopCenter,
+        contentAlignment = Alignment.TopCenter
     ) {
         Box(
             modifier =
@@ -87,13 +68,13 @@ fun MapPin(
                     .size(size.diameter)
                     .jrShadow(JRShadow.pin, CircleShape)
                     .background(place.layer.tint.color, CircleShape),
-            contentAlignment = Alignment.Center,
+            contentAlignment = Alignment.Center
         ) {
             JRIcon(
                 icon = place.icon,
                 size = size.icon,
                 color = place.layer.onTint.color,
-                modifier = Modifier.castShadow(JRShadow.pin, place.icon),
+                modifier = Modifier.castShadow(JRShadow.pin, place.icon)
             )
             Box(Modifier.size(size.diameter).ringShadow(JRShadow.pin, 2.5.dp).innerBorder(2.5.dp, white, CircleShape))
         }
@@ -102,7 +83,7 @@ fun MapPin(
                 .offset(y = size.diameter - MapPinSize.overlap)
                 .size(MapPinSize.tailWidth, MapPinSize.tailHeight)
                 .jrShadow(JRShadow.pin, PinTail())
-                .background(white, PinTail()),
+                .background(white, PinTail())
         )
     }
 }

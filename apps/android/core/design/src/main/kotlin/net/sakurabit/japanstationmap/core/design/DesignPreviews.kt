@@ -27,18 +27,18 @@ object DesignPreviews {
         name: String,
         ground: PreviewGround = PreviewGround.Page,
         isInset: Boolean = true,
-        content: @Composable () -> Unit,
-    ): JRPreview = JRPreview(name) { PreviewPair(ground, if (isInset) Space.pt16 else 0.dp, content = content) }
+        content: @Composable () -> Unit
+    ): JRPreview = JRPreview(name) {
+        PreviewPair(ground = ground, inset = if (isInset) Space.pt16 else 0.dp, content = content)
+    }
 
-    private fun onMap(
-        name: String,
-        content: @Composable () -> Unit,
-    ): JRPreview = pair(name, PreviewGround.Map, content = content)
+    private fun onMap(name: String, content: @Composable () -> Unit): JRPreview =
+        pair(name, PreviewGround.Map, content = content)
 
     private fun edge(
         name: String,
         ground: PreviewGround = PreviewGround.Page,
-        content: @Composable () -> Unit,
+        content: @Composable () -> Unit
     ): JRPreview = pair(name, ground, isInset = false, content = content)
 
     val all: List<JRPreview>
@@ -53,7 +53,7 @@ object DesignPreviews {
             pair("Foundations · Spacing") { MetricScalePreview(Space.scale) },
             pair("Foundations · Radius") { MetricScalePreview(Radius.scale, showsRadius = true) },
             pair("Foundations · Sizes") { MetricScalePreview(Size.scale) },
-            pair("Icon · Set") { IconSetPreview() },
+            pair("Icon · Set") { IconSetPreview() }
         )
 
     private val buttons =
@@ -75,7 +75,7 @@ object DesignPreviews {
                     BackPreview(JRIconButtonKind.plain)
                 }
             },
-            pair("IconButton · Dark header", PreviewGround.Ink) { BackPreview(JRIconButtonKind.dark) },
+            pair("IconButton · Dark header", PreviewGround.Ink) { BackPreview(JRIconButtonKind.dark) }
         )
 
     private val lists =
@@ -94,7 +94,7 @@ object DesignPreviews {
             },
             pair("Timeline · Latest event as the present") {
                 HistoryTimeline(HistorySamples.latest, isAnimated = false, onNearby = nothing)
-            },
+            }
         )
 
     private val places =
@@ -117,10 +117,10 @@ object DesignPreviews {
             },
             onMap("PlaceCard · Tags") {
                 TagsPreview(
-                    listOf(PlaceCategory.Temple, PlaceCategory.View, PlaceCategory.Food, PlaceCategory.Museum),
+                    listOf(PlaceCategory.Temple, PlaceCategory.View, PlaceCategory.Food, PlaceCategory.Museum)
                 )
             },
-            pair("EmptyPhoto · Categories") { EmptyPhotosPreview() },
+            pair("EmptyPhoto · Categories") { EmptyPhotosPreview() }
         )
 
     private val search =
@@ -136,7 +136,7 @@ object DesignPreviews {
                 RecentSearches(listOf("Fushimi Inari", "Arashiyama", "Nara Line"), {})
             },
             edge("SearchStates · Loading") { SearchLoadingState("Kyo", isAnimated = false) },
-            edge("SearchStates · No results") { SearchEmptyState("Kyx") },
+            edge("SearchStates · No results") { SearchEmptyState("Kyx") }
         )
 
     private val markers =
@@ -155,7 +155,7 @@ object DesignPreviews {
             onMap("Shinkansen · Tag and badge") { ShinkansenMarksPreview() },
             onMap("Shinkansen · Stops") { ShinkansenStopsPreview() },
             onMap("UserLocation · Heading") { UserLocationMarker(heading = 45f, isAnimated = false) },
-            onMap("UserLocation · No heading") { UserLocationMarker(isAnimated = false) },
+            onMap("UserLocation · No heading") { UserLocationMarker(isAnimated = false) }
         )
 
     private val stationParts =
@@ -169,26 +169,26 @@ object DesignPreviews {
             pair("StatTile · Single") { StatTile(StatSamples.opened()) },
             edge("TitleBlock · Station") { TitleBlock(TitleSamples.station) },
             edge("TitleBlock · Place") { TitleBlock(TitleSamples.place, style = TitleBlockStyle.place) },
-            JRPreview("Large text · Components") { LargeTextFrame { LargeComponentsPreview() } },
+            JRPreview("Large text · Components") { LargeTextFrame { LargeComponentsPreview() } }
         )
 
     private val loading =
         listOf(
-            edge("Skeleton · Search results") { Shimmering(false) { SkeletonResults() } },
-            pair("Skeleton · Stat tiles") { Shimmering(false) { SkeletonStatGrid() } },
-            pair("Skeleton · List group") { Shimmering(false) { SkeletonListCard() } },
+            edge("Skeleton · Search results") { Shimmering(isAnimated = false) { SkeletonResults() } },
+            pair("Skeleton · Stat tiles") { Shimmering(isAnimated = false) { SkeletonStatGrid() } },
+            pair("Skeleton · List group") { Shimmering(isAnimated = false) { SkeletonListCard() } },
             edge("Skeleton · Shimmer frame") {
                 CompositionLocalProvider(LocalLoopProgress provides { 0.5f }) { SkeletonResults() }
             },
             pair("Status · Failed") { StatusMessage(StatusTexts.failed(), onRetry = nothing) },
-            pair("Status · Missing") { StatusMessage(StatusTexts.missing()) },
+            pair("Status · Missing") { StatusMessage(StatusTexts.missing()) }
         )
 
     private val credits =
         listOf(
             pair("Credits · Collapsed") { CreditsFooter(CreditSamples.all) },
             pair("Credits · Open") { CreditsFooter(CreditSamples.all, startsOpen = true) },
-            pair("Credits · Open, Japanese") { Japanese { CreditsFooter(CreditSamples.all, startsOpen = true) } },
+            pair("Credits · Open, Japanese") { Japanese { CreditsFooter(CreditSamples.all, startsOpen = true) } }
         )
 }
 
@@ -205,16 +205,17 @@ object JapanesePreviews {
             },
             japanese("Japanese · Glossary") { GlossaryList(HistorySamples.glossary) },
             japanese("Japanese · Search", isInset = false) { JapaneseSearchPreview() },
-            japanese("Japanese · Buttons on dark", PreviewGround.Ink) { DarkButtonsPreview() },
+            japanese("Japanese · Buttons on dark", PreviewGround.Ink) { DarkButtonsPreview() }
         )
 
     private fun japanese(
         name: String,
         ground: PreviewGround = PreviewGround.Page,
         isInset: Boolean = true,
-        content: @Composable () -> Unit,
-    ): JRPreview =
-        JRPreview(name) { Japanese { PreviewPair(ground, if (isInset) Space.pt16 else 0.dp, content = content) } }
+        content: @Composable () -> Unit
+    ): JRPreview = JRPreview(name) {
+        Japanese { PreviewPair(ground = ground, inset = if (isInset) Space.pt16 else 0.dp, content = content) }
+    }
 
     @Composable
     private fun JapaneseStationPreview() {
@@ -285,7 +286,7 @@ private fun MapsButtonPreview() {
         title = stringResource(R.string.design_open_in_google_maps),
         onClick = {},
         kind = JRButtonKind.primaryLarge,
-        icon = JRIcons.Pin,
+        icon = JRIcons.Pin
     )
 }
 
@@ -308,20 +309,20 @@ private fun ButtonStatesPreview() {
 private fun DarkButtonsPreview() {
     Column(
         verticalArrangement = Arrangement.spacedBy(Space.pt10),
-        horizontalAlignment = Alignment.CenterHorizontally,
+        horizontalAlignment = Alignment.CenterHorizontally
     ) {
         JRButton(
             title = stringResource(R.string.design_use_my_location),
             onClick = {},
             kind = JRButtonKind.ctaLight,
-            icon = JRIcons.Navigate,
+            icon = JRIcons.Navigate
         )
         JRButton(stringResource(R.string.design_browse_the_map), {}, kind = JRButtonKind.ctaOutline)
         JRButton(
             title = stringResource(R.string.design_see_whats_nearby),
             onClick = {},
             kind = JRButtonKind.small,
-            icon = JRIcons.Map,
+            icon = JRIcons.Map
         )
     }
 }
@@ -337,7 +338,7 @@ private fun HistoryCardPreview() {
         NavCardText(
             title = stringResource(R.string.design_area_history),
             subtitle = stringResource(R.string.design_area_history_subtitle),
-            icon = JRIcons.ClockHistory,
+            icon = JRIcons.ClockHistory
         )
     NavCard(text, NavCardStyle.dark, {})
 }
@@ -348,17 +349,14 @@ private fun NearbyCardPreview() {
         NavCardText(
             title = stringResource(R.string.design_nearby_sights),
             subtitle = stringResource(R.string.design_nearby_sights_subtitle),
-            icon = JRIcons.Walker,
+            icon = JRIcons.Walker
         )
     NavCard(text, NavCardStyle.light, {})
 }
 
 @Composable
-private fun GalleryPreview(
-    style: PhotoHeroStyle,
-    current: Int,
-) {
-    PhotoGallery(style, PlaceSamples.thumbs, current, {}, {})
+private fun GalleryPreview(style: PhotoHeroStyle, current: Int) {
+    PhotoGallery(style, GalleryPhotos(PlaceSamples.thumbs, current), {}, {})
 }
 
 @Composable
@@ -384,10 +382,7 @@ private fun EmptyPhotosPreview() {
 }
 
 @Composable
-private fun SearchHeaderPreview(
-    text: String,
-    isEditing: Boolean,
-) {
+private fun SearchHeaderPreview(text: String, isEditing: Boolean) {
     SearchHeader(SearchFieldState(text, isEditing), SearchFieldActions({}, {}), {})
 }
 
@@ -415,7 +410,7 @@ private fun PinsPreview(size: MapPinSize) {
 private fun StationDotsPreview() {
     Row(
         horizontalArrangement = Arrangement.spacedBy(Space.pt28),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         StationDotLabel(LineSamples.kyoto, LocalizedText("東福寺", "Tōfukuji"))
         Row(horizontalArrangement = Arrangement.spacedBy(Space.pt10)) {
@@ -429,7 +424,7 @@ private fun StationDotsPreview() {
 private fun HubPreview() {
     Row(
         horizontalArrangement = Arrangement.spacedBy(Space.pt10),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         InterchangeHub(LineSamples.kyotoStation.take(4))
         StationHubLabel(LocalizedText("京都", "Kyoto"))
@@ -460,7 +455,7 @@ private fun ShinkansenStopsPreview() {
     Row(
         modifier = Modifier.padding(Space.pt40),
         horizontalArrangement = Arrangement.spacedBy(80.dp),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         ShinkansenStop(ShinkansenStopLook(Size.stationDot / 2, tag = null)) {
             StationDot(JRColor.ShinkansenBeam.color)
@@ -479,7 +474,7 @@ private fun NearestSheetPreview() {
 private fun BarsPreview() {
     Row(
         horizontalArrangement = Arrangement.spacedBy(Space.pt10),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         LineBar(LineSamples.kyoto)
         LineBar(LineSamples.nara)

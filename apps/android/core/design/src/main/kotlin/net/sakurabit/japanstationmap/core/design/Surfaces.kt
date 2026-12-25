@@ -7,6 +7,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.draw.dropShadow
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size as DrawSize
 import androidx.compose.ui.geometry.toRect
 import androidx.compose.ui.graphics.Canvas
 import androidx.compose.ui.graphics.Color
@@ -27,13 +28,8 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import kotlin.math.ceil
-import androidx.compose.ui.geometry.Size as DrawSize
 
-data class JRShadow(
-    val color: Color,
-    val blur: Dp,
-    val offsetY: Dp,
-) {
+data class JRShadow(val color: Color, val blur: Dp, val offsetY: Dp) {
     companion object {
         val pin = JRShadow(Color.Black.copy(alpha = 0.45f), blur = 8.dp, offsetY = 4.dp)
         val callout = JRShadow(Color.Black.copy(alpha = 0.5f), blur = 24.dp, offsetY = 8.dp)
@@ -46,29 +42,16 @@ data class JRShadow(
 private const val SIGMA_PER_RADIUS = 0.57735f
 private const val SIGMA_OFFSET = 0.5f
 
-fun Modifier.jrShadow(
-    shadow: JRShadow,
-    shape: Shape,
-): Modifier =
-    dropShadow(shape) {
-        radius = blurRadius(shadow.blur.toPx())
-        color = shadow.color
-        offset = Offset(0f, shadow.offsetY.toPx())
-    }
+fun Modifier.jrShadow(shadow: JRShadow, shape: Shape): Modifier = dropShadow(shape) {
+    radius = blurRadius(shadow.blur.toPx())
+    color = shadow.color
+    offset = Offset(0f, shadow.offsetY.toPx())
+}
 
-fun Modifier.ringShadow(
-    shadow: JRShadow,
-    width: Dp,
-): Modifier = jrShadow(shadow, RingShape(width))
+fun Modifier.ringShadow(shadow: JRShadow, width: Dp): Modifier = jrShadow(shadow, RingShape(width))
 
-private data class RingShape(
-    val width: Dp,
-) : Shape {
-    override fun createOutline(
-        size: DrawSize,
-        layoutDirection: LayoutDirection,
-        density: Density,
-    ): Outline {
+private data class RingShape(val width: Dp) : Shape {
+    override fun createOutline(size: DrawSize, layoutDirection: LayoutDirection, density: Density): Outline {
         val inset = with(density) { width.toPx() }
         val whole = size.toRect()
         return Outline.Generic(
@@ -76,28 +59,21 @@ private data class RingShape(
                 fillType = PathFillType.EvenOdd
                 addOval(whole)
                 addOval(whole.deflate(inset))
-            },
+            }
         )
     }
 }
 
-fun Modifier.castShadow(
-    shadow: JRShadow,
-    content: Any,
-): Modifier = this then CastShadowElement(shadow, content)
+fun Modifier.castShadow(shadow: JRShadow, content: Any): Modifier = this then CastShadowElement(shadow, content)
 
-private data class CastShadowElement(
-    val shadow: JRShadow,
-    val content: Any,
-) : ModifierNodeElement<CastShadowNode>() {
+private data class CastShadowElement(val shadow: JRShadow, val content: Any) : ModifierNodeElement<CastShadowNode>() {
     override fun create(): CastShadowNode = CastShadowNode(shadow)
 
     override fun update(node: CastShadowNode) = node.change(shadow)
 }
 
-private class CastShadowNode(
-    private var shadow: JRShadow,
-) : Modifier.Node(),
+private class CastShadowNode(private var shadow: JRShadow) :
+    Modifier.Node(),
     DrawModifierNode {
     private var silhouette: Silhouette? = null
 
@@ -130,26 +106,16 @@ private class CastShadowNode(
     }
 }
 
-private class Silhouette(
-    val size: DrawSize,
-    val image: Bitmap,
-    val left: Float,
-    val top: Float,
-)
+private class Silhouette(val size: DrawSize, val image: Bitmap, val left: Float, val top: Float)
 
 private fun blurRadius(blur: Float): Float = maxOf(0f, (blur / 2 - SIGMA_OFFSET) / SIGMA_PER_RADIUS)
 
-fun Modifier.innerBorder(
-    width: Dp,
-    color: Color,
-    shape: Shape,
-): Modifier = border(width, color, shape)
+fun Modifier.innerBorder(width: Dp, color: Color, shape: Shape): Modifier = border(width, color, shape)
 
-fun Modifier.bottomDivider(color: Color): Modifier =
-    drawWithContent {
-        drawContent()
-        drawBottomLine(color)
-    }
+fun Modifier.bottomDivider(color: Color): Modifier = drawWithContent {
+    drawContent()
+    drawBottomLine(color)
+}
 
 private fun ContentDrawScope.drawBottomLine(color: Color) {
     val thickness = 1.dp.toPx()

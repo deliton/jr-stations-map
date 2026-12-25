@@ -25,17 +25,10 @@ import androidx.compose.ui.unit.dp
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.TravelDistance
 
-data class SheetHandle(
-    val label: String,
-    val identifier: String,
-    val action: () -> Unit,
-)
+data class SheetHandle(val label: String, val identifier: String, val action: () -> Unit)
 
 @Composable
-fun SheetGrabber(
-    handle: SheetHandle?,
-    modifier: Modifier = Modifier,
-) {
+fun SheetGrabber(handle: SheetHandle?, modifier: Modifier = Modifier) {
     val action =
         if (handle == null) {
             Modifier
@@ -59,7 +52,7 @@ fun BottomSheet(
     modifier: Modifier = Modifier,
     handle: SheetHandle? = null,
     header: (@Composable ColumnScope.() -> Unit)? = null,
-    content: @Composable ColumnScope.() -> Unit,
+    content: @Composable ColumnScope.() -> Unit
 ) {
     Column(
         modifier =
@@ -67,11 +60,11 @@ fun BottomSheet(
                 .fillMaxWidth()
                 .background(JRColor.Surface.color, ContinuousShape(Radius.pt24, bottomRadius = 0.dp))
                 .padding(top = Space.pt10),
-        verticalArrangement = Arrangement.spacedBy(Space.pt14),
+        verticalArrangement = Arrangement.spacedBy(Space.pt14)
     ) {
         Column(
             modifier = Modifier.padding(horizontal = Space.pt20),
-            verticalArrangement = Arrangement.spacedBy(Space.pt14),
+            verticalArrangement = Arrangement.spacedBy(Space.pt14)
         ) {
             SheetGrabber(handle)
             header?.invoke(this)
@@ -83,7 +76,7 @@ fun BottomSheet(
                         .fillMaxWidth()
                         .padding(start = Space.pt20, end = Space.pt20, bottom = Space.pt28),
                 verticalArrangement = Arrangement.spacedBy(Space.pt14),
-                content = content,
+                content = content
             )
         }
     }
@@ -94,7 +87,7 @@ fun TripSummary(
     distance: TravelDistance,
     walkMinutes: Int?,
     modifier: Modifier = Modifier,
-    alignment: Alignment.Horizontal = Alignment.End,
+    alignment: Alignment.Horizontal = Alignment.End
 ) {
     Column(modifier.semantics(mergeDescendants = true) {}, horizontalAlignment = alignment) {
         JRText(distance.text(), JRTextStyle.Heading, JRColor.Ink.color)
@@ -102,7 +95,7 @@ fun TripSummary(
             JRText(
                 text = stringResource(R.string.design_walk_minutes, walkMinutes),
                 style = JRTextStyle.Caption,
-                color = JRColor.TextSecondary.color,
+                color = JRColor.TextSecondary.color
             )
         }
     }
@@ -112,7 +105,7 @@ data class NearestStation(
     val name: LocalizedText,
     val distance: TravelDistance,
     val walkMinutes: Int,
-    val lines: List<RailLine>,
+    val lines: List<RailLine>
 )
 
 @Composable
@@ -120,12 +113,12 @@ fun NearestStationSheet(
     station: NearestStation,
     onOpen: () -> Unit,
     onNearby: () -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     BottomSheet(modifier) {
         Row(
             horizontalArrangement = Arrangement.spacedBy(Space.pt12),
-            verticalAlignment = Alignment.Bottom,
+            verticalAlignment = Alignment.Bottom
         ) {
             NearestStationTitle(station.name, Modifier.weight(1f).padding(end = Space.pt12))
             TripSummary(station.distance, station.walkMinutes)
@@ -137,17 +130,14 @@ fun NearestStationSheet(
                 title = stringResource(R.string.design_whats_nearby),
                 onClick = onNearby,
                 modifier = Modifier.weight(1f),
-                kind = JRButtonKind.secondary,
+                kind = JRButtonKind.secondary
             )
         }
     }
 }
 
 @Composable
-private fun NearestStationTitle(
-    name: LocalizedText,
-    modifier: Modifier,
-) {
+private fun NearestStationTitle(name: LocalizedText, modifier: Modifier = Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt4)) {
         Eyebrow(stringResource(R.string.design_nearest_station), JRColor.TextSecondary.color)
         Row(horizontalArrangement = Arrangement.spacedBy(Space.pt10)) {
@@ -155,7 +145,7 @@ private fun NearestStationTitle(
                 text = name.resolved(),
                 style = JRTextStyle.TitleSheet,
                 color = JRColor.Ink.color,
-                modifier = Modifier.alignByBaseline().semantics { heading() },
+                modifier = Modifier.alignByBaseline().semantics { heading() }
             )
             JRText(name.counterpart(), JRTextStyle.JpSheet, JRColor.Ink.color, Modifier.alignByBaseline())
         }

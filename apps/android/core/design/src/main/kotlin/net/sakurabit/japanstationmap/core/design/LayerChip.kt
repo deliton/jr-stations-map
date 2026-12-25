@@ -20,24 +20,14 @@ import androidx.compose.ui.state.ToggleableState
 import androidx.compose.ui.unit.dp
 import net.sakurabit.japanstationmap.core.data.PinLayer
 
-enum class MapLayer(
-    val id: String,
-    @param:StringRes val title: Int,
-    val icon: JRIcons?,
-    val pin: PinLayer?,
-) {
+enum class MapLayer(val id: String, @param:StringRes val title: Int, val icon: JRIcons?, val pin: PinLayer?) {
     Stations("stations", R.string.design_layer_stations, icon = null, pin = null),
     History("history", R.string.design_layer_history, JRIcons.ClockHistory, PinLayer.History),
-    Sights("sights", R.string.design_layer_sights, JRIcons.Star, PinLayer.Sights),
+    Sights("sights", R.string.design_layer_sights, JRIcons.Star, PinLayer.Sights)
 }
 
 @Composable
-fun LayerChip(
-    layer: MapLayer,
-    isOn: Boolean,
-    onChange: (Boolean) -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun LayerChip(layer: MapLayer, isOn: Boolean, onChange: (Boolean) -> Unit, modifier: Modifier = Modifier) {
     val shape = ContinuousShape(Radius.pt12)
     val fill = if (isOn) JRColor.Floating else JRColor.ChromeOverlay
     val border = if (isOn) JRColor.Floating else JRColor.ChromeBorder
@@ -45,7 +35,7 @@ fun LayerChip(
     PlainButton(
         onClick = { onChange(!isOn) },
         modifier = modifier.semantics { toggleableState = ToggleableState(isOn) },
-        role = Role.Switch,
+        role = Role.Switch
     ) {
         Row(
             modifier =
@@ -55,7 +45,7 @@ fun LayerChip(
                     .heightIn(min = Size.hit)
                     .padding(horizontal = Space.pt14),
             horizontalArrangement = Arrangement.spacedBy(Space.pt8),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             LayerChipMarker(layer)
             JRText(stringResource(layer.title), JRTextStyle.Chip, text.color)
@@ -70,13 +60,13 @@ private fun LayerChipMarker(layer: MapLayer) {
             Modifier
                 .size(10.dp)
                 .background(JRColor.OnColored.color, CircleShape)
-                .innerBorder(2.dp, JRColor.LineKyoto.color, CircleShape),
+                .innerBorder(2.dp, JRColor.LineKyoto.color, CircleShape)
         )
     } else {
         IconTile(
             look = IconTileLook(layer.icon, Size.icon2XS, layer.pin.onTint.color, layer.pin.tint.color),
             size = Size.icon,
-            shape = CircleShape,
+            shape = CircleShape
         )
     }
 }

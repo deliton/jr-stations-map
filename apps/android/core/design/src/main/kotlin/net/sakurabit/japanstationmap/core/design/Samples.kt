@@ -25,19 +25,19 @@ object LineSamples {
             ListItem(
                 title = LocalizedText("嵯峨野線", "Sagano Line"),
                 subtitle = LocalizedText("二条・嵯峨嵐山方面", "To Nijō and Saga-Arashiyama"),
-                line = sagano,
+                line = sagano
             ),
             ListItem(
                 title = LocalizedText("奈良線", "Nara Line"),
                 subtitle = LocalizedText("稲荷・宇治・奈良方面", "To Inari, Uji and Nara"),
-                line = nara,
-            ),
+                line = nara
+            )
         )
 
     val note =
         LocalizedText(
             japanese = "この駅では近鉄京都線と地下鉄烏丸線にも乗り換えできます。",
-            english = "Also at this station: Kintetsu Kyoto Line and the Karasuma subway line.",
+            english = "Also at this station: Kintetsu Kyoto Line and the Karasuma subway line."
         )
 
     val nearestStation =
@@ -45,7 +45,7 @@ object LineSamples {
             name = LocalizedText("京都", "Kyoto"),
             distance = TravelDistance.Meters(420.0),
             walkMinutes = 6,
-            lines = listOf(kyoto, sagano, nara, shinkansen),
+            lines = listOf(kyoto, sagano, nara, shinkansen)
         )
 }
 
@@ -65,10 +65,10 @@ object PlaceSamples {
                 id = "ramen-koji",
                 name = LocalizedText("京都拉麺小路", "Kyoto Ramen Kōji"),
                 category = PlaceCategory.Food,
-                distances = listOf(TravelDistance.InStation),
+                distances = listOf(TravelDistance.InStation)
             ),
             Place("Q910281", honganji.name, PlaceCategory.Temple, listOf(TravelDistance.Walk(7))),
-            Place("Q24014029", railwayMuseum.name, PlaceCategory.Museum, listOf(TravelDistance.Stops(1))),
+            Place("Q24014029", railwayMuseum.name, PlaceCategory.Museum, listOf(TravelDistance.Stops(1)))
         )
 
     val facts =
@@ -78,8 +78,8 @@ object PlaceSamples {
                 value =
                     LocalizedText(
                         japanese = "毎月21日、空海の命日にちなむ弘法市（のみの市）が開かれる。",
-                        english = "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death.",
-                    ),
+                        english = "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death."
+                    )
             ),
             KeyValue(LocalizedText("拝観時間", "Hours"), LocalizedText("[拝観時間]", "[OPENING HOURS]")),
             KeyValue(
@@ -87,9 +87,9 @@ object PlaceSamples {
                 value =
                     LocalizedText(
                         japanese = "京都駅八条口から南西へ徒歩約15分。",
-                        english = "About 15 min walk south-west from Kyoto Station’s Hachijō exit.",
-                    ),
-            ),
+                        english = "About 15 min walk south-west from Kyoto Station’s Hachijō exit."
+                    )
+            )
         )
 
     val unesco =
@@ -97,7 +97,7 @@ object PlaceSamples {
             japanese = "東寺は1994年、「古都京都の文化財」の一つとして世界遺産に登録された。",
             english =
                 "Tō-ji was listed as a World Heritage Site in 1994, " +
-                    "as part of the Historic Monuments of Ancient Kyoto.",
+                    "as part of the Historic Monuments of Ancient Kyoto."
         )
 
     val thumbs =
@@ -105,7 +105,7 @@ object PlaceSamples {
             PhotoThumb(LocalizedText("吹き抜け", "Atrium"), JRIcons.Atrium),
             PhotoThumb(LocalizedText("大階段", "Staircase"), JRIcons.Staircase),
             PhotoThumb(LocalizedText("ホーム", "Platforms"), JRIcons.Platforms),
-            PhotoThumb(LocalizedText("夜景", "Night view"), JRIcons.Moon),
+            PhotoThumb(LocalizedText("夜景", "Night view"), JRIcons.Moon)
         )
 }
 
@@ -114,13 +114,13 @@ object TitleSamples {
         TitleBlockText(
             eyebrow = LocalizedText("京都市 · 下京区", "Kyoto · Shimogyō-ku"),
             name = LocalizedText("京都駅", "Kyoto"),
-            subtitle = LocalizedText("きょうとえき · JR西日本・JR東海", "Kyōto-eki · JR West and JR Central"),
+            subtitle = LocalizedText("きょうとえき · JR西日本・JR東海", "Kyōto-eki · JR West and JR Central")
         )
     val place =
         TitleBlockText(
             eyebrow = LocalizedText("寺院 · ユネスコ世界遺産", "Temple · UNESCO World Heritage"),
             name = LocalizedText("東寺", "Tō-ji"),
-            subtitle = LocalizedText("正式名称は教王護国寺 · 京都市南区", "Formally Kyō-ō-gokoku-ji · Minami-ku, Kyoto"),
+            subtitle = LocalizedText("正式名称は教王護国寺 · 京都市南区", "Formally Kyō-ō-gokoku-ji · Minami-ku, Kyoto")
         )
 }
 
@@ -129,12 +129,11 @@ object StatSamples {
     fun opened(): Stat = Stat("opened", stringResource(R.string.design_opened), StatValue.Year(YearSpan(1877)))
 
     @Composable
-    fun kyoto(): List<Stat> =
-        listOf(
-            opened(),
-            Stat("building", stringResource(R.string.design_building), StatValue.Year(YearSpan(1997))),
-            Stat("jr-lines", stringResource(R.string.design_jr_lines), StatValue.Count(5)),
-        )
+    fun kyoto(): List<Stat> = listOf(
+        opened(),
+        Stat("building", stringResource(R.string.design_building), StatValue.Year(YearSpan(1997))),
+        Stat("jr-lines", stringResource(R.string.design_jr_lines), StatValue.Count(5))
+    )
 }
 
 object SearchSamples {
@@ -146,11 +145,11 @@ object SearchSamples {
                 meta =
                     LocalizedText(
                         japanese = "京都 · 琵琶湖 · 嵯峨野 · 奈良 · 新幹線",
-                        english = "Kyoto · Biwako · Sagano · Nara · Shinkansen",
+                        english = "Kyoto · Biwako · Sagano · Nara · Shinkansen"
                     ),
                 tile = SearchTile.Station,
                 lines = LineSamples.kyotoStation,
-                trailing = TravelDistance.Meters(420.0),
+                trailing = TravelDistance.Meters(420.0)
             ),
             SearchResult(
                 id = "東京",
@@ -158,8 +157,8 @@ object SearchSamples {
                 meta = LocalizedText("東海道新幹線 · ほか多数の路線", "Tōkaidō Shinkansen · many lines"),
                 tile = SearchTile.Station,
                 lines = listOf(LineSamples.shinkansen),
-                trailing = TravelDistance.RoughKilometers(370.0),
-            ),
+                trailing = TravelDistance.RoughKilometers(370.0)
+            )
         )
 
     private val lines =
@@ -168,8 +167,8 @@ object SearchSamples {
                 id = "JR京都線",
                 name = LocalizedText("JR京都線", "Kyoto Line"),
                 meta = LocalizedText("京都 → 大阪", "Kyoto → Osaka"),
-                tile = SearchTile.Line(LineSamples.kyoto),
-            ),
+                tile = SearchTile.Line(LineSamples.kyoto)
+            )
         )
 
     private val places =
@@ -179,17 +178,16 @@ object SearchSamples {
                 name = LocalizedText("京都タワー", "Kyoto Tower"),
                 meta = LocalizedText("展望 · 下京区", "View · Shimogyō"),
                 tile = SearchTile.Place(JRIcons.Tower, PinLayer.Sights),
-                trailing = TravelDistance.Walk(1),
-            ),
+                trailing = TravelDistance.Walk(1)
+            )
         )
 
     @Composable
-    fun kyoto(): List<SearchGroup> =
-        listOf(
-            SearchGroup("stations", stringResource(R.string.design_layer_stations), stations),
-            SearchGroup("lines", stringResource(R.string.design_lines), lines),
-            SearchGroup("places", stringResource(R.string.design_places), places),
-        )
+    fun kyoto(): List<SearchGroup> = listOf(
+        SearchGroup("stations", stringResource(R.string.design_layer_stations), stations),
+        SearchGroup("lines", stringResource(R.string.design_lines), lines),
+        SearchGroup("places", stringResource(R.string.design_places), places)
+    )
 }
 
 object CreditSamples {
@@ -206,7 +204,7 @@ object CreditSamples {
             height = 640,
             author = "Wikimedia Commons user",
             license = LICENSE,
-            sourceUrl = "https://commons.wikimedia.org/wiki/File:Kyoto_Station_2019.jpg",
+            sourceUrl = "https://commons.wikimedia.org/wiki/File:Kyoto_Station_2019.jpg"
         )
 
     val ward = article("S2", "下京区", "%E4%B8%8B%E4%BA%AC%E5%8C%BA")
@@ -216,21 +214,16 @@ object CreditSamples {
         ScreenCredits.of(
             photos = listOf(photo, photo),
             sources = listOf(ward, ward, station),
-            openStreetMap = true,
+            openStreetMap = true
         )
 
-    private fun article(
-        id: String,
-        title: String,
-        path: String,
-    ): TextSource =
-        TextSource(
-            id = id,
-            title = title,
-            url = "https://ja.wikipedia.org/wiki/$path",
-            historyUrl = null,
-            license = LICENSE,
-            licenseUrl = LICENSE_PAGE,
-            notice = LocalizedText("", ""),
-        )
+    private fun article(id: String, title: String, path: String): TextSource = TextSource(
+        id = id,
+        title = title,
+        url = "https://ja.wikipedia.org/wiki/$path",
+        historyUrl = null,
+        license = LICENSE,
+        licenseUrl = LICENSE_PAGE,
+        notice = LocalizedText("", "")
+    )
 }

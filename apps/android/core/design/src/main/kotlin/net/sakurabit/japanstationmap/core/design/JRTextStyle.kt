@@ -10,7 +10,7 @@ enum class JRFace {
     InterSemiBold,
     InterBold,
     NotoSansJPMedium,
-    NotoSansJPBold,
+    NotoSansJPBold
     ;
 
     val isJapanese: Boolean get() = this == NotoSansJPMedium || this == NotoSansJPBold
@@ -34,9 +34,7 @@ enum class JRFace {
     val lineHeight: Float get() = ascent + descent
 }
 
-enum class JRTextScale(
-    private vararg val lineHeights: Int,
-) {
+enum class JRTextScale(private vararg val lineHeights: Int) {
     Title(31, 32, 33, 34, 37, 39, 41, 46, 51, 57, 62, 68),
     Title2(24, 25, 26, 28, 30, 32, 34, 41, 47, 52, 59, 66),
     Title3(22, 23, 24, 25, 28, 30, 32, 38, 44, 51, 58, 65),
@@ -45,20 +43,19 @@ enum class JRTextScale(
     Subheadline(16, 18, 19, 20, 22, 24, 28, 31, 37, 43, 50, 58),
     Footnote(16, 16, 16, 18, 20, 22, 24, 29, 33, 40, 46, 52),
     Caption(13, 13, 13, 16, 19, 21, 23, 28, 32, 39, 44, 51),
-    Caption2(13, 13, 13, 13, 18, 20, 22, 25, 30, 35, 41, 48),
+    Caption2(13, 13, 13, 13, 18, 20, 22, 25, 30, 35, 41, 48)
     ;
 
-    fun size(
-        points: Float,
-        fontScale: Float,
-    ): Float = (points * factor(fontScale)).roundToInt().toFloat()
+    fun size(points: Float, fontScale: Float): Float = (points * factor(fontScale)).roundToInt().toFloat()
 
     fun factor(fontScale: Float): Float {
         val steps = bodySizes.map { it / BODY_SIZE }
         val upper = steps.indexOfFirst { it > fontScale }
         return when (upper) {
             -1 -> ratio(steps.lastIndex) * fontScale / steps.last()
+
             0 -> ratio(0) * fontScale / steps.first()
+
             else -> {
                 val share = (fontScale - steps[upper - 1]) / (steps[upper] - steps[upper - 1])
                 ratio(upper - 1) + (ratio(upper) - ratio(upper - 1)) * share
@@ -79,11 +76,7 @@ enum class JRTextScale(
     }
 }
 
-data class JRTextMetrics(
-    val size: Float,
-    val tracking: Float = 0f,
-    val lineHeight: Float = 0f,
-) {
+data class JRTextMetrics(val size: Float, val tracking: Float = 0f, val lineHeight: Float = 0f) {
     val lineSpacing: Float get() = if (lineHeight > 0) lineHeight * size - size else 0f
 }
 
@@ -91,7 +84,7 @@ enum class JRTextStyle(
     val token: String,
     val face: JRFace,
     val metrics: JRTextMetrics,
-    val scale: JRTextScale = JRTextScale.Body,
+    val scale: JRTextScale = JRTextScale.Body
 ) {
     TitleStation("title-station", JRFace.SpaceGroteskBold, JRTextMetrics(38f, -1f), JRTextScale.Title),
     TitlePlace("title-place", JRFace.SpaceGroteskBold, JRTextMetrics(36f, -1f), JRTextScale.Title),
@@ -133,5 +126,5 @@ enum class JRTextStyle(
     JpResult("jp-result", JRFace.NotoSansJPBold, JRTextMetrics(12f), JRTextScale.Caption2),
     JpLabel("jp-label", JRFace.NotoSansJPBold, JRTextMetrics(11f), JRTextScale.Caption2),
     JpTag("jp-tag", JRFace.NotoSansJPBold, JRTextMetrics(10f, 0.3f), JRTextScale.Caption2),
-    JpCaption("jp-caption", JRFace.NotoSansJPMedium, JRTextMetrics(11f), JRTextScale.Caption2),
+    JpCaption("jp-caption", JRFace.NotoSansJPMedium, JRTextMetrics(11f), JRTextScale.Caption2)
 }

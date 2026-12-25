@@ -21,14 +21,10 @@ import net.sakurabit.japanstationmap.core.data.PlaceCategory
 
 enum class CalloutPlacement {
     AbovePin,
-    BelowPin,
+    BelowPin
 }
 
-data class MapCalloutContent(
-    val place: MapPlace,
-    val category: PlaceCategory,
-    val walkMinutes: Int? = null,
-)
+data class MapCalloutContent(val place: MapPlace, val category: PlaceCategory, val walkMinutes: Int? = null)
 
 object MapCalloutFrame {
     const val WIDTH = 236.0
@@ -40,7 +36,7 @@ fun MapCallout(
     placement: CalloutPlacement,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    tailOffset: Dp = 0.dp,
+    tailOffset: Dp = 0.dp
 ) {
     val tint = content.place.layer.tint.color
     PlainButton(onClick, modifier.width(MapCalloutFrame.WIDTH.dp)) {
@@ -66,28 +62,25 @@ private fun CalloutBox(content: MapCalloutContent) {
                 .innerBorder(1.5.dp, layer.tint.color, shape)
                 .padding(start = Space.pt12, top = Space.pt10, end = Space.pt10, bottom = Space.pt10),
         horizontalArrangement = Arrangement.spacedBy(Space.pt10),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         CalloutTexts(content, Modifier.weight(1f))
         IconTile(
             look = IconTileLook(JRIcons.ArrowRight, Size.iconSM, layer.onTint.color, layer.tint.color),
             size = 32.dp,
             shape = ContinuousShape(Radius.pt10),
-            modifier = Modifier.jrShadow(JRShadow.callout, ContinuousShape(Radius.pt10)),
+            modifier = Modifier.jrShadow(JRShadow.callout, ContinuousShape(Radius.pt10))
         )
     }
 }
 
 @Composable
-private fun CalloutTexts(
-    content: MapCalloutContent,
-    modifier: Modifier,
-) {
+private fun CalloutTexts(content: MapCalloutContent, modifier: Modifier = Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt3)) {
         NamePair(content.place.name, NamePairLook.callout)
         Row(
             horizontalArrangement = Arrangement.spacedBy(Space.pt6),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             Box(Modifier.size(8.dp).background(content.place.layer.tint.color, CircleShape))
             JRText(calloutMeta(content), JRTextStyle.Meta, JRColor.OnDarkSecondary.color)

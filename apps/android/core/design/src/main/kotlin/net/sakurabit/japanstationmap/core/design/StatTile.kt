@@ -15,38 +15,24 @@ import net.sakurabit.japanstationmap.core.data.TravelDistance
 import net.sakurabit.japanstationmap.core.data.YearSpan
 
 sealed interface StatValue {
-    data class Year(
-        val years: YearSpan,
-    ) : StatValue
+    data class Year(val years: YearSpan) : StatValue
 
-    data class Count(
-        val count: Int,
-    ) : StatValue
+    data class Count(val count: Int) : StatValue
 
-    data class Distance(
-        val distance: TravelDistance,
-    ) : StatValue
+    data class Distance(val distance: TravelDistance) : StatValue
 }
 
 @Composable
-fun StatValue.text(): String =
-    when (this) {
-        is StatValue.Year -> years.text()
-        is StatValue.Count -> NumberFormat.getIntegerInstance(appLocale()).format(count)
-        is StatValue.Distance -> distance.text()
-    }
+fun StatValue.text(): String = when (this) {
+    is StatValue.Year -> years.text()
+    is StatValue.Count -> NumberFormat.getIntegerInstance(appLocale()).format(count)
+    is StatValue.Distance -> distance.text()
+}
 
-data class Stat(
-    val id: String,
-    val label: String,
-    val value: StatValue,
-)
+data class Stat(val id: String, val label: String, val value: StatValue)
 
 @Composable
-fun StatTile(
-    stat: Stat,
-    modifier: Modifier = Modifier,
-) {
+fun StatTile(stat: Stat, modifier: Modifier = Modifier) {
     Column(
         modifier =
             modifier
@@ -54,7 +40,7 @@ fun StatTile(
                 .background(JRColor.Surface.color, ContinuousShape(Radius.pt14))
                 .padding(Space.pt12)
                 .semantics(mergeDescendants = true) {},
-        verticalArrangement = Arrangement.spacedBy(Space.pt2),
+        verticalArrangement = Arrangement.spacedBy(Space.pt2)
     ) {
         JRText(stat.label, JRTextStyle.SmallLabel, JRColor.TextSecondary.color)
         JRText(stat.value.text(), JRTextStyle.StatValue, JRColor.Ink.color)
@@ -62,10 +48,7 @@ fun StatTile(
 }
 
 @Composable
-fun StatGrid(
-    stats: List<Stat>,
-    modifier: Modifier = Modifier,
-) {
+fun StatGrid(stats: List<Stat>, modifier: Modifier = Modifier) {
     val gap = Arrangement.spacedBy(Space.pt8)
     if (isAccessibilitySize()) {
         Column(modifier, verticalArrangement = gap) {

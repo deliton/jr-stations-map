@@ -18,30 +18,31 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import java.util.Locale
 
-enum class PreviewGround(
-    val color: JRColor,
-) {
+enum class PreviewGround(val color: JRColor) {
     Page(JRColor.BgPage),
     Surface(JRColor.Surface),
     Map(JRColor.MapBg),
-    Ink(JRColor.InkSurface),
+    Ink(JRColor.InkSurface)
 }
 
-class JRPreview(
-    val name: String,
-    val content: @Composable () -> Unit,
-) {
+class JRPreview(val name: String, val content: @Composable () -> Unit) {
     val fileName: String get() = name.replace(Regex("[^A-Za-z0-9]+"), "-") + ".1.png"
+
+    companion object {
+        fun matching(previews: List<JRPreview>, query: String): List<JRPreview> =
+            previews.filter { it.name.contains(query.trim(), ignoreCase = true) }
+    }
 }
 
 @Composable
 fun PreviewPair(
+    modifier: Modifier = Modifier,
     ground: PreviewGround = PreviewGround.Page,
     inset: Dp = Space.pt16,
     width: Dp = 375.dp,
-    content: @Composable () -> Unit,
+    content: @Composable () -> Unit
 ) {
-    Column(Modifier.width(width)) {
+    Column(modifier.width(width)) {
         for (isDark in listOf(false, true)) {
             CompositionLocalProvider(LocalDarkMode provides isDark, LocalHoldsMotion provides true) {
                 Box(Modifier.fillMaxWidth().background(ground.color.color).padding(inset)) { content() }
@@ -59,16 +60,17 @@ fun Japanese(content: @Composable () -> Unit) {
     CompositionLocalProvider(
         LocalConfiguration provides configuration,
         LocalResources provides resources,
-        content = content,
+        content = content
     )
 }
 
 @Composable
 fun LargeTextFrame(
+    modifier: Modifier = Modifier,
     fontScale: Float = JRTextScale.ACCESSIBILITY_3,
-    content: @Composable () -> Unit,
+    content: @Composable () -> Unit
 ) {
     CompositionLocalProvider(LocalFontScale provides fontScale, LocalHoldsMotion provides true) {
-        Box(Modifier.width(375.dp).background(JRColor.BgPage.color).padding(Space.pt16)) { content() }
+        Box(modifier.width(375.dp).background(JRColor.BgPage.color).padding(Space.pt16)) { content() }
     }
 }

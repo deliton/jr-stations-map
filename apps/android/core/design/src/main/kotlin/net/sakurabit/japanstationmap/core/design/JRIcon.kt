@@ -14,34 +14,19 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.Dp
 
 @Composable
-fun JRIcon(
-    icon: JRIcons,
-    size: Dp,
-    color: Color,
-    modifier: Modifier = Modifier,
-) {
+fun JRIcon(icon: JRIcons, size: Dp, color: Color, modifier: Modifier = Modifier) {
     Image(
         painter = painterResource(icon.resource),
         contentDescription = null,
         modifier = modifier.size(size),
-        colorFilter = ColorFilter.tint(color),
+        colorFilter = ColorFilter.tint(color)
     )
 }
 
-data class IconTileLook(
-    val icon: JRIcons,
-    val iconSize: Dp,
-    val foreground: Color,
-    val background: Color,
-)
+data class IconTileLook(val icon: JRIcons, val iconSize: Dp, val foreground: Color, val background: Color)
 
 @Composable
-fun IconTile(
-    look: IconTileLook,
-    size: Dp,
-    shape: Shape,
-    modifier: Modifier = Modifier,
-) {
+fun IconTile(look: IconTileLook, size: Dp, shape: Shape, modifier: Modifier = Modifier) {
     Box(modifier.size(size).background(look.background, shape), contentAlignment = Alignment.Center) {
         JRIcon(look.icon, look.iconSize, look.foreground)
     }

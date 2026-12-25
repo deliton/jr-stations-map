@@ -40,7 +40,7 @@ import androidx.compose.ui.unit.dp
 fun SearchBar(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    placeholder: String = stringResource(R.string.design_search_stations),
+    placeholder: String = stringResource(R.string.design_search_stations)
 ) {
     PlainButton(onClick, modifier.fillMaxWidth()) {
         Row(
@@ -50,35 +50,29 @@ fun SearchBar(
                     .heightIn(min = Size.buttonLarge)
                     .padding(horizontal = Space.pt16),
             horizontalArrangement = Arrangement.spacedBy(Space.pt10),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             JRIcon(JRIcons.Search, Size.icon, JRColor.OnFloating.color)
             JRText(
                 text = placeholder,
                 style = JRTextStyle.Placeholder,
                 color = JRColor.OnFloatingSecondary.color,
-                modifier = Modifier.weight(1f).padding(end = Space.pt10),
+                modifier = Modifier.weight(1f).padding(end = Space.pt10)
             )
         }
     }
 }
 
-data class SearchFieldState(
-    val text: String,
-    val isEditing: Boolean,
-)
+data class SearchFieldState(val text: String, val isEditing: Boolean)
 
-class SearchFieldActions(
-    val onText: (String) -> Unit,
-    val onEditing: (Boolean) -> Unit,
-)
+class SearchFieldActions(val onText: (String) -> Unit, val onEditing: (Boolean) -> Unit)
 
 @Composable
 fun SearchField(
     state: SearchFieldState,
     actions: SearchFieldActions,
     modifier: Modifier = Modifier,
-    placeholder: String = stringResource(R.string.design_search_everything),
+    placeholder: String = stringResource(R.string.design_search_everything)
 ) {
     val shape = ContinuousShape(Radius.pt14)
     val border = if (state.isEditing) JRColor.Accent.color else JRColor.SurfaceSunken.color
@@ -90,7 +84,7 @@ fun SearchField(
                 .heightIn(min = Size.searchField)
                 .padding(start = Space.pt14, end = Space.pt8),
         horizontalArrangement = Arrangement.spacedBy(Space.pt10),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         JRIcon(JRIcons.Search, Size.icon, JRColor.Ink.color)
         SearchInput(state, actions, placeholder, Modifier.weight(1f))
@@ -103,7 +97,7 @@ private fun SearchInput(
     state: SearchFieldState,
     actions: SearchFieldActions,
     placeholder: String,
-    modifier: Modifier,
+    modifier: Modifier = Modifier
 ) {
     var isFocused by remember { mutableStateOf(false) }
     val focus = rememberFieldFocus(state.isEditing, isFocused)
@@ -131,15 +125,12 @@ private fun SearchInput(
                 }
                 field()
             }
-        },
+        }
     )
 }
 
 @Composable
-private fun rememberFieldText(
-    text: String,
-    onText: (String) -> Unit,
-): TextFieldState {
+private fun rememberFieldText(text: String, onText: (String) -> Unit): TextFieldState {
     val field = rememberTextFieldState(text)
     val send by rememberUpdatedState(onText)
     var sent by remember { mutableStateOf(text) }
@@ -161,10 +152,7 @@ private fun rememberFieldText(
 }
 
 @Composable
-private fun rememberFieldFocus(
-    isEditing: Boolean,
-    isFocused: Boolean,
-): FocusRequester {
+private fun rememberFieldFocus(isEditing: Boolean, isFocused: Boolean): FocusRequester {
     val focus = remember { FocusRequester() }
     val manager = LocalFocusManager.current
     var last by remember { mutableStateOf(isEditing) }
@@ -184,7 +172,7 @@ private fun ClearButton(onClick: () -> Unit) {
         IconTile(
             look = IconTileLook(JRIcons.Close, Size.iconXS, JRColor.Ink.color, JRColor.ControlSubtle.color),
             size = 32.dp,
-            shape = CircleShape,
+            shape = CircleShape
         )
     }
 }
@@ -194,7 +182,7 @@ fun SearchHeader(
     state: SearchFieldState,
     actions: SearchFieldActions,
     onBack: () -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     Row(
         modifier =
@@ -204,7 +192,7 @@ fun SearchHeader(
                 .bottomDivider(JRColor.SurfaceSunken.color)
                 .padding(start = Space.pt16, top = Space.pt16, end = Space.pt16, bottom = Space.pt10),
         horizontalArrangement = Arrangement.spacedBy(Space.pt8),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         JRIconButton(JRIcons.Back, stringResource(R.string.design_back), JRIconButtonKind.plain, onBack)
         SearchField(state, actions, Modifier.weight(1f))

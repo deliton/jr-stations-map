@@ -56,7 +56,7 @@ val PlaceCategory.tint: JRColor
     get() =
         when (this) {
             PlaceCategory.Temple, PlaceCategory.Shrine, PlaceCategory.Castle, PlaceCategory.Garden,
-            PlaceCategory.Historic,
+            PlaceCategory.Historic
             -> JRColor.History
 
             PlaceCategory.Food, PlaceCategory.Roadside -> JRColor.CategoryFood

@@ -12,14 +12,13 @@ object LineBreaks {
 
     fun apply(text: CharSequence): Boolean = hyphen.containsMatchIn(text)
 
-    fun afterHyphens(text: AnnotatedString): AnnotatedString =
-        buildAnnotatedString {
-            var start = 0
-            for (match in hyphen.findAll(text)) {
-                append(text.subSequence(start, match.range.first))
-                withStyle(SpanStyle(letterSpacing = 0.sp)) { append(OPPORTUNITY) }
-                start = match.range.first
-            }
-            append(text.subSequence(start, text.length))
+    fun afterHyphens(text: AnnotatedString): AnnotatedString = buildAnnotatedString {
+        var start = 0
+        for (match in hyphen.findAll(text)) {
+            append(text.subSequence(start, match.range.first))
+            withStyle(SpanStyle(letterSpacing = 0.sp)) { append(OPPORTUNITY) }
+            start = match.range.first
         }
+        append(text.subSequence(start, text.length))
+    }
 }

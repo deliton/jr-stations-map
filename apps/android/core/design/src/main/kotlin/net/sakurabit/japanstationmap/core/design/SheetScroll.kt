@@ -10,15 +10,9 @@ import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 
 @Composable
-fun SheetScroll(
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
-    if (isAccessibilitySize()) {
-        Column(modifier.verticalScroll(rememberScrollState())) { content() }
-    } else {
-        Column(modifier) { content() }
-    }
+fun SheetScroll(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    val scroll = if (isAccessibilitySize()) Modifier.verticalScroll(rememberScrollState()) else Modifier
+    Column(modifier.then(scroll)) { content() }
 }
 
 @Composable
@@ -26,7 +20,7 @@ fun HeightLimit(
     limit: Dp,
     modifier: Modifier = Modifier,
     extra: () -> Float = { 0f },
-    content: @Composable () -> Unit,
+    content: @Composable () -> Unit
 ) {
     Layout(content, modifier) { measurables, constraints ->
         val lift = extra()

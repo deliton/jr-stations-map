@@ -14,18 +14,12 @@ import androidx.compose.ui.semantics.hideFromAccessibility
 import androidx.compose.ui.semantics.semantics
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 
-data class GlossaryTerm(
-    val term: LocalizedText,
-    val definition: LocalizedText,
-) {
+data class GlossaryTerm(val term: LocalizedText, val definition: LocalizedText) {
     val id: String get() = term.japanese
 }
 
 @Composable
-fun GlossaryCard(
-    entry: GlossaryTerm,
-    modifier: Modifier = Modifier,
-) {
+fun GlossaryCard(entry: GlossaryTerm, modifier: Modifier = Modifier) {
     Column(
         modifier =
             modifier
@@ -33,7 +27,7 @@ fun GlossaryCard(
                 .background(JRColor.Surface.color, ContinuousShape(Radius.pt16))
                 .padding(Space.pt16)
                 .semantics(mergeDescendants = true) {},
-        verticalArrangement = Arrangement.spacedBy(Space.pt6),
+        verticalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.pt10)) {
             JRText(entry.term.resolved(), JRTextStyle.Term, JRColor.Ink.color, Modifier.alignByBaseline())
@@ -42,7 +36,7 @@ fun GlossaryCard(
                     text = entry.term.counterpart(),
                     style = JRTextStyle.JpTerm,
                     color = JRColor.HistoryText.color,
-                    modifier = Modifier.alignByBaseline().semantics { hideFromAccessibility() },
+                    modifier = Modifier.alignByBaseline().semantics { hideFromAccessibility() }
                 )
             }
         }
@@ -51,21 +45,18 @@ fun GlossaryCard(
 }
 
 @Composable
-fun GlossaryList(
-    entries: List<GlossaryTerm>,
-    modifier: Modifier = Modifier,
-) {
+fun GlossaryList(entries: List<GlossaryTerm>, modifier: Modifier = Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt10)) {
         Row(Modifier.fillMaxWidth().padding(horizontal = Space.pt4)) {
             SectionTitle(
                 title = stringResource(R.string.design_glossary),
-                modifier = Modifier.weight(1f).padding(end = Space.pt16).alignByBaseline(),
+                modifier = Modifier.weight(1f).padding(end = Space.pt16).alignByBaseline()
             )
             JRText(
                 text = pluralStringResource(R.plurals.design_glossary_terms, entries.size, entries.size),
                 style = JRTextStyle.Caption,
                 color = JRColor.TextSecondary.color,
-                modifier = Modifier.alignByBaseline(),
+                modifier = Modifier.alignByBaseline()
             )
         }
         for (entry in entries) GlossaryCard(entry)
