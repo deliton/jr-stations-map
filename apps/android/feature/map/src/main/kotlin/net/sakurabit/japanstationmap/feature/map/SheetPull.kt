@@ -34,6 +34,7 @@ class SheetPull(travel: Double = 0.0) {
     var full by mutableDoubleStateOf(0.0)
 
     val ceiling: Double get() = if (full > 0) full * TALLEST else Double.POSITIVE_INFINITY
+    val fits: Boolean get() = rest < ceiling - 1
     val room: Double get() = max(full - rest, 0.0)
     val lift: Double get() = min(max(travel, 0.0), room)
     val drop: Double get() = min(max(-travel, 0.0), rest)

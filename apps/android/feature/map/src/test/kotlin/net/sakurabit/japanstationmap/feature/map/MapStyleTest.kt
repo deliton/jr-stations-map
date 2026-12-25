@@ -56,6 +56,24 @@ class MapStyleTest {
         assertEquals(wanted + marks, order.filter { it in wanted + marks })
     }
 
+    @Test
+    fun theGroundAloneKeepsTheMapAndDropsTheRailway() {
+        val full = MapStyle.json(template, isDark = false, isJapanese = true)
+        val ground = JsonParser.parseString(MapStyle.ground(full)).asJsonObject
+        val kept = ground["layers"].asJsonArray.map { it.asJsonObject["id"].asString }
+        assertEquals(setOf("base"), ground["sources"].asJsonObject.keySet())
+        assertTrue(kept.containsAll(listOf("land", "water", "road-main", "city")))
+        assertTrue(kept.none { it in listOf("line", "casing", "station", "hub", "user", "glow-0") })
+        assertEquals(kept, layers().map { it["id"].asString }.filter { it in kept })
+    }
+
+    @Test
+    fun theLightAroundTheExpressLinesEndsFlat() {
+        for (layer in layers().filter { it["id"].asString.startsWith("glow") }) {
+            assertEquals("butt", layer["layout"].asJsonObject["line-cap"].asString)
+        }
+    }
+
     private fun names(isJapanese: Boolean): List<String> {
         val city = layers(isJapanese).first { it["id"].asString == "city" }
         val field: JsonArray = city["layout"].asJsonObject["text-field"].asJsonArray

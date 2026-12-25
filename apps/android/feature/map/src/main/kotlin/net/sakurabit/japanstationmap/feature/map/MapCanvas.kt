@@ -56,16 +56,11 @@ fun MapCanvas(scene: MapScene, engine: MapEngine, onTap: (PlanePoint) -> Unit, m
 
 @Composable
 private fun DressMap(engine: MapEngine) {
-    val assets = LocalContext.current.assets
+    val context = LocalContext.current
     val isDark = isDarkMode()
     val isJapanese = isJapanese()
     LaunchedEffect(engine, isDark, isJapanese) {
-        val style =
-            withContext(Dispatchers.IO) {
-                val template = assets.open(MapStyle.ASSET).bufferedReader().use { it.readText() }
-                MapStyle.json(template, isDark, isJapanese)
-            }
-        engine.dress(style)
+        engine.dress(withContext(Dispatchers.IO) { MapStyle.read(context, isDark, isJapanese) })
     }
 }
 

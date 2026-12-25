@@ -34,7 +34,7 @@ import net.sakurabit.japanstationmap.core.design.resolved
 import net.sakurabit.japanstationmap.core.location.StationTrip
 
 sealed interface MapRoute {
-    data class Station(val id: String) : MapRoute
+    data class Station(val id: String, val isPulled: Boolean = false) : MapRoute
 
     data class Nearby(val id: String) : MapRoute
 

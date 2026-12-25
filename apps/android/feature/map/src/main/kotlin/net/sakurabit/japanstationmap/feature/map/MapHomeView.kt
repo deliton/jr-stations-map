@@ -60,7 +60,7 @@ fun MapHomeView(
         MapFoot(onHeight = { bottom = it / density.toDouble() }, Modifier.align(Alignment.BottomCenter))
         MapPanel(
             scene = scene,
-            room = SheetRoom(maxHeight, under),
+            room = SheetRoom(maxHeight - under, under, isCovered),
             onOpen = onOpen,
             onLocate = { scope.launch { scene.locate() } },
             modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = under)
