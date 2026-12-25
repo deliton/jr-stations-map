@@ -48,7 +48,7 @@ fun NamePair(
 }
 
 @Composable
-private fun SharedLine(gap: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+fun SharedLine(gap: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Layout(content, modifier) { measurables, constraints ->
         val space = gap.roundToPx()
         val items = shareLine(measurables, constraints.maxWidth - space)

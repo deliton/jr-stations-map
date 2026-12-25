@@ -5,10 +5,7 @@ import org.json.JSONObject
 
 object IosFiles {
     private val repository = File(checkNotNull(System.getProperty("jr.repository")))
-    private val app =
-        listOf("apps/ios/JRStationsMap", "JRStationsMap")
-            .map { File(repository, it) }
-            .first { File(it, "Assets.xcassets").isDirectory }
+    private val app = File(repository, "apps/ios/JRStationsMap")
 
     val database = File(checkNotNull(System.getProperty("jr.database")))
 

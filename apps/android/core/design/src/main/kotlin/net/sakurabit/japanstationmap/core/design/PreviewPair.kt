@@ -1,6 +1,5 @@
 package net.sakurabit.japanstationmap.core.design
 
-import android.content.res.Configuration
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -9,14 +8,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalConfiguration
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import java.util.Locale
 
 enum class PreviewGround(val color: JRColor) {
     Page(JRColor.BgPage),
@@ -27,6 +21,7 @@ enum class PreviewGround(val color: JRColor) {
 
 class JRPreview(val name: String, val content: @Composable () -> Unit) {
     val fileName: String get() = name.replace(Regex("[^A-Za-z0-9]+"), "-") + ".1.png"
+    val isJapanese: Boolean get() = "Japanese" in name
 
     companion object {
         fun matching(previews: List<JRPreview>, query: String): List<JRPreview> =
@@ -49,19 +44,6 @@ fun PreviewPair(
             }
         }
     }
-}
-
-@Composable
-fun Japanese(content: @Composable () -> Unit) {
-    val base = LocalConfiguration.current
-    val configuration = remember(base) { Configuration(base).apply { setLocale(Locale.JAPAN) } }
-    val context = LocalContext.current
-    val resources = remember(context, configuration) { context.createConfigurationContext(configuration).resources }
-    CompositionLocalProvider(
-        LocalConfiguration provides configuration,
-        LocalResources provides resources,
-        content = content
-    )
 }
 
 @Composable
