@@ -23,7 +23,7 @@ abstract class NameDatabaseVersion : DefaultTask() {
 }
 
 val nameDatabaseVersion = tasks.register<NameDatabaseVersion>("nameDatabaseVersion") {
-    database = layout.settingsDirectory.file(providers.gradleProperty("jr.database"))
+    database = sharedDatabase
 }
 
 android {
@@ -34,13 +34,6 @@ android {
 
 androidComponents.onVariants { variant ->
     variant.sources.assets?.addGeneratedSourceDirectory(nameDatabaseVersion, NameDatabaseVersion::output)
-}
-
-configurations.matching { it.name.endsWith("UnitTestRuntimeClasspath") }.configureEach {
-    resolutionStrategy.dependencySubstitution {
-        substitute(module("androidx.sqlite:sqlite-bundled"))
-            .using(module(libs.androidx.sqlite.bundled.jvm.get().toString()))
-    }
 }
 
 dependencies {

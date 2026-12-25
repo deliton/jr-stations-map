@@ -57,7 +57,8 @@ object HistorySample {
                 title = null,
                 text = LocalizedText(
                     japanese = "1934年、室戸台風接近による強風で下京区役所が倒壊した。",
-                    english = "In 1934, strong winds from an approaching typhoon knocked down the Shimogyō-ku ward office.",
+                    english = "In 1934, strong winds from an approaching typhoon " +
+                        "knocked down the Shimogyō-ku ward office.",
                 ),
                 sourceId = "S2",
             ),
