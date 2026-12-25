@@ -515,10 +515,17 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+  android:
+    name: Android
+    needs: changes
+    uses: ./.github/workflows/android.yml
+    with:
+      base_sha: ${{ needs.changes.outputs.base_sha }}
+
   gate:
     name: Quality gate
     if: always()
-    needs: [plan, changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui]
+    needs: [plan, changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui, android]
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
