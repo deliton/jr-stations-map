@@ -31,11 +31,7 @@ class LocationFlowTest {
     private fun named(station: String) {
         val end = System.currentTimeMillis() + 30_000
         while (sheet() != station) {
-            check(System.currentTimeMillis() < end) {
-                "${sheet()} in the sheet, not $station, with ${phone.tagged(
-                    "map.station."
-                )} and ${phone.words("map.status")}"
-            }
+            check(System.currentTimeMillis() < end) { "${sheet()} in the sheet, not $station" }
             Thread.sleep(100)
             phone.compose.waitForIdle()
         }
