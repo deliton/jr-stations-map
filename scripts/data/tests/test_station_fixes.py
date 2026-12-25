@@ -18,7 +18,7 @@ import wikidata
 
 ROOT = Path(__file__).resolve().parents[3]
 DATA = ROOT / "data"
-DATABASE = ROOT / "JRStationsMap" / "Stations" / "jr-stations.sqlite"
+DATABASE = ROOT / "database" / "jr-stations.sqlite"
 JR = {"Q502125"}
 KINTETSU = "Q1531085"
 

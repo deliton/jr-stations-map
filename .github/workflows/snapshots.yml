@@ -18,7 +18,7 @@ env:
   XCODE_VERSION: "16.4"
   SIMULATOR: iPhone 16
   SOURCE_PACKAGES: build/SourcePackages
-  SNAPSHOT_DIR: JRStationsMapTests/__Snapshots__
+  SNAPSHOT_DIR: apps/ios/JRStationsMapTests/__Snapshots__
 
 jobs:
   pause:
@@ -67,7 +67,7 @@ jobs:
       - name: Key the Swift package cache
         id: packages
         run: |
-          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
+          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' apps/ios/JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
           echo "key=spm-xcode-$XCODE_VERSION-$key" >> "$GITHUB_OUTPUT"
       - name: Swift packages
         uses: actions/cache/restore@v6

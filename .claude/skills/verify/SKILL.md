@@ -41,7 +41,7 @@ Push as soon as the change is ready and these pass. CI runs the rest on the new 
 For a bug fix the strongest evidence is a test that fails on the base code and passes on the branch.
 
 1. Write the test and commit the fix.
-2. In a worktree at the base: `git worktree add /tmp/base origin/main`, copy the new test file into it, and run it there with `PROJECT_DIR=/tmp/base DERIVED_DATA=/tmp/base/build/DerivedData scripts/quality/xcode.sh unit /tmp/base/build/unit.xcresult` (or `ui ... JRStationsMapUITests/<Class>`). Record the failure.
+2. In a worktree at the base: `git worktree add /tmp/base origin/main`, copy the new test file into it, and run it there with `PROJECT_DIR=/tmp/base/apps/ios DERIVED_DATA=/tmp/base/build/DerivedData scripts/quality/xcode.sh unit /tmp/base/build/unit.xcresult` (or `ui ... JRStationsMapUITests/<Class>`). Record the failure.
 3. Run the same test on the branch and record the pass.
 4. `git worktree remove --force /tmp/base`.
 
