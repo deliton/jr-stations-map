@@ -42,7 +42,8 @@ jobs:
           [ "$($A shell getprop sys.boot_completed | tr -d '\r')" = 1 ]
           $A install -t "$(find apps/android/feature/map -name '*androidTest.apk')"
           P=net.sakurabit.japanstationmap.feature.map.test
-          $A shell am instrument -w $P/androidx.test.runner.AndroidJUnitRunner 2>&1 | tee lab/run.txt
+          (sleep 200; for i in 1 2 3; do $A shell "kill -3 \$(pidof $P)"; sleep 3; done; $A shell top -b -n 1 -m 12 > lab/top.txt; $A logcat -d -s ActivityManager art zygote64 | tail -40 > lab/art.txt; $A root; sleep 3; $A shell 'cat $(ls -t /data/anr/* | head -1)' | head -400 > lab/threads.txt) &
+          timeout 420 $A shell am instrument -w $P/androidx.test.runner.AndroidJUnitRunner 2>&1 | tee lab/run.txt || true
           $A pull /sdcard/Android/data/$P/files/pictures/. lab/ || true
           $A logcat -d | grep -iE "Mbgl|maplibre|AndroidRuntime" | tail -300 > lab/log.txt || true
       - name: Keep
