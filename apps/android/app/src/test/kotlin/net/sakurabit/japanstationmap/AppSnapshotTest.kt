@@ -1,5 +1,7 @@
 package net.sakurabit.japanstationmap
 
+import android.graphics.Insets
+import android.view.WindowInsets
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.requiredSize
@@ -14,6 +16,7 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.unit.dp
+import androidx.core.view.WindowCompat
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.github.takahirom.roborazzi.captureRoboImage
 import net.sakurabit.japanstationmap.core.data.HistorySample
@@ -45,9 +48,21 @@ class AppSnapshotTest {
         }
     }
 
+    private fun phoneInsets(): WindowInsets {
+        val density = compose.activity.resources.displayMetrics.density.toInt()
+        return WindowInsets.Builder()
+            .setInsets(WindowInsets.Type.statusBars(), Insets.of(0, STATUS_BAR * density, 0, 0))
+            .setInsets(WindowInsets.Type.navigationBars(), Insets.of(0, 0, 0, HOME_BAR * density))
+            .build()
+    }
+
     @Test
     fun splash() {
+        val activity = compose.activity
+        activity.runOnUiThread { WindowCompat.enableEdgeToEdge(activity.window) }
         compose.setContent { Phone { SplashScreen(isAnimated = false) } }
+        activity.runOnUiThread { activity.window.decorView.dispatchApplyWindowInsets(phoneInsets()) }
+        compose.waitForIdle()
         compose.onNodeWithTag("phone").captureRoboImage("src/test/snapshots/Splash-Drawn.png")
     }
 
@@ -76,5 +91,10 @@ class AppSnapshotTest {
     fun theSplashSpeaksJapanese() {
         compose.setContent { SplashScreen(isAnimated = false) }
         compose.onNodeWithText("駅と歴史と、まちの物語").assertIsDisplayed()
+    }
+
+    private companion object {
+        const val STATUS_BAR = 54
+        const val HOME_BAR = 34
     }
 }

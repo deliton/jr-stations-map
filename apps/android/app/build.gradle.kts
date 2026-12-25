@@ -21,6 +21,7 @@ dependencies {
     implementation(project(":feature:places"))
     implementation(project(":feature:station"))
     implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     testImplementation(testFixtures(project(":core:data")))
