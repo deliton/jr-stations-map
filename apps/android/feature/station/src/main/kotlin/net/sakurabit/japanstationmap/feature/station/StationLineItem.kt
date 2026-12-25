@@ -10,7 +10,7 @@ data class StationLineItem(
     val name: LocalizedText,
     val colorHex: String?,
     val towards: LineTowards,
-    val stretch: LineStretch,
+    val stretch: LineStretch
 ) {
     val directions: LineTowards
         get() {
@@ -31,7 +31,7 @@ data class StationLineItem(
                 name = line.name,
                 colorHex = line.colorHex,
                 towards = LineTowards(line.towardStart, line.towardEnd),
-                stretch = stretch,
+                stretch = stretch
             )
         }
     }

@@ -25,57 +25,58 @@ import net.sakurabit.japanstationmap.core.data.LineProfile
 import net.sakurabit.japanstationmap.core.data.LineSummary
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.design.ContinuousShape
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRIcon
 import net.sakurabit.japanstationmap.core.design.JRIcons
 import net.sakurabit.japanstationmap.core.design.JRText
 import net.sakurabit.japanstationmap.core.design.JRTextStyle
-import net.sakurabit.japanstationmap.core.design.JRTheme
 import net.sakurabit.japanstationmap.core.design.LineBar
 import net.sakurabit.japanstationmap.core.design.LineColor
-import net.sakurabit.japanstationmap.core.design.LocalIsJapanese
 import net.sakurabit.japanstationmap.core.design.Radius
 import net.sakurabit.japanstationmap.core.design.RailLine
+import net.sakurabit.japanstationmap.core.design.SearchRowButton
+import net.sakurabit.japanstationmap.core.design.SectionTitle
 import net.sakurabit.japanstationmap.core.design.Size
 import net.sakurabit.japanstationmap.core.design.Space
-import net.sakurabit.japanstationmap.core.design.rowClickable
+import net.sakurabit.japanstationmap.core.design.TextFit
+import net.sakurabit.japanstationmap.core.design.counterpart
+import net.sakurabit.japanstationmap.core.design.resolved
 
 private const val SMALLEST_SYMBOL = 0.6f
 
 @Composable
-fun LineHeader(profile: LineProfile, modifier: Modifier = Modifier) {
-    val isJapanese = LocalIsJapanese.current
+internal fun LineHeader(profile: LineProfile, modifier: Modifier = Modifier) {
     Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Space.pt8)) {
         Row(
             horizontalArrangement = Arrangement.spacedBy(Space.pt12),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             LineSymbolMark(profile.symbol, LineColor.color(profile.line.colorHex))
             LineNames(profile.line.name)
         }
         JRText(
-            text = profile.line.direction.resolved(isJapanese),
-            style = JRTextStyle.cardTitle,
-            color = JRTheme.colors.ink,
+            text = profile.line.direction.resolved(),
+            style = JRTextStyle.CardTitle,
+            color = JRColor.Ink.color
         )
-        LineMeta(LineLayout.stationCount(profile), profile.line.operatorName.resolved(isJapanese))
+        LineMeta(LineLayout.stationCount(profile), profile.line.operatorName.resolved())
     }
 }
 
 @Composable
 private fun LineNames(name: LocalizedText) {
-    val isJapanese = LocalIsJapanese.current
     Column(verticalArrangement = Arrangement.spacedBy(Space.pt2)) {
         JRText(
-            text = name.resolved(isJapanese),
-            style = JRTextStyle.titlePage,
-            color = JRTheme.colors.ink,
-            modifier = Modifier.semantics { heading() },
+            text = name.resolved(),
+            style = JRTextStyle.TitlePage,
+            color = JRColor.Ink.color,
+            modifier = Modifier.semantics { heading() }
         )
         JRText(
-            text = name.counterpart(isJapanese),
-            style = JRTextStyle.jpEyebrow,
-            color = JRTheme.colors.textSecondary,
-            modifier = Modifier.clearAndSetSemantics {},
+            text = name.counterpart(),
+            style = JRTextStyle.JpEyebrow,
+            color = JRColor.TextSecondary.color,
+            modifier = Modifier.clearAndSetSemantics {}
         )
     }
 }
@@ -84,12 +85,12 @@ private fun LineNames(name: LocalizedText) {
 private fun LineMeta(count: Int, operatorName: String) {
     Row(
         modifier = Modifier.semantics(mergeDescendants = true) {},
-        horizontalArrangement = Arrangement.spacedBy(Space.pt6),
+        horizontalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
-        val color = JRTheme.colors.textLabel
-        JRText(pluralStringResource(R.plurals.line_station_count, count, count), JRTextStyle.subtitle, color)
-        JRText("·", JRTextStyle.subtitle, color, Modifier.clearAndSetSemantics {})
-        JRText(operatorName, JRTextStyle.subtitle, color)
+        val color = JRColor.TextLabel.color
+        JRText(pluralStringResource(R.plurals.line_station_count, count, count), JRTextStyle.Subtitle, color)
+        JRText("·", JRTextStyle.Subtitle, color, Modifier.clearAndSetSemantics {})
+        JRText(operatorName, JRTextStyle.Subtitle, color)
     }
 }
 
@@ -99,19 +100,18 @@ private fun LineSymbolMark(symbol: String?, color: Color) {
     val look = if (symbol == null) {
         Modifier.background(color, shape)
     } else {
-        Modifier.background(JRTheme.colors.surface, shape).border(5.dp, color, shape)
+        Modifier.background(JRColor.Surface.color, shape).border(5.dp, color, shape)
     }
     Box(Modifier.size(48.dp).then(look).clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
         if (symbol == null) {
-            JRIcon(JRIcons.Line, Size.icon, JRTheme.colors.onColor)
+            JRIcon(JRIcons.Line, Size.icon, JRColor.OnColored.color)
         } else {
             JRText(
                 text = symbol,
-                style = JRTextStyle.heading,
-                color = JRTheme.colors.ink,
+                style = JRTextStyle.Heading,
+                color = JRColor.Ink.color,
                 modifier = Modifier.padding(Space.pt4),
-                maxLines = 1,
-                minimumScale = SMALLEST_SYMBOL,
+                fit = TextFit(maxLines = 1, minScale = SMALLEST_SYMBOL)
             )
         }
     }
@@ -143,14 +143,14 @@ data class LineRelations(val isPopularName: Boolean, val rows: List<LineRelation
 }
 
 @Composable
-fun LineRelationsCard(relations: LineRelations, onOpen: (String) -> Unit, modifier: Modifier = Modifier) {
+internal fun LineRelationsCard(relations: LineRelations, onOpen: (String) -> Unit, modifier: Modifier = Modifier) {
     val title = if (relations.isPopularName) R.string.line_official else R.string.line_popular
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt8)) {
-        SectionHeading(stringResource(title), Modifier.padding(horizontal = Space.pt4))
+        SectionTitle(stringResource(title), Modifier.padding(horizontal = Space.pt4))
         Column(
             Modifier
-                .background(JRTheme.colors.surface, ContinuousShape(Radius.pt18))
-                .padding(vertical = Space.pt4),
+                .background(JRColor.Surface.color, ContinuousShape(Radius.pt18))
+                .padding(vertical = Space.pt4)
         ) {
             relations.rows.forEach { LineLinkRow(it, onOpen) }
         }
@@ -159,21 +159,21 @@ fun LineRelationsCard(relations: LineRelations, onOpen: (String) -> Unit, modifi
 
 @Composable
 private fun LineLinkRow(relation: LineRelation, onOpen: (String) -> Unit) {
-    val isJapanese = LocalIsJapanese.current
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag(relation.identifier)
-            .rowClickable { onOpen(relation.line.id) }
-            .padding(horizontal = Space.pt16, vertical = Space.pt10),
-        horizontalArrangement = Arrangement.spacedBy(Space.pt12),
-        verticalAlignment = Alignment.CenterVertically,
+    SearchRowButton(
+        onClick = { onOpen(relation.line.id) },
+        modifier = Modifier.fillMaxWidth().testTag(relation.identifier)
     ) {
-        LineBar(RailLine.of(relation.line))
-        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.pt2)) {
-            JRText(relation.line.name.resolved(isJapanese), JRTextStyle.resultName, JRTheme.colors.ink)
-            JRText(relation.detail.resolved(isJapanese), JRTextStyle.meta, JRTheme.colors.textSecondary)
+        Row(
+            modifier = Modifier.padding(horizontal = Space.pt16, vertical = Space.pt10),
+            horizontalArrangement = Arrangement.spacedBy(Space.pt12),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            LineBar(RailLine.of(relation.line))
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.pt2)) {
+                JRText(relation.line.name.resolved(), JRTextStyle.ResultName, JRColor.Ink.color)
+                JRText(relation.detail.resolved(), JRTextStyle.Meta, JRColor.TextSecondary.color)
+            }
+            JRIcon(JRIcons.ChevronRight, Size.iconSM, JRColor.TextMuted.color)
         }
-        JRIcon(JRIcons.ChevronRight, Size.iconSM, JRTheme.colors.textMuted)
     }
 }

@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -31,6 +32,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.unit.dp
 import net.sakurabit.japanstationmap.core.data.LineGroupKind
 import net.sakurabit.japanstationmap.core.data.LineLayout
@@ -38,14 +41,18 @@ import net.sakurabit.japanstationmap.core.data.LineStop
 import net.sakurabit.japanstationmap.core.data.LineStopGroup
 import net.sakurabit.japanstationmap.core.data.LineSummary
 import net.sakurabit.japanstationmap.core.design.ContinuousShape
+import net.sakurabit.japanstationmap.core.design.Eyebrow
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRText
 import net.sakurabit.japanstationmap.core.design.JRTextStyle
-import net.sakurabit.japanstationmap.core.design.JRTheme
 import net.sakurabit.japanstationmap.core.design.LineColor
-import net.sakurabit.japanstationmap.core.design.LocalIsJapanese
 import net.sakurabit.japanstationmap.core.design.Radius
+import net.sakurabit.japanstationmap.core.design.SearchRowButton
 import net.sakurabit.japanstationmap.core.design.Space
-import net.sakurabit.japanstationmap.core.design.rowClickable
+import net.sakurabit.japanstationmap.core.design.counterpart
+import net.sakurabit.japanstationmap.core.design.resolved
+
+private val evenDigits = SpanStyle(fontFeatureSettings = "tnum")
 
 data class LineStopPosition(val isFirst: Boolean, val isLast: Boolean) {
     constructor(index: Int, count: Int) : this(isFirst = index == 0, isLast = index == count - 1)
@@ -57,51 +64,61 @@ data class LineRailLook(val line: LineSummary, val hasTitles: Boolean, val onOpe
 }
 
 @Composable
-fun LineGroupTitle(group: LineStopGroup, modifier: Modifier = Modifier) {
-    JRText(
-        text = groupTitle(group.kind).uppercase(),
-        style = JRTextStyle.eyebrow,
-        color = JRTheme.colors.textSecondary,
+internal fun LineGroupTitle(group: LineStopGroup, modifier: Modifier = Modifier) {
+    Eyebrow(
+        text = groupTitle(group.kind),
+        color = JRColor.TextSecondary.color,
         modifier = modifier
             .padding(horizontal = Space.pt4)
             .testTag("line.group.title.${group.id}")
-            .semantics { heading() },
+            .semantics { heading() }
     )
 }
 
 @Composable
 private fun groupTitle(kind: LineGroupKind): String = when (kind) {
     LineGroupKind.Main -> stringResource(R.string.line_main)
+
     is LineGroupKind.Part -> stringResource(R.string.line_part, kind.number)
+
     is LineGroupKind.Branch -> kind.junction?.let {
-        stringResource(R.string.line_branch_from, it.resolved(LocalIsJapanese.current))
+        stringResource(R.string.line_branch_from, it.resolved())
     } ?: stringResource(R.string.line_branch)
 }
 
 @Composable
-fun LineStopRow(stop: LineStop, position: LineStopPosition, look: LineRailLook, modifier: Modifier = Modifier) {
-    val isJapanese = LocalIsJapanese.current
+internal fun LineStopRow(
+    stop: LineStop,
+    position: LineStopPosition,
+    look: LineRailLook,
+    modifier: Modifier = Modifier
+) {
+    val card = modifier.fillMaxWidth().cardPart(JRColor.Surface.color, position)
+    SearchRowButton({ look.onOpen(stop.station.id) }, card.testTag("line.stop.${stop.station.id}")) {
+        LineStopContent(stop, position, look.color)
+    }
+}
+
+@Composable
+private fun LineStopContent(stop: LineStop, position: LineStopPosition, color: Color) {
     Row(
-        modifier = modifier
-            .fillMaxWidth()
-            .cardPart(JRTheme.colors.surface, position)
-            .testTag("line.stop.${stop.station.id}")
-            .rowClickable { look.onOpen(stop.station.id) }
+        modifier = Modifier
             .height(IntrinsicSize.Min)
             .heightIn(min = 56.dp)
             .padding(horizontal = Space.pt16),
         horizontalArrangement = Arrangement.spacedBy(Space.pt12),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
-        LineRail(look.color, position)
+        LineRail(color, position)
         Column(
             modifier = Modifier.weight(1f).padding(vertical = Space.pt10),
-            verticalArrangement = Arrangement.spacedBy(Space.pt2),
+            verticalArrangement = Arrangement.spacedBy(Space.pt2)
         ) {
-            JRText(stop.station.name.resolved(isJapanese), JRTextStyle.resultName, JRTheme.colors.ink)
-            JRText(stop.station.name.counterpart(isJapanese), JRTextStyle.jpCaption, JRTheme.colors.textSecondary)
+            JRText(stop.station.name.resolved(), JRTextStyle.ResultName, JRColor.Ink.color)
+            JRText(stop.station.name.counterpart(), JRTextStyle.JpCaption, JRColor.TextSecondary.color)
         }
-        LineLayout.number(stop.code)?.let { StationNumberMark(it, look.color) }
+        Spacer(Modifier)
+        LineLayout.number(stop.code)?.let { StationNumberMark(it, color) }
     }
 }
 
@@ -117,7 +134,7 @@ private fun Modifier.cardPart(color: Color, position: LineStopPosition): Modifie
 
 @Composable
 private fun LineRail(color: Color, position: LineStopPosition) {
-    val ground = JRTheme.colors.surface
+    val ground = JRColor.Surface.color
     val dot = if (position.isFirst || position.isLast) 20.dp else 16.dp
     Canvas(Modifier.width(20.dp).fillMaxHeight().clearAndSetSemantics {}) {
         val stroke = 6.dp.toPx()
@@ -133,10 +150,10 @@ private fun StationNumberMark(number: String, color: Color) {
     val shape = ContinuousShape(Radius.pt6)
     Box(
         Modifier
-            .background(JRTheme.colors.surface, shape)
+            .background(JRColor.Surface.color, shape)
             .border(2.dp, color, shape)
-            .padding(horizontal = Space.pt6, vertical = Space.pt3),
+            .padding(horizontal = Space.pt6, vertical = Space.pt3)
     ) {
-        JRText(number, JRTextStyle.captionStrong.monospacedDigits(), JRTheme.colors.ink)
+        JRText(AnnotatedString(number, evenDigits), JRTextStyle.CaptionStrong, JRColor.Ink.color)
     }
 }

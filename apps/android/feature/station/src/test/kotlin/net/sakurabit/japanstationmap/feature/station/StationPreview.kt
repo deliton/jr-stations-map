@@ -13,6 +13,6 @@ object StationPreview {
         lines = lines,
         fact = TownFact.of(StationSample.town),
         history = HistorySample.kyoto,
-        places = emptyList(),
+        places = emptyList()
     )
 }

@@ -19,11 +19,11 @@ object StationWarmUp {
 }
 
 @Composable
-fun StationWarmUpPage(content: StationContent) {
+fun StationWarmUpPage(content: StationContent, modifier: Modifier = Modifier) {
     val scope = rememberCoroutineScope()
     val journey = remember(content) { StationJourney(content, scope) { null } }
     val slots = remember { StationSlots(StationExplore.none, StationActions.none, topInset = 0.dp) }
-    Box(Modifier.requiredSize(width = 393.dp, height = 852.dp).alpha(0f).clearAndSetSemantics {}) {
+    Box(modifier.requiredSize(width = 393.dp, height = 852.dp).alpha(0f).clearAndSetSemantics {}) {
         StationOverview(StationWalk(journey, journey.pages.first()), slots, isAnimated = false)
     }
 }

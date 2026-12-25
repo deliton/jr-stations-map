@@ -37,16 +37,18 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
+import kotlin.math.ceil
 import net.sakurabit.japanstationmap.core.data.LineStop
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRText
 import net.sakurabit.japanstationmap.core.design.JRTextStyle
-import net.sakurabit.japanstationmap.core.design.JRTheme
-import net.sakurabit.japanstationmap.core.design.LocalIsJapanese
-import net.sakurabit.japanstationmap.core.design.LocalReduceMotion
 import net.sakurabit.japanstationmap.core.design.Motion
 import net.sakurabit.japanstationmap.core.design.Size
 import net.sakurabit.japanstationmap.core.design.Space
-import kotlin.math.ceil
+import net.sakurabit.japanstationmap.core.design.TextFit
+import net.sakurabit.japanstationmap.core.design.counterpart
+import net.sakurabit.japanstationmap.core.design.reduceMotion
+import net.sakurabit.japanstationmap.core.design.resolved
 
 private const val SLOTS = 3
 private const val PRESSED_OPACITY = 0.6f
@@ -58,7 +60,12 @@ private const val TWO_LINES = "0\n0"
 data class StretchLook(val stretch: LineStretch, val color: Color, val landing: FocusRequester)
 
 @Composable
-fun StretchStrip(look: StretchLook, motion: StretchMotion, onOpen: (Int) -> Unit, modifier: Modifier = Modifier) {
+internal fun StretchStrip(
+    look: StretchLook,
+    motion: StretchMotion,
+    onOpen: (Int) -> Unit,
+    modifier: Modifier = Modifier
+) {
     val window = look.stretch.window
     Layout(
         modifier = modifier.clipToBounds(),
@@ -71,7 +78,7 @@ fun StretchStrip(look: StretchLook, motion: StretchMotion, onOpen: (Int) -> Unit
                 }
             }
             StretchMarker(look.color, look.stretch.isMoving)
-        },
+        }
     ) { measurables, constraints ->
         val slot = constraints.maxWidth / SLOTS.toFloat()
         val placeables = measurables.map { it.measure(Constraints.fixedWidth(ceil(slot).toInt())) }
@@ -88,9 +95,9 @@ fun StretchStrip(look: StretchLook, motion: StretchMotion, onOpen: (Int) -> Unit
 private fun StretchMarker(color: Color, isMoving: Boolean) {
     val size by animateFloatAsState(
         targetValue = if (isMoving) MOVING_SCALE else 1f,
-        animationSpec = Motion.snappy(LocalReduceMotion.current),
+        animationSpec = Motion.respecting(reduceMotion(), Motion.snappy())
     )
-    val ground = JRTheme.colors.surface
+    val ground = JRColor.Surface.color
     Canvas(Modifier.fillMaxWidth().height(Size.hit).clearAndSetSemantics {}) {
         scale(size) {
             drawCircle(color, radius = 14.dp.toPx())
@@ -101,16 +108,16 @@ private fun StretchMarker(color: Color, isMoving: Boolean) {
 }
 
 @Composable
-private fun StretchStopCell(cell: StretchCell, color: Color, onOpen: (Int) -> Unit, modifier: Modifier) {
+private fun StretchStopCell(cell: StretchCell, color: Color, onOpen: (Int) -> Unit, modifier: Modifier = Modifier) {
     val stop = cell.stop
     val hidden = if (cell.isVisible) Modifier else Modifier.clearAndSetSemantics {}
     if (stop == null) {
         JRText(
             text = stringResource(R.string.station_line_end),
-            style = JRTextStyle.smallLabel,
-            color = JRTheme.colors.textSecondary,
-            textAlign = TextAlign.Center,
-            modifier = hidden.fillMaxWidth().padding(top = Size.hit),
+            style = JRTextStyle.SmallLabel,
+            color = JRColor.TextSecondary.color,
+            fit = TextFit.centered,
+            modifier = hidden.fillMaxWidth().padding(top = Size.hit)
         )
         return
     }
@@ -122,7 +129,7 @@ private fun StretchStopCell(cell: StretchCell, color: Color, onOpen: (Int) -> Un
             .testTag("station.stop.${stop.station.id}")
             .semantics(mergeDescendants = true) { selected = cell.isSelected }
             .clickable(interaction, indication = null, enabled = cell.isVisible) { onOpen(cell.index) }
-            .alpha(if (isPressed && !cell.isSelected) PRESSED_OPACITY else 1f),
+            .alpha(if (isPressed && !cell.isSelected) PRESSED_OPACITY else 1f)
     ) {
         StretchTrack(cell, color)
         StretchStopLabel(stop, cell.role)
@@ -131,7 +138,7 @@ private fun StretchStopCell(cell: StretchCell, color: Color, onOpen: (Int) -> Un
 
 @Composable
 private fun StretchTrack(cell: StretchCell, color: Color) {
-    val ground = JRTheme.colors.surface
+    val ground = JRColor.Surface.color
     Canvas(Modifier.fillMaxWidth().height(Size.hit)) {
         if (cell.hasLineBefore) drawTrack(color, from = 0f, to = center.x)
         if (cell.hasLineAfter) drawTrack(color, from = center.x, to = size.width)
@@ -146,7 +153,6 @@ private fun DrawScope.drawTrack(color: Color, from: Float, to: Float) {
 
 @Composable
 private fun StretchStopLabel(stop: LineStop, role: StretchRole) {
-    val isJapanese = LocalIsJapanese.current
     val name = stop.station.name
     Box(
         modifier = Modifier
@@ -154,10 +160,10 @@ private fun StretchStopLabel(stop: LineStop, role: StretchRole) {
             .heightIn(min = 64.dp)
             .padding(horizontal = Space.pt4)
             .padding(bottom = Space.pt6),
-        contentAlignment = Alignment.TopCenter,
+        contentAlignment = Alignment.TopCenter
     ) {
         StretchStopText(role, TWO_LINES, " ", Modifier.alpha(0f).clearAndSetSemantics {})
-        StretchStopText(role, StopName.short(name.resolved(isJapanese)), StopName.short(name.counterpart(isJapanese)))
+        StretchStopText(role, StopName.short(name.resolved()), StopName.short(name.counterpart()))
     }
 }
 
@@ -167,28 +173,25 @@ private fun StretchStopText(role: StretchRole, name: String, counterpart: String
     Column(
         modifier = modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(Space.pt2),
-        horizontalAlignment = Alignment.CenterHorizontally,
+        horizontalAlignment = Alignment.CenterHorizontally
     ) {
         JRText(
             text = stringResource(role.title).uppercase(),
-            style = JRTextStyle.smallLabel,
-            color = JRTheme.colors.textSecondary,
+            style = JRTextStyle.SmallLabel,
+            color = JRColor.TextSecondary.color
         )
         JRText(
             text = name,
-            style = if (isCurrent) JRTextStyle.captionStrong else JRTextStyle.caption,
-            color = if (isCurrent) JRTheme.colors.ink else JRTheme.colors.textLabel,
-            textAlign = TextAlign.Center,
-            maxLines = 2,
-            minimumScale = SMALLEST_NAME,
+            style = if (isCurrent) JRTextStyle.CaptionStrong else JRTextStyle.Caption,
+            color = if (isCurrent) JRColor.Ink.color else JRColor.TextLabel.color,
+            fit = TextFit(maxLines = 2, align = TextAlign.Center, minScale = SMALLEST_NAME)
         )
         JRText(
             text = counterpart,
-            style = JRTextStyle.jpCaption,
-            color = JRTheme.colors.textSecondary,
-            textAlign = TextAlign.Center,
-            maxLines = 2,
-            modifier = Modifier.clearAndSetSemantics {},
+            style = JRTextStyle.JpCaption,
+            color = JRColor.TextSecondary.color,
+            fit = TextFit(maxLines = 2, align = TextAlign.Center),
+            modifier = Modifier.clearAndSetSemantics {}
         )
     }
 }

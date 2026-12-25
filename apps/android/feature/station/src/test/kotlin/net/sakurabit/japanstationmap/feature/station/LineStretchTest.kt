@@ -1,5 +1,6 @@
 package net.sakurabit.japanstationmap.feature.station
 
+import kotlin.math.abs
 import net.sakurabit.japanstationmap.core.data.LineProfile
 import net.sakurabit.japanstationmap.core.data.LineStop
 import net.sakurabit.japanstationmap.core.data.StationSample
@@ -9,7 +10,6 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import kotlin.math.abs
 
 class LineStretchTest {
     private val stops = listOf("yamashina", "kyoto", "nishioji", "katsuragawa").mapIndexed { index, id ->
@@ -32,7 +32,7 @@ class LineStretchTest {
                 code = null,
                 branch = branch,
                 junction = junction,
-                rejoins = end,
+                rejoins = end
             )
         }
 

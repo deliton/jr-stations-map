@@ -1,10 +1,10 @@
 package net.sakurabit.japanstationmap.feature.station
 
-import net.sakurabit.japanstationmap.core.data.PlanePoint
 import kotlin.math.abs
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.sqrt
+import net.sakurabit.japanstationmap.core.data.PlanePoint
 
 data class CurveBend(val first: PlanePoint, val second: PlanePoint, val end: PlanePoint)
 

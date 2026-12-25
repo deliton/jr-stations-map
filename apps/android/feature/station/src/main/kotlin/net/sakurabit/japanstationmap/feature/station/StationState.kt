@@ -21,7 +21,7 @@ data class StationActions(
     val onBack: () -> Unit,
     val onOpenStation: (String) -> Unit,
     val onOpenLine: (String) -> Unit,
-    val onOpenPlace: (String) -> Unit,
+    val onOpenPlace: (String) -> Unit
 ) {
     companion object {
         val none = StationActions(onBack = {}, onOpenStation = {}, onOpenLine = {}, onOpenPlace = {})
@@ -29,17 +29,12 @@ data class StationActions(
 }
 
 @Immutable
-data class ExploreHeaderSlot(
-    val content: StationContent,
-    val topInset: Dp,
-    val openMapWidth: Dp,
-    val showsMap: Boolean,
-)
+data class ExploreHeaderSlot(val content: StationContent, val topInset: Dp, val openMapWidth: Dp, val showsMap: Boolean)
 
 @Immutable
 class StationExplore(
     val header: @Composable (ExploreHeaderSlot) -> Unit,
-    val section: @Composable (places: List<PlaceSummary>, onOpenPlace: (String) -> Unit) -> Unit,
+    val section: @Composable (places: List<PlaceSummary>, onOpenPlace: (String) -> Unit) -> Unit
 ) {
     companion object {
         val none = StationExplore(header = {}, section = { _, _ -> })
@@ -50,7 +45,7 @@ class StationExplore(
 class StationPageState(
     lines: List<StationLineItem>,
     openLines: Set<String> = emptySet(),
-    section: StationSection = StationSection.Overview,
+    section: StationSection = StationSection.Overview
 ) {
     var lines: List<StationLineItem> by mutableStateOf(lines)
         private set
@@ -88,13 +83,12 @@ class StationScreenState(
     private val id: String,
     private val store: StationStore?,
     private val scope: CoroutineScope,
-    private val section: StationSection = StationSection.Overview,
+    private val section: StationSection = StationSection.Overview
 ) {
     var journey: Loadable<StationJourney> by mutableStateOf(Loadable.Loading)
         private set
 
-    fun hasDarkHeader(topInset: Int): Boolean =
-        journey.value?.pages.orEmpty().any { it.showsDarkHeader(topInset) }
+    fun hasDarkHeader(topInset: Int): Boolean = journey.value?.pages.orEmpty().any { it.showsDarkHeader(topInset) }
 
     suspend fun load() {
         if (journey is Loadable.Loaded) return

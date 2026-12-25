@@ -9,7 +9,7 @@ object LineMapColor {
     private const val STEPS = 40
     private const val BEAD_CONTRAST = 1.7
 
-    fun line(hex: String?): SRGB = SRGB.parse(hex)?.let(::readable) ?: LineColor.fallback
+    fun line(hex: String?): SRGB = SRGB.parse(hex)?.let(::readable) ?: LineColor.fallbackRGB
 
     fun bead(hex: String?): SRGB {
         val color = SRGB.parse(hex) ?: return SRGB.white

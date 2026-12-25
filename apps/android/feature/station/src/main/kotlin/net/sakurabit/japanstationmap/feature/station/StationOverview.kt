@@ -22,22 +22,23 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import kotlin.math.roundToInt
 import net.sakurabit.japanstationmap.core.design.CreditsFooter
-import net.sakurabit.japanstationmap.core.design.JRTheme
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.SegmentedControl
 import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.StatGrid
+import net.sakurabit.japanstationmap.core.design.rememberReveal
 import net.sakurabit.japanstationmap.core.design.reveal
-import kotlin.math.roundToInt
 
 @Composable
-fun topInset(): Dp = WindowInsets.safeDrawing.asPaddingValues().calculateTopPadding()
+internal fun topInset(): Dp = WindowInsets.safeDrawing.asPaddingValues().calculateTopPadding()
 
 @Composable
 private fun bottomInset(): Dp = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
 
 @Composable
-fun StationOverview(walk: StationWalk, slots: StationSlots, isAnimated: Boolean) {
+internal fun StationOverview(walk: StationWalk, slots: StationSlots, isAnimated: Boolean) {
     val page = walk.page
     val state = page.state
     val density = LocalDensity.current
@@ -46,30 +47,30 @@ fun StationOverview(walk: StationWalk, slots: StationSlots, isAnimated: Boolean)
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(JRTheme.colors.bgPage)
+            .background(JRColor.BgPage.color)
             .testTag("station.${page.content.detail.id}")
             .onSizeChanged(measure::viewChanged)
             .verticalScroll(state.scroll, enabled = !(walk.isFront && walk.journey.isChangingPage))
             .onSizeChanged(measure::contentChanged)
             .padding(bottom = Space.pt40 + page.pin.filler.dp + bottomInset()),
-        verticalArrangement = Arrangement.spacedBy(Space.pt16),
+        verticalArrangement = Arrangement.spacedBy(Space.pt16)
     ) {
         StationSectionHeader(page, slots, isAnimated)
         SegmentedControl(
             options = page.content.sections.map { it.segment },
-            selection = state.section.segment,
+            selection = state.section.segment.id,
             onSelect = { state.section = StationSection.of(it) },
             modifier = Modifier
                 .testTag("station.sections")
                 .padding(horizontal = Space.pt16)
-                .reveal(order = 2, isAnimated = isAnimated),
+                .reveal(rememberReveal(order = 2, isAnimated = isAnimated))
         )
-        Box(Modifier.padding(horizontal = Space.pt16).reveal(order = 3, isAnimated = isAnimated)) {
+        Box(Modifier.padding(horizontal = Space.pt16).reveal(rememberReveal(order = 3, isAnimated = isAnimated))) {
             StationSectionContent(walk, slots, isAnimated)
         }
         CreditsFooter(
             credits = page.content.credits(state.section),
-            modifier = Modifier.padding(horizontal = Space.pt16).padding(top = Space.pt16),
+            modifier = Modifier.padding(horizontal = Space.pt16).padding(top = Space.pt16)
         )
     }
 }
@@ -98,9 +99,11 @@ private fun StationSectionContent(walk: StationWalk, slots: StationSlots, isAnim
         StationSection.History -> StationHistorySection(
             page = remember(content.history) { HistoryPage.of(content.history) },
             isAnimated = isAnimated,
-            onNearby = { state.section = StationSection.Explore }.takeIf { content.hasPlaces },
+            onNearby = { state.section = StationSection.Explore }.takeIf { content.hasPlaces }
         )
+
         StationSection.Explore -> slots.explore.section(content.places, slots.actions.onOpenPlace)
+
         StationSection.Overview -> StationOverviewSection(walk, slots.actions)
     }
 }
@@ -118,7 +121,7 @@ private fun StationOverviewSection(walk: StationWalk, actions: StationActions) {
             StationLinesSection(
                 state = state,
                 otherLines = StationFacts.otherLines(content.detail.otherLines),
-                actions = rememberLineActions(walk, actions),
+                actions = rememberLineActions(walk, actions)
             )
         }
         StationAboutSection(content.detail.about, content.fact)

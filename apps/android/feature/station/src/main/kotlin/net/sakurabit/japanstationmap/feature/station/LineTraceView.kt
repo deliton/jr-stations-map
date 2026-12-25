@@ -17,23 +17,25 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Density
+import kotlin.math.roundToInt
 import net.sakurabit.japanstationmap.core.data.LineProfile
 import net.sakurabit.japanstationmap.core.data.TraceArea
 import net.sakurabit.japanstationmap.core.data.TraceFrame
 import net.sakurabit.japanstationmap.core.design.ContinuousShape
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRTextStyle
-import net.sakurabit.japanstationmap.core.design.JRTheme
-import net.sakurabit.japanstationmap.core.design.LocalIsJapanese
 import net.sakurabit.japanstationmap.core.design.Radius
-import kotlin.math.roundToInt
+import net.sakurabit.japanstationmap.core.design.isJapanese
+import net.sakurabit.japanstationmap.core.design.resolved
+import net.sakurabit.japanstationmap.core.design.textStyle
 
 private const val LARGEST_TEXT = 1.15f
 private const val NETWORK_OPACITY = 0.13f
 
 @Composable
-fun LineTraceView(profile: LineProfile, area: TraceArea, modifier: Modifier = Modifier) {
+internal fun LineTraceView(profile: LineProfile, area: TraceArea, modifier: Modifier = Modifier) {
     val density = LocalDensity.current
-    val label = stringResource(R.string.line_trace, profile.line.name.resolved(LocalIsJapanese.current))
+    val label = stringResource(R.string.line_trace, profile.line.name.resolved())
     val capped = Density(density.density, density.fontScale.coerceAtMost(LARGEST_TEXT))
     CompositionLocalProvider(LocalDensity provides capped) {
         val drawing = rememberTraceDrawing(profile)
@@ -43,32 +45,32 @@ fun LineTraceView(profile: LineProfile, area: TraceArea, modifier: Modifier = Mo
                 .semantics { contentDescription = label }
                 .traceHeight(area)
                 .clip(ContinuousShape(Radius.pt18))
-                .background(JRTheme.colors.mapBg)
+                .background(JRColor.MapBg.color)
                 .drawWithCache {
                     val frame = TraceFrame(area, (size.width / density.density).toDouble())
                     val picture = drawing.picture(TraceSketch.of(profile.trace, frame), frame.size)
                     onDrawBehind { picture.draw(this) }
-                },
+                }
         )
     }
 }
 
 @Composable
 private fun rememberTraceDrawing(profile: LineProfile): TraceDrawing {
-    val palette = JRTheme.colors
+    val label = JRColor.MapLabel.color
     val colors = TraceColors(
         line = LineMapColor.line(profile.line.colorHex).color,
         bead = LineMapColor.bead(profile.line.colorHex).color,
-        ground = palette.mapBg,
-        network = palette.mapLabel.copy(alpha = NETWORK_OPACITY),
-        label = palette.onDark,
+        ground = JRColor.MapBg.color,
+        network = label.copy(alpha = NETWORK_OPACITY),
+        label = JRColor.OnDark.color
     )
     val text = TraceText(
         measurer = rememberTextMeasurer(),
         density = LocalDensity.current,
-        isJapanese = LocalIsJapanese.current,
-        main = JRTextStyle.mapStation.textStyle(),
-        branch = JRTextStyle.smallLabel.textStyle(),
+        isJapanese = isJapanese(),
+        main = JRTextStyle.MapStation.textStyle(JRColor.OnDark.color),
+        branch = JRTextStyle.SmallLabel.textStyle(JRColor.OnDark.color)
     )
     return remember(colors, text) { TraceDrawing(colors, text) }
 }
