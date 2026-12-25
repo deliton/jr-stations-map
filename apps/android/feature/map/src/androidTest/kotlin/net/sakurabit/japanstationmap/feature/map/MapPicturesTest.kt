@@ -7,6 +7,7 @@ import android.view.MotionEvent
 import android.view.MotionEvent.PointerCoords
 import android.view.MotionEvent.PointerProperties
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Box
@@ -110,8 +111,10 @@ class MapPicturesTest {
         val stores = runBlocking { MapStores(stations.map(), stations.library()) }
         val location = LocationModel(FixedSource(fix), scope)
         ActivityScenario.launch(ComponentActivity::class.java).onActivity { activity ->
-            scene = MapScene(stores, StationLanguage.Japanese, location)
-            activity.enableEdgeToEdge()
+            scene = MapScene(stores, StationLanguage.English, location)
+            val bars = if (isDark) SystemBarStyle.dark(0) else SystemBarStyle.light(0, 0)
+            activity.enableEdgeToEdge(bars, bars)
+            activity.window.isNavigationBarContrastEnforced = false
             activity.setContent {
                 CompositionLocalProvider(LocalDarkMode provides isDark) {
                     Box { HomeScreen(scene, HomeActions({}, {}, {})) }

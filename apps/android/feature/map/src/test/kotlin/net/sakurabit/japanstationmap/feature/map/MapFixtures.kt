@@ -26,7 +26,7 @@ object MapFixtures {
     val kyotoCentre = Coordinate(34.9858, 135.7588)
     val tokyoCentre = Coordinate(35.6812, 139.7671)
     val japan = MapRegion(Coordinate(36.5, 137.5), 22.0, 22.0)
-    val file = File(System.getProperty("jr.database"))
+    val file = File(checkNotNull(System.getProperty("jr.database")))
     val library = StationLibrary(file)
     val database = StationDatabase(file)
     val kyotoName = LocalizedText("京都", "Kyōto")
