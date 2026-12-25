@@ -11,7 +11,7 @@ import station_rules
 import wikidata
 
 ROOT = Path(__file__).resolve().parents[3]
-DATABASE = ROOT / "JRStationsMap" / "Stations" / "jr-stations.sqlite"
+DATABASE = ROOT / "database" / "jr-stations.sqlite"
 
 
 def station(identifier: str, status: str = "open") -> dict:
