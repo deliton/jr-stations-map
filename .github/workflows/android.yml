@@ -33,38 +33,31 @@ jobs:
         with:
           path: ~/.m2/repository/org/robolectric
           key: robolectric-${{ hashFiles('apps/android/gradle/libs.versions.toml') }}
-      - name: Kotlin format
-        working-directory: apps/android
-        run: ./gradlew spotlessCheck
-      - name: No code comments
-        run: |
-          pip install -r scripts/quality/requirements.txt
-          python3 scripts/quality/kotlin_comments.py
-      - name: Build, lint, unit and screenshot tests
-        working-directory: apps/android
-        run: ./gradlew assembleDebug lintDebug recordRoborazziDebug koverXmlReportChecked --continue
-      - name: Coverage gate
+      - name: Python tools
+        run: pip install -r scripts/quality/requirements.txt
+      - name: Format, build, lint, unit and screenshot tests, coverage
         env:
           BASE_SHA: ${{ inputs.base_sha }}
-        run: |
-          python3 scripts/quality/kover_report.py --report apps/android/build/reports/kover/reportChecked.xml \
-            --out build/android/coverage.json
-          mkdir -p build/android
-          : > build/android/changed.txt
-          if [ -n "$BASE_SHA" ]; then
-            git diff --name-only --diff-filter=AM "$BASE_SHA...HEAD" > build/android/changed.txt
-          fi
-          python3 scripts/quality/coverage_gate.py check --current build/android/coverage.json \
-            --changed-files build/android/changed.txt --summary "$GITHUB_STEP_SUMMARY"
-      - name: Upload the reports and the pictures the tests drew
+        run: scripts/verify-android.sh
+      - name: Draw every reference picture again to compare with the committed ones
+        if: failure()
+        working-directory: apps/android
+        run: ./gradlew --console=plain --continue recordRoborazziDebug
+      - name: Upload the pictures
+        if: failure()
+        timeout-minutes: 5
+        uses: actions/upload-artifact@v7
+        with:
+          name: android-snapshots
+          path: apps/android/**/src/test/snapshots
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Upload the reports
         if: always()
         timeout-minutes: 5
         uses: actions/upload-artifact@v7
         with:
           name: android-reports
-          path: |
-            apps/android/**/build/reports
-            apps/android/**/build/outputs/roborazzi
-            apps/android/**/src/test/snapshots
+          path: apps/android/**/build/reports
           if-no-files-found: ignore
           retention-days: 14

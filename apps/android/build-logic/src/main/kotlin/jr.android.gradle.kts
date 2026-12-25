@@ -8,7 +8,9 @@ plugins {
 
 pluginManager.withPlugin("com.android.base") {
     extensions.configure<CommonExtension>("android") {
-        compileSdk = catalog.number("compileSdk")
+        compileSdk {
+            version = release(catalog.number("compileSdk")) { minorApiLevel = catalog.number("compileSdkMinor") }
+        }
         defaultConfig.minSdk = catalog.number("minSdk")
         compileOptions.sourceCompatibility = JavaVersion.toVersion(catalog.version("jvmTarget"))
         compileOptions.targetCompatibility = JavaVersion.toVersion(catalog.version("jvmTarget"))

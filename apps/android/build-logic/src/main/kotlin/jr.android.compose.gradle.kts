@@ -22,6 +22,9 @@ dependencies {
 
 roborazzi {
     outputDir = layout.projectDirectory.dir("src/test/snapshots")
+    compare {
+        outputDir = layout.buildDirectory.dir("reports/snapshots")
+    }
     @OptIn(com.github.takahirom.roborazzi.ExperimentalRoborazziApi::class)
     generateComposePreviewRobolectricTests {
         enable = true
