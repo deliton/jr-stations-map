@@ -21,7 +21,7 @@ import kotlin.math.cos
 
 class StationMapModelTest {
     private val model = MapFixtures.model()
-    private val kyoto = MapFixtures.hub(lines = listOf(RailLine(LocalizedText("東海道新幹線", "Shinkansen"), true)))
+    private val kyoto = MapFixtures.hub(lines = listOf(RailLine.of(LocalizedText("東海道新幹線", "Shinkansen"), hex = null, isShinkansen = true)))
     private val ids get() = model.stations.map { it.id }.toSet()
     private val lineIds get() = model.lines.map { it.id }.toSet()
 
