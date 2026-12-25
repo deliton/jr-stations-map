@@ -1,6 +1,9 @@
 package net.sakurabit.japanstationmap.core.design
 
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.ContentDrawScope
 import androidx.compose.ui.layout.AlignmentLine
 import androidx.compose.ui.layout.FirstBaseline
 import androidx.compose.ui.layout.IntrinsicMeasurable
@@ -8,9 +11,13 @@ import androidx.compose.ui.layout.IntrinsicMeasureScope
 import androidx.compose.ui.layout.Measurable
 import androidx.compose.ui.layout.MeasureResult
 import androidx.compose.ui.layout.MeasureScope
+import androidx.compose.ui.node.DrawModifierNode
 import androidx.compose.ui.node.LayoutModifierNode
 import androidx.compose.ui.node.ModifierNodeElement
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.text.drawText
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.TextUnit
 import kotlin.math.ceil
 import kotlin.math.roundToInt
 
@@ -30,30 +37,41 @@ data class LineFrame(val size: Float, val ascent: Float, val height: Float, val 
     }
 }
 
-class DrawnSize {
+class DrawnText {
+    private var layout: TextLayoutResult? = null
     var scale = 1f
+        private set
+    var rebalanced: TextLayoutResult? = null
+        private set
 
-    companion object {
-        val whole = DrawnSize()
+    val shift: Float get() = (layout?.firstBaseline ?: 0f) - (rebalanced?.firstBaseline ?: 0f)
+
+    fun update(newLayout: TextLayoutResult, size: TextUnit) {
+        if (newLayout === layout) return
+        layout = newLayout
+        scale = newLayout.layoutInput.style.fontSize.value / size.value
+        rebalanced = LastLine.rebalanced(newLayout)
     }
 }
 
-fun Modifier.framed(frame: LineFrame, drawn: DrawnSize = DrawnSize.whole): Modifier =
-    this then LineFrameElement(frame, drawn)
+fun Modifier.framed(frame: LineFrame, drawn: DrawnText, color: Color): Modifier =
+    this then LineFrameElement(frame, drawn, color)
 
-private data class LineFrameElement(val frame: LineFrame, val drawn: DrawnSize) :
+private data class LineFrameElement(val frame: LineFrame, val drawn: DrawnText, val color: Color) :
     ModifierNodeElement<LineFrameNode>() {
-    override fun create(): LineFrameNode = LineFrameNode(frame, drawn)
+    override fun create(): LineFrameNode = LineFrameNode(frame, drawn, color)
 
     override fun update(node: LineFrameNode) {
         node.frame = frame
         node.drawn = drawn
+        node.color = color
     }
 }
 
-private class LineFrameNode(var frame: LineFrame, var drawn: DrawnSize) :
+private class LineFrameNode(var frame: LineFrame, var drawn: DrawnText, var color: Color) :
     Modifier.Node(),
-    LayoutModifierNode {
+    LayoutModifierNode,
+    DrawModifierNode {
     override fun MeasureScope.measure(measurable: Measurable, constraints: Constraints): MeasureResult {
         val text = measurable.measure(constraints.copy(minHeight = 0))
         val baseline = text[FirstBaseline]
@@ -62,6 +80,11 @@ private class LineFrameNode(var frame: LineFrame, var drawn: DrawnSize) :
         val height = frame.total(text.height, drawn.scale)
         val fitted = height.coerceIn(constraints.minHeight, constraints.maxHeight)
         return layout(text.width, fitted) { text.place(0, lift) }
+    }
+
+    override fun ContentDrawScope.draw() {
+        val text = drawn.rebalanced
+        if (text == null) drawContent() else drawText(text, color, Offset(0f, drawn.shift))
     }
 
     override fun IntrinsicMeasureScope.minIntrinsicHeight(measurable: IntrinsicMeasurable, width: Int): Int =

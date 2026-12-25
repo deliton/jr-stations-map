@@ -24,7 +24,8 @@ import androidx.compose.ui.semantics.semantics
 fun ComponentCatalog(modifier: Modifier = Modifier, previews: List<JRPreview> = DesignPreviews.all) {
     var query by rememberSaveable { mutableStateOf("") }
     var isEditing by rememberSaveable { mutableStateOf(false) }
-    val shown = JRPreview.matching(previews, query)
+    val isJapanese = isJapanese()
+    val shown = JRPreview.matching(previews, query).filter { isJapanese || !it.isJapanese }
     Column(modifier.fillMaxSize().background(JRColor.BgPage.color).safeDrawingPadding()) {
         SearchField(
             state = SearchFieldState(query, isEditing),

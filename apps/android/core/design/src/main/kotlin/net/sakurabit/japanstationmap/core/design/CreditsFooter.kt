@@ -116,6 +116,7 @@ private val CreditLine.Kind.wording: Int
             CreditLine.Kind.Photo -> R.string.design_credit_photo
             CreditLine.Kind.Text -> R.string.design_credit_text
             CreditLine.Kind.OpenStreetMap -> R.string.design_credit_places
+            CreditLine.Kind.BaseMap -> R.string.design_credit_base_map
             CreditLine.Kind.LineShapes -> R.string.design_credit_line_shapes
         }
 

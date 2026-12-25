@@ -23,7 +23,7 @@ import net.sakurabit.japanstationmap.core.data.PlaceCategory
 object DesignPreviews {
     private val nothing: () -> Unit = {}
 
-    private fun pair(
+    internal fun pair(
         name: String,
         ground: PreviewGround = PreviewGround.Page,
         isInset: Boolean = true,
@@ -188,7 +188,7 @@ object DesignPreviews {
         listOf(
             pair("Credits · Collapsed") { CreditsFooter(CreditSamples.all) },
             pair("Credits · Open") { CreditsFooter(CreditSamples.all, startsOpen = true) },
-            pair("Credits · Open, Japanese") { Japanese { CreditsFooter(CreditSamples.all, startsOpen = true) } },
+            pair("Credits · Open, Japanese") { CreditsFooter(CreditSamples.all, startsOpen = true) },
             pair("Credits · Each screen, open") {
                 Column(verticalArrangement = Arrangement.spacedBy(Space.pt16)) {
                     for (credits in CreditSamples.screens) CreditsFooter(credits, startsOpen = true)
@@ -200,27 +200,22 @@ object DesignPreviews {
 object JapanesePreviews {
     val all =
         listOf(
-            japanese("Japanese · Station") { JapaneseStationPreview() },
-            japanese("Japanese · Nearest station", PreviewGround.Map, isInset = false) { NearestSheetPreview() },
-            japanese("Japanese · Map", PreviewGround.Map) { JapaneseMapPreview() },
-            japanese("Japanese · Place") { JapanesePlacePreview() },
-            japanese("Japanese · Photos", isInset = false) { GalleryPreview(PhotoHeroStyle.Station, current = 1) },
-            japanese("Japanese · Timeline") {
+            DesignPreviews.pair("Japanese · Station") { JapaneseStationPreview() },
+            DesignPreviews.pair("Japanese · Nearest station", PreviewGround.Map, isInset = false) {
+                NearestSheetPreview()
+            },
+            DesignPreviews.pair("Japanese · Map", PreviewGround.Map) { JapaneseMapPreview() },
+            DesignPreviews.pair("Japanese · Place") { JapanesePlacePreview() },
+            DesignPreviews.pair("Japanese · Photos", isInset = false) {
+                GalleryPreview(PhotoHeroStyle.Station, current = 1)
+            },
+            DesignPreviews.pair("Japanese · Timeline") {
                 HistoryTimeline(HistorySamples.timeline, isAnimated = false, onNearby = {})
             },
-            japanese("Japanese · Glossary") { GlossaryList(HistorySamples.glossary) },
-            japanese("Japanese · Search", isInset = false) { JapaneseSearchPreview() },
-            japanese("Japanese · Buttons on dark", PreviewGround.Ink) { DarkButtonsPreview() }
+            DesignPreviews.pair("Japanese · Glossary") { GlossaryList(HistorySamples.glossary) },
+            DesignPreviews.pair("Japanese · Search", isInset = false) { JapaneseSearchPreview() },
+            DesignPreviews.pair("Japanese · Buttons on dark", PreviewGround.Ink) { DarkButtonsPreview() }
         )
-
-    private fun japanese(
-        name: String,
-        ground: PreviewGround = PreviewGround.Page,
-        isInset: Boolean = true,
-        content: @Composable () -> Unit
-    ): JRPreview = JRPreview(name) {
-        Japanese { PreviewPair(ground = ground, inset = if (isInset) Space.pt16 else 0.dp, content = content) }
-    }
 
     @Composable
     private fun JapaneseStationPreview() {

@@ -56,4 +56,10 @@ class LanguageTest {
         assertTrue(TravelDistance.Ferry(10).isFerry && !TravelDistance.Ferry(10).isRide)
         assertTrue(!TravelDistance.InStation.isRide && !TravelDistance.Walk(3).isFerry)
     }
+
+    @Test
+    fun aSpanOfYearsWithoutAnEndIsASingleYear() {
+        assertEquals(YearSpan(1889, null), YearSpan(1889))
+        assertTrue(YearSpan(1889) != YearSpan(1889, 1930))
+    }
 }

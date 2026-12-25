@@ -6,5 +6,6 @@
   "path": ["apps/ios", "apps/android"],
   "reporters": ["console"],
   "absolute": false,
-  "gitignore": true
+  "gitignore": true,
+  "ignorePattern": ["import [a-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+"]
 }
