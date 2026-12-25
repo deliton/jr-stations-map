@@ -99,12 +99,16 @@ class Phone : TestRule {
     fun described(text: String): AndroidRect {
         val end = System.currentTimeMillis() + 2 * WAIT
         while (System.currentTimeMillis() < end) {
-            val node = tests.uiAutomation.rootInActiveWindow?.findAccessibilityNodeInfosByText(text)
-                ?.firstOrNull { it.contentDescription?.toString() == text }
+            val node = tests.uiAutomation.rootInActiveWindow?.let { find(it, text) }
             if (node != null) return AndroidRect().also(node::getBoundsInScreen)
             Thread.sleep(PAUSE)
         }
         error("nothing is described as $text")
+    }
+
+    private fun find(node: AccessibilityNodeInfo, text: String): AccessibilityNodeInfo? {
+        if (node.contentDescription?.toString() == text) return node
+        return (0 until node.childCount).firstNotNullOfOrNull { index -> node.getChild(index)?.let { find(it, text) } }
     }
 
     fun connect(isOn: Boolean) {
