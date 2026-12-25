@@ -23,6 +23,7 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.flow.collectLatest
@@ -40,6 +41,8 @@ fun MapHomeView(
     topBar: @Composable () -> Unit = {}
 ) {
     val density = LocalDensity.current.density
+    val context = LocalContext.current
+    val isDrawn = remember(context) { MapSupport.isThere(context) }
     val scope = rememberCoroutineScope()
     val engine = remember(scene, density) { MapEngine(scene, density.toDouble()) }
     val reach: (MapTarget) -> Unit = { target -> scope.launch { scene.reach(target) } }
@@ -50,9 +53,13 @@ fun MapHomeView(
         val size = PlaneSize(maxWidth.value.toDouble(), maxHeight.value.toDouble())
         val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
         SideEffect { scene.window = MapWindow(size, top = top, bottom = bottom) }
-        MapCanvas(scene, engine, onTap = { spot -> MapTouch.target(scene, spot)?.let(reach) }, Modifier.fillMaxSize())
-        MapPaint(scene, engine.painter)
-        MapOverlay(scene, reach)
+        if (isDrawn) {
+            MapCanvas(scene, engine, { spot -> MapTouch.target(scene, spot)?.let(reach) }, Modifier.fillMaxSize())
+            MapPaint(scene, engine.painter)
+            MapOverlay(scene, reach)
+        } else {
+            NoMap(scene, Modifier.fillMaxSize())
+        }
         Box(Modifier.padding(top = top.dp).fillMaxSize()) {
             MapCalloutLayer(scene.places, top, onOpen = { onOpen(MapRoute.Place(it)) })
         }

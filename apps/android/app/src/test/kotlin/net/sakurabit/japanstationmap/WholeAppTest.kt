@@ -3,6 +3,7 @@ package net.sakurabit.japanstationmap
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager.FEATURE_VULKAN_HARDWARE_VERSION
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.SemanticsNodeInteraction
 import androidx.compose.ui.test.hasClickAction
@@ -21,6 +22,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.maplibre.android.camera.CameraPosition
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
@@ -46,6 +48,7 @@ class WholeAppTest {
 
     @Before
     fun answered() {
+        shadowOf(app.packageManager).setSystemFeature(FEATURE_VULKAN_HARDWARE_VERSION, true)
         app.applicationInfo.flags = app.applicationInfo.flags or ApplicationInfo.FLAG_DEBUGGABLE
         app.getSharedPreferences(AppViewModel.SETTINGS, Context.MODE_PRIVATE)
             .edit().putBoolean("onboarding.locationChosen", true).commit()

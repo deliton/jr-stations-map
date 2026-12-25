@@ -17,12 +17,14 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import kotlinx.coroutines.runBlocking
 import net.sakurabit.japanstationmap.core.data.PhotoRetry
 import net.sakurabit.japanstationmap.core.design.LocalDarkMode
 import net.sakurabit.japanstationmap.core.design.LocalPhotoRetry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -96,6 +98,7 @@ class GroundMapTest {
     fun withoutAnAnswerTheLandStaysEmpty() {
         var isDark by mutableStateOf(false)
         ClosedCamera.starts = 0
+        rule.activity.vulkan(isThere = true)
         rule.setContent {
             CompositionLocalProvider(LocalDarkMode provides isDark) {
                 GroundMap(MapFixtures.kyotoCentre, 13.0, Modifier.testTag("box").size(200.dp, 100.dp))
@@ -115,6 +118,14 @@ class GroundMapTest {
             Thread.sleep(10)
         }
         throw AssertionError("nothing came")
+    }
+
+    @Test
+    fun aPhoneThatCannotDrawTheMapIsAskedForNoPicture() {
+        ClosedCamera.starts = 0
+        rule.activity.vulkan(isThere = false)
+        assertNull(runBlocking { GroundCamera.shoot(rule.activity, shot) })
+        assertEquals(0, ClosedCamera.starts)
     }
 
     @Test

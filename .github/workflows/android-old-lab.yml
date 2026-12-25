@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [26, 29, 33]
+        api: [26, 29, 33, 35]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -75,6 +75,7 @@ jobs:
             "$adb" shell am start -n "$app/.MainActivity" --es route "$page" --ez skipSplash true
             sleep 15; shot "2-${page%%/*}"
           done
+          "$adb" shell pm list features | grep -i vulkan || echo "NO VULKAN FEATURE"
           "$adb" shell pidof "$app" || echo "NOT RUNNING"
           "$adb" logcat -d -b crash | tail -60
           "$adb" logcat -d | grep -E "FATAL|AndroidRuntime|Mbgl.*(E|rror)|vulkan" | tail -40 || true

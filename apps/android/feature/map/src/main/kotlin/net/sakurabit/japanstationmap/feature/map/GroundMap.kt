@@ -101,6 +101,7 @@ fun GroundPicture(shot: GroundShot, modifier: Modifier = Modifier, shoot: suspen
 
 object GroundCamera {
     suspend fun shoot(context: Context, shot: GroundShot): ImageBitmap? {
+        if (!MapSupport.isThere(context)) return null
         val style =
             withContext(Dispatchers.IO) { MapStyle.ground(MapStyle.read(context, shot.isDark, shot.isJapanese)) }
         return withContext(Dispatchers.Main) { develop(context, options(shot, style)) }
