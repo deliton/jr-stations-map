@@ -66,19 +66,19 @@ fun JRText(
     val textStyle = if (shrinks) fixedStyle.copy(lineHeight = frame.relativePitch.em) else fixedStyle
     val breaks = fit.maxLines > 1 && LineBreaks.apply(text)
     val shown = if (breaks) remember(text) { LineBreaks.afterHyphens(text) } else text
-    val drawn = remember { DrawnSize() }
+    val drawn = remember { DrawnText() }
     BasicText(
         text = shown,
         modifier =
             modifier
                 .then(if (breaks) Modifier.semantics { this.text = text } else Modifier)
-                .framed(frame, drawn),
+                .framed(frame, drawn, color),
         style = textStyle,
         overflow = if (fit.wraps) TextOverflow.Ellipsis else TextOverflow.Visible,
         softWrap = fit.wraps,
         maxLines = fit.maxLines,
         autoSize = if (shrinks) WholeWordSize(textStyle.fontSize, fit.minScale) else null,
-        onTextLayout = { drawn.scale = it.layoutInput.style.fontSize.value / textStyle.fontSize.value }
+        onTextLayout = { drawn.update(it, textStyle.fontSize) }
     )
 }
 

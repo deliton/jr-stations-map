@@ -224,4 +224,11 @@ class ComponentTest {
         rule.onNodeWithTag("playbook.LayerChip · On").assertExists()
         rule.onNodeWithTag("playbook.Foundations · Colors").assertDoesNotExist()
     }
+
+    @Test
+    fun theCatalogLeavesJapanesePreviewsToAJapanesePhone() {
+        val japanese = DesignPreviews.all.filter { it.isJapanese }
+        rule.setContent { ComponentCatalog(previews = japanese.take(1)) }
+        rule.onNodeWithTag("playbook.${japanese[0].name}").assertDoesNotExist()
+    }
 }

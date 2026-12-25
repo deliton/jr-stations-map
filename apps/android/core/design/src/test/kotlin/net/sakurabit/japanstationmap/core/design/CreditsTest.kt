@@ -41,6 +41,15 @@ class CreditsTest {
     }
 
     @Test
+    fun aScreenWithAStillMapCreditsTheMapAndItsData() {
+        val credits = ScreenCredits.of(lineShapes = true).withBaseMap()
+        val order = listOf(CreditLine.Kind.OpenStreetMap, CreditLine.Kind.BaseMap, CreditLine.Kind.LineShapes)
+        assertEquals(order, credits.lines.map { it.kind })
+        assertEquals(ScreenCredits.OPEN_MAP_TILES_PAGE, CreditLine.baseMap.name.url)
+        assertEquals("CC\u00A0BY\u00A04.0", CreditLine.baseMap.license.text)
+    }
+
+    @Test
     fun articlesWithoutALinkAreKeptApartByTitle() {
         val sources = listOf(bare("A"), bare("B"), bare("A"))
         assertEquals(listOf("A", "B"), ScreenCredits.of(sources = sources).sources.map { it.title })
@@ -57,6 +66,6 @@ class CreditsTest {
         assertEquals(CreditSamples.ward.licenseUrl, text.license.url)
         assertNull(CreditLine.of(bare("A")).name.url)
         assertEquals(ScreenCredits.OPEN_DATABASE_LICENSE, CreditLine.openStreetMap.license.url)
-        assertEquals(ScreenCredits.LINE_SHAPES_LICENSE, CreditLine.lineShapes.license.url)
+        assertEquals(ScreenCredits.ATTRIBUTION_LICENSE, CreditLine.lineShapes.license.url)
     }
 }
