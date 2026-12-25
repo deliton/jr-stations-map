@@ -19,7 +19,6 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutVertically
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.compositionLocalOf
@@ -83,14 +82,6 @@ object Transitions {
         return ScreenTransition(
             enter = fadeIn(Motion.screen()) + slideInVertically(Motion.screen()) { lift },
             exit = fadeOut(Motion.screen())
-        )
-    }
-
-    fun rise(animation: Boolean = true): ScreenTransition {
-        if (!animation) return ScreenTransition(fadeIn(Motion.fade()), fadeOut(Motion.fade()))
-        return ScreenTransition(
-            enter = fadeIn(Motion.screen()) + slideInVertically(Motion.screen()) { it },
-            exit = fadeOut(Motion.screen()) + slideOutVertically(Motion.screen()) { it }
         )
     }
 
