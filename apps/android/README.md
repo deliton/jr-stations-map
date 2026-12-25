@@ -44,4 +44,4 @@ scripts/verify-android.sh
 
 Run it from the root of the repository. It runs what CI runs for this app: no code comments, formatting (Spotless with ktlint and the Compose rules), the build and Android lint with warnings as errors, unit and screenshot tests, and the coverage gate. `./gradlew spotlessApply` fixes the formatting.
 
-Every `@Preview` becomes a screenshot test, drawn by Robolectric at 375 by 812 dp and compared with the picture in the module's `src/test/snapshots`. `./gradlew recordRoborazziDebug` draws the pictures again. When a check fails in CI, the run also draws them all and attaches them as `android-snapshots`. Look at them before committing.
+Every `@Preview` becomes a screenshot test, drawn by Robolectric at 375 by 812 dp and compared with the picture in the module's `src/test/snapshots`. `./gradlew recordRoborazziDebug` draws the pictures again. On a pull request, the label `snapshots:record-android` does the same on the machine CI uses and commits them.
