@@ -9,6 +9,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import kotlin.math.max
 import net.sakurabit.japanstationmap.core.data.LocalizedText
@@ -101,26 +102,16 @@ data object UserStamp : Stamp {
     @Composable
     override fun Draw() {
         Box(Modifier.size(32.dp), contentAlignment = Alignment.Center) {
-            for ((color, diameter) in discs) {
-                Box(
-                    Modifier.size(diameter).background(
-                        color.color.copy(
-                            alpha = if (diameter ==
-                                8.dp
-                            ) {
-                                0.9f
-                            } else {
-                                1f
-                            }
-                        ),
-                        CircleShape
-                    )
-                )
+            for (disc in discs) {
+                Box(Modifier.size(disc.diameter).background(disc.color.color.copy(alpha = disc.alpha), CircleShape))
             }
         }
     }
 
-    private val discs = listOf(JRColor.OnColored to 28.dp, JRColor.Accent to 20.dp, JRColor.OnColored to 8.dp)
+    private class Disc(val color: JRColor, val diameter: Dp, val alpha: Float = 1f)
+
+    private val discs =
+        listOf(Disc(JRColor.OnColored, 28.dp), Disc(JRColor.Accent, 20.dp), Disc(JRColor.OnColored, 8.dp, alpha = 0.9f))
 }
 
 @Composable
