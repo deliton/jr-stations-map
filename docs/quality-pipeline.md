@@ -9,8 +9,8 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 | What is already proven | `scripts/quality/evidence.py` | the label or the proofs cannot be read; see "Work that is not done twice" | Linux |
 | Changes and e2e selection | `scripts/quality/e2e_select.py` | a tracked file is not in `quality/e2e-map.json`, a UI test class is unmapped or mapped twice, a mapped test or source no longer exists | Linux |
 | Scripts and workflows | ruff, `unittest`, shellcheck, actionlint | Python lint or format, a failing test of the quality scripts, a shell or workflow problem | Linux |
-| Swift format | `swift format lint --strict` (Swift 6.1) | any formatting difference from `.swift-format` | Linux (Docker) |
-| SwiftLint | SwiftLint 0.59.1, `--strict` | any rule in `.swiftlint.yml`, including `no_code_comments`, force unwraps, image accessibility labels, length limits | Linux (Docker) |
+| Swift format | `swift format lint --strict` (Swift 6.1) | any formatting difference from `apps/ios/.swift-format` | Linux (Docker) |
+| SwiftLint | SwiftLint 0.59.1, `--strict` | any rule in `apps/ios/.swiftlint.yml`, including `no_code_comments`, force unwraps, image accessibility labels, length limits | Linux (Docker) |
 | Complexity | lizard via `scripts/quality/complexity.py` | a Swift or Kotlin function over cyclomatic complexity 10, 40 lines or 5 parameters | Linux |
 | Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more | Linux |
 | Secrets | gitleaks 8.24.3 (checksum verified) | a secret in the PR's commits or in the working tree | Linux |
@@ -27,7 +27,7 @@ Thresholds live in one place, `quality/config.json`:
 - coverage of the app target: at least 80% in total, at least 70% for each file the PR adds or changes, and no drop against the base commit, in total or per file (0 points allowed);
 - complexity: cyclomatic complexity 10, 40 lines and 5 parameters per function.
 
-Unit tests and integration tests share the `JRStationsMapTests` target and always run in full. Integration tests are the ones that exercise several real parts together (for example a data loader with a real bundled file); put them under `JRStationsMapTests/Integration/` once such code exists.
+Unit tests and integration tests share the `JRStationsMapTests` target and always run in full. Integration tests are the ones that exercise several real parts together (for example a data loader with a real bundled file); put them under `apps/ios/JRStationsMapTests/Integration/` once such code exists.
 
 ## A pull request
 
@@ -148,8 +148,8 @@ flowchart LR
 ```
 
 - `fullSuite` holds what every screen depends on: the Xcode project, the app entry point, assets, shared UI test support, the map itself and the scripts and workflows that run UI tests.
-- A feature lists its source globs and its UI test classes. When the app grows, each screen or flow becomes a feature, for example `map` with `JRStationsMap/Map/**` and `MapUITests`.
-- `noUiImpact` holds what cannot change what the app shows: docs, lint configs, unit tests, the other quality scripts and workflows. Deleted files are classified too, so removing a file also needs a matching entry.
+- A feature lists its source globs and its UI test classes. When the app grows, each screen or flow becomes a feature, for example `map` with `apps/ios/JRStationsMap/Map/**` and `MapUITests`.
+- `noUiImpact` holds what cannot change what the app shows: docs, lint configs, unit tests, the other quality scripts and workflows. Deleted files are classified too, so removing a file also needs a matching entry. A moved file counts in both places, and its old path may be missing from the map.
 - Add the label `e2e:full` to a PR to force the whole suite. The label is read when the run starts, so it applies from the next push; to apply it to the current commit, re-run the Quality run.
 - `validate` runs on every PR over the whole tree, so the map cannot drift: a new Swift file without a mapping, a UI test class that no feature owns, or a mapping that points at nothing fails the `changes` job.
 

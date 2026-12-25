@@ -1,5 +1,7 @@
 # Accessibility, contrast, text size and app size
 
+This page is about the iPhone app. Source paths without a root, such as `App/` or `Screens/`, are inside `apps/ios/JRStationsMap/`.
+
 Rules every screen follows. The tests named here enforce them where a test can.
 
 ## Contrast
@@ -39,7 +41,7 @@ The app shows Japanese on a Japanese phone and English everywhere else. Formatte
 
 ## App size
 
-Noto Sans JP ships cut down to the characters the app can show. The full fonts live in `fonts/` (not in the app). `scripts/data/fonts.py` writes the cut fonts into `JRStationsMap/Resources/Fonts/` from:
+Noto Sans JP ships cut down to the characters the app can show. The full fonts live in `fonts/` (not in the app). `scripts/data/fonts.py` writes the cut fonts into `apps/ios/JRStationsMap/Resources/Fonts/` from:
 
 - every character of JIS X 0208 (6,879 kana, kanji and symbols: the everyday Japanese character set),
 - every character in the Japanese and kana columns of the bundled database,

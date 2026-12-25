@@ -1,6 +1,6 @@
 # Components, previews and snapshot tests
 
-The design system lives in `JRStationsMap/DesignSystem`. Every component has one `#Preview` per variant and state. Those previews drive two things through [Prefire](https://github.com/BarredEwe/Prefire), the closest thing iOS has to Storybook:
+The design system of the iPhone app lives in `apps/ios/JRStationsMap/DesignSystem`. Every component has one `#Preview` per variant and state. Those previews drive two things through [Prefire](https://github.com/BarredEwe/Prefire), the closest thing iOS has to Storybook:
 
 - **Playbook**: a browsable catalog of every preview inside the app.
 - **Snapshot tests**: one image test per preview, generated at build time and compared with [swift-snapshot-testing](https://github.com/pointfreeco/swift-snapshot-testing).
@@ -15,7 +15,7 @@ The design system lives in `JRStationsMap/DesignSystem`. Every component has one
 | `DesignSystem/Playbook` | `ComponentCatalog`, the Playbook screen |
 | `Assets.xcassets/Colors`, `Assets.xcassets/Icons` | color tokens with light and dark values, template SVG icons |
 | `Resources/Fonts` | Inter, Space Grotesk and Noto Sans JP, registered in `Info.plist` |
-| `.prefire.yml` | Prefire settings for both plugins |
+| `apps/ios/.prefire.yml` | Prefire settings for both plugins |
 
 ## Opening the Playbook
 
@@ -32,7 +32,7 @@ Launch the app with the argument `-playbook` (Edit Scheme, Run, Arguments). The 
 
 ## Snapshot tests
 
-`PrefireTestsPlugin` generates `PreviewTests` in `JRStationsMapTests` on every build. Each preview becomes `test_<name>_Preview`, and its reference image is `JRStationsMapTests/__Snapshots__/PreviewTests.generated/<name>.png`. A preview without a reference fails, and so does any pixel difference.
+`PrefireTestsPlugin` generates `PreviewTests` in `JRStationsMapTests` on every build. Each preview becomes `test_<name>_Preview`, and its reference image is `apps/ios/JRStationsMapTests/__Snapshots__/PreviewTests.generated/<name>.png`. A preview without a reference fails, and so does any pixel difference.
 
 References are recorded on the simulator CI uses: iPhone 16 with the newest installed iOS runtime, which is iOS 26 on the `macos-15` runners (the `OS=latest` destination in `scripts/quality/xcode.sh`). `.prefire.yml` pins the device model and the iOS major version, and the tests stop with an error on any other simulator or OS, because images from another device never match. When the runners move to a new iOS major version, update `required_os` and record the references again.
 
