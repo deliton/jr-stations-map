@@ -5,7 +5,6 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
     static let slack: CGFloat = 10
 
     private var start: CGPoint?
-    private var owed = CGPoint.zero
 
     init(on map: MKMapView) {
         super.init(target: nil, action: nil)
@@ -22,10 +21,10 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
         _ = MapCatchUp(on: map)
     }
 
-    static func lost(from start: CGPoint, to here: CGPoint) -> CGPoint {
-        let travel = CGPoint(x: here.x - start.x, y: here.y - start.y)
+    static func lost(from start: CGPoint, to end: CGPoint, panned: CGPoint) -> CGPoint {
+        let travel = CGPoint(x: end.x - start.x, y: end.y - start.y)
         let length = hypot(travel.x, travel.y)
-        guard length > slack else { return .zero }
+        guard length > slack * 2, hypot(panned.x, panned.y) < slack else { return .zero }
         let part = 1 - slack / length
         return CGPoint(x: travel.x * part, y: travel.y * part)
     }
@@ -43,13 +42,9 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
     }
 
     @objc func track(_ pan: UIPanGestureRecognizer) {
-        guard let map = view as? MKMapView else { return }
-        defer { if pan.state != .changed { DragProbe.log("PAN \(pan.state.rawValue) owed \(owed) camera \(map.centerCoordinate.longitude)") } }
-        switch pan.state {
-        case .began: owed = start.map { Self.lost(from: $0, to: pan.location(in: map)) } ?? .zero
-        case .ended: Self.shift(map, by: owed)
-        default: owed = .zero
-        }
+        if pan.state != .changed, let map = view as? MKMapView { DragProbe.log("PAN \(pan.state.rawValue) start \(String(describing: start)) at \(pan.location(in: map)) panned \(pan.translation(in: map)) camera \(map.centerCoordinate.longitude)") }
+        guard pan.state == .ended, let start, let map = view as? MKMapView else { return }
+        Self.shift(map, by: Self.lost(from: start, to: pan.location(in: map), panned: pan.translation(in: map)))
     }
 
     func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {

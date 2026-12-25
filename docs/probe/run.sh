@@ -19,6 +19,7 @@ kill "$stream"
 grep -ahE "\.swift:[0-9]+:[0-9]+: error|BUILD|TEST EXECUTE" build/logs/*.log | cut -c1-600 | sort -u | tail -40
 echo "RESULTS"
 grep -ahE "Test Case.*(started|passed|failed)|did not move|XCTAssert" build/logs/test-without-building.log | cut -c1-300
+grep -ahE "error:|crash|Failure" build/logs/test-without-building.log | cut -c1-400 | head -20
 grep -a RESULT probe.txt | cut -c1-300
 echo "LOG START"
 grep -a "JRPROBE" probe.txt | grep -av "HAS\|BODY\|TOUCH has" | sed -E 's/ Df [^)]*\) \([^)]*\) JRPROBE//' | cut -c12-700 | head -12000
