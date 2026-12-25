@@ -31,7 +31,7 @@ Anyone may reuse this data under those licenses. The scripts that build it, in `
 
 ## Screenshots
 
-The pictures in `docs/screenshots/iphone` show the app with material of others in it. The photos come from Wikimedia Commons, and the app crops them to fit:
+The pictures in `docs/screenshots/iphone` show the app with other people's work in it. The photos come from Wikimedia Commons, and the app crops them to fit:
 
 | File | Photo | Author | License |
 | --- | --- | --- | --- |
