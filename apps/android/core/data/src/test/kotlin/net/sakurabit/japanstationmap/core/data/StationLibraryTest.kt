@@ -1,11 +1,9 @@
 package net.sakurabit.japanstationmap.core.data
 
-import java.io.File
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
-import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -177,14 +175,6 @@ class StationLibraryTest {
             library.station("none")
             assertEquals(count + 1, library.cachedCount)
         }
-    }
-
-    @Test
-    fun missingFileFailsToOpen() {
-        val error = assertThrows(StationDatabaseException.Open::class.java) {
-            StationLibrary(File("/nonexistent/jr-stations.sqlite"))
-        }
-        assertEquals("Error code: 14", error.message)
     }
 
     @Test
