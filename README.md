@@ -9,7 +9,7 @@ An interactive map of the JR stations in Japan, in Japanese and English. Pick a 
   <img src="docs/screenshots/iphone/explore.webp" width="160" alt="Things to do near Saga-Arashiyama Station: a map, filters and photo cards with walking times">
 </p>
 
-These are screens of the iPhone app. [More of them](apps/ios/README.md#screens) are in its README.
+These are screens of the iPhone app. [Its README](apps/ios/README.md#screens) shows more.
 
 This repository holds the app for iPhone, the app for Android and the station data they share.
 
