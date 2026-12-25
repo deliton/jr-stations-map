@@ -11,7 +11,7 @@ final class MapHold {
             for press in Self.presses(on: map) {
                 press.isEnabled = false
             }
-            if DragProbe.variant == "own" { MapCatchUp.watch(map) }
+            if DragProbe.variant == "own" { MapCatchUp.on(map).settle() }
         }
     }
 
