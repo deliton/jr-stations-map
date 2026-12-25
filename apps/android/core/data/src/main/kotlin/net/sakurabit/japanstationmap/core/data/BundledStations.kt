@@ -21,12 +21,11 @@ class BundledStations(context: Context) {
     private fun stations(): StationFile =
         StationFile(directory, version()) { assets.open("${StationFile.NAME}.sqlite") }
 
-    private fun version(): String =
-        try {
-            assets.open("${StationFile.NAME}.version").use { it.reader().readText().trim() }
-        } catch (_: IOException) {
-            throw StationDatabaseException.Open("${StationFile.NAME}.sqlite is not in the app")
-        }
+    private fun version(): String = try {
+        assets.open("${StationFile.NAME}.version").use { it.reader().readText().trim() }
+    } catch (_: IOException) {
+        throw StationDatabaseException.Open("${StationFile.NAME}.sqlite is not in the app")
+    }
 
     private companion object {
         val installing = Mutex()

@@ -19,7 +19,7 @@ object LineSampleStops {
             "Q1048988",
             LocalizedText("黄檗駅 (JR西日本)", "Ōbaku Station (JR West)"),
             Coordinate(34.9133, 135.8032),
-            "D08",
+            "D08"
         ),
         stop(9, "Q1049000", LocalizedText("宇治駅", "Uji Station"), Coordinate(34.8904, 135.801), "D09"),
         stop(10, "Q1049411", LocalizedText("JR小倉駅", "JR Ogura Station"), Coordinate(34.889167, 135.785833), "D10"),
@@ -31,7 +31,7 @@ object LineSampleStops {
             "Q1048994",
             LocalizedText("山城青谷駅", "Yamashiro-Aodani Station"),
             Coordinate(34.828472, 135.799922),
-            "D14",
+            "D14"
         ),
         stop(15, "Q591754", LocalizedText("山城多賀駅", "Yamashiro-Taga Station"), Coordinate(34.817875, 135.806044), "D15"),
         stop(16, "Q1049014", LocalizedText("玉水駅", "Tamamizu Station"), Coordinate(34.800175, 135.806922), "D16"),
@@ -39,7 +39,7 @@ object LineSampleStops {
         stop(18, "Q1049010", LocalizedText("上狛駅", "Kamikoma Station"), Coordinate(34.7506, 135.8213), "D18"),
         stop(19, "Q1131666", LocalizedText("木津駅", "Kizu Station"), Coordinate(34.735942, 135.824919), "D19"),
         stop(20, "Q1043313", LocalizedText("平城山駅", "Narayama Station"), Coordinate(34.710697, 135.810489), "D20"),
-        stop(21, "Q1150978", LocalizedText("奈良駅", "Nara Station"), Coordinate(34.680661, 135.819022), "D21"),
+        stop(21, "Q1150978", LocalizedText("奈良駅", "Nara Station"), Coordinate(34.680661, 135.819022), "D21")
     )
 
     val kyotoStops: List<LineStop> = listOf(
@@ -59,7 +59,7 @@ object LineSampleStops {
         stop(14, "Q59351", LocalizedText("吹田駅", "Suita Station"), Coordinate(34.763175, 135.523669), "A44"),
         stop(15, "Q1195539", LocalizedText("東淀川駅", "Higashi-Yodogawa Station"), Coordinate(34.7392, 135.5041), "A45"),
         stop(16, "Q801438", LocalizedText("新大阪駅", "Shin‐Ōsaka Station"), Coordinate(34.733611, 135.5), "A46"),
-        stop(17, "Q801694", LocalizedText("大阪駅", "Ōsaka Station"), Coordinate(34.7025, 135.496111), "A47"),
+        stop(17, "Q801694", LocalizedText("大阪駅", "Ōsaka Station"), Coordinate(34.7025, 135.496111), "A47")
     )
 
     val tokaidoStops: List<LineStop> = listOf(
@@ -68,57 +68,57 @@ object LineSampleStops {
             "Q801158",
             LocalizedText("米原駅", "Maibara Station"),
             Coordinate(35.314181, 136.290489),
-            "A12",
+            "A12"
         ).copy(coveredBy = BIWAKO_ID),
         stop(
             2,
             "Q1131151",
             LocalizedText("彦根駅", "Hikone Station"),
             Coordinate(35.272531, 136.263428),
-            "A13",
+            "A13"
         ).copy(coveredBy = BIWAKO_ID),
         stop(
             19,
             "Q1073287",
             LocalizedText("山科駅", "Yamashina Station"),
             Coordinate(34.992222, 135.817222),
-            "A30",
+            "A30"
         ).copy(coveredBy = BIWAKO_ID),
         stop(
             20,
             "Q801046",
             LocalizedText("京都駅", "Kyōto Station"),
             Coordinate(34.985556, 135.758611),
-            "A31",
+            "A31"
         ).copy(coveredBy = KYOTO_ID),
         stop(
             27,
             "Q1071995",
             LocalizedText("高槻駅", "Takatsuki Station"),
             Coordinate(34.851667, 135.617778),
-            "A38",
+            "A38"
         ).copy(coveredBy = KYOTO_ID),
         stop(
             36,
             "Q801694",
             LocalizedText("大阪駅", "Ōsaka Station"),
             Coordinate(34.7025, 135.496111),
-            "A47",
+            "A47"
         ).copy(coveredBy = KYOTO_ID),
         stop(
             50,
             "Q14616729",
             LocalizedText("三ノ宮駅", "Sannomiya Station"),
             Coordinate(34.694722, 135.195),
-            "A61",
+            "A61"
         ).copy(coveredBy = KOBE_ID),
         stop(
             52,
             "Q1072984",
             LocalizedText("神戸駅", "Kōbe Station"),
             Coordinate(34.679444, 135.178056),
-            "A63",
-        ).copy(coveredBy = KOBE_ID),
+            "A63"
+        ).copy(coveredBy = KOBE_ID)
     )
 
     val suigunMain: List<LineStop> = listOf(
@@ -127,7 +127,7 @@ object LineSampleStops {
         stop(7, "Q6357196", LocalizedText("上菅谷駅", "Kami-Sugaya Station"), Coordinate(36.455361, 140.493194), null),
         stop(8, "Q5871600", LocalizedText("常陸鴻巣駅", "Hitachi-Kōnosu Station"), Coordinate(36.4725, 140.467417), null),
         stop(20, "Q11481693", LocalizedText("常陸大子駅", "Hitachi-Daigo Station"), Coordinate(36.770972, 140.350806), null),
-        stop(41, "Q385879", LocalizedText("郡山駅", "Kōriyama Station"), Coordinate(37.397778, 140.388333), null),
+        stop(41, "Q385879", LocalizedText("郡山駅", "Kōriyama Station"), Coordinate(37.397778, 140.388333), null)
     )
 
     val suigunBranch: List<LineStop> = listOf(
@@ -135,7 +135,7 @@ object LineSampleStops {
         stop(43, "Q7068845", LocalizedText("額田駅", "Nukada Station"), Coordinate(36.485694, 140.503444), null),
         stop(44, "Q6379532", LocalizedText("河合駅", "Kawai Station"), Coordinate(36.508306, 140.517083), null),
         stop(45, "Q8046691", LocalizedText("谷河原駅", "Yagawara Station"), Coordinate(36.519917, 140.525028), null),
-        stop(46, "Q1305575", LocalizedText("常陸太田駅", "Hitachi-Ōta Station"), Coordinate(36.531194, 140.527889), null),
+        stop(46, "Q1305575", LocalizedText("常陸太田駅", "Hitachi-Ōta Station"), Coordinate(36.531194, 140.527889), null)
     )
 
     val suigunStops: List<LineStop> = suigunMain + suigunBranch.map { it.copy(branch = JUNCTION) }
@@ -144,6 +144,6 @@ object LineSampleStops {
         LineStop(
             station = StationSummary(id, name, reading = null, coordinate = coordinate, city = null),
             sequence = sequence,
-            code = code?.let { "JR-$it" },
+            code = code?.let { "JR-$it" }
         )
 }

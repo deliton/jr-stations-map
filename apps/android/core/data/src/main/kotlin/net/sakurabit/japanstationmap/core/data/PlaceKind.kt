@@ -2,7 +2,7 @@ package net.sakurabit.japanstationmap.core.data
 
 enum class PinLayer {
     History,
-    Sights,
+    Sights
 }
 
 enum class PlaceCategory {
@@ -18,7 +18,7 @@ enum class PlaceCategory {
     Onsen,
     Leisure,
     Roadside,
-    Historic,
+    Historic
     ;
 
     companion object {
@@ -34,7 +34,7 @@ data class PlaceKind(val category: PlaceCategory, val layer: PinLayer) {
             PlaceCategory.Shrine,
             PlaceCategory.Castle,
             PlaceCategory.Garden,
-            PlaceCategory.Historic,
+            PlaceCategory.Historic
         )
 
         val sights: Map<String, PlaceKind> = kinds(
@@ -46,7 +46,7 @@ data class PlaceKind(val category: PlaceCategory, val layer: PinLayer) {
             PlaceCategory.Nature,
             PlaceCategory.Onsen,
             PlaceCategory.Leisure,
-            PlaceCategory.Roadside,
+            PlaceCategory.Roadside
         )
 
         val sightCategories: List<String> = sights.keys.sorted()

@@ -11,7 +11,7 @@ object Kana {
         'い' to "ぃいきぎしじちぢにひびぴみりゐ",
         'う' to "ぅうくぐすずっつづぬふぶぷむゅゆるゔ",
         'え' to "ぇえけげせぜてでねへべぺめれゑ",
-        'お' to "ぉおこごそぞとどのほぼぽもょよろを",
+        'お' to "ぉおこごそぞとどのほぼぽもょよろを"
     ).flatMap { (vowel, sounds) -> sounds.map { it to vowel } }.toMap()
     private val exceptions = mapOf(
         'ヵ' to "か",
@@ -19,7 +19,7 @@ object Kana {
         'ヷ' to "わ$VOICING_MARK",
         'ヸ' to "ゐ$VOICING_MARK",
         'ヹ' to "ゑ$VOICING_MARK",
-        'ヺ' to "を$VOICING_MARK",
+        'ヺ' to "を$VOICING_MARK"
     )
 
     fun hiragana(text: String): String {

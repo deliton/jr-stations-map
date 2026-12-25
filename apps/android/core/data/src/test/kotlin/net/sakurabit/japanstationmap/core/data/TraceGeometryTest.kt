@@ -15,14 +15,17 @@ class TraceGeometryTest {
         Grid.at(2_000.0),
         Grid.at(2_000.0, 2_000.0),
         Grid.at(0.0, 2_000.0),
-        Grid.at(0.0),
+        Grid.at(0.0)
     )
 
     @Test
     fun encodedPiecesWithOnePointAreDropped() {
         val pieces = TraceGeometry.pieces(listOf("_p~iF~ps|U_ulLnnqC_mqNvxq`@", "_p~iF~ps|U"))
         assertEquals(listOf(3), pieces.map { it.size })
-        assertEquals(listOf(Coordinate(38.5, -120.2), Coordinate(40.7, -120.95), Coordinate(43.252, -126.453)), pieces[0])
+        assertEquals(
+            listOf(Coordinate(38.5, -120.2), Coordinate(40.7, -120.95), Coordinate(43.252, -126.453)),
+            pieces[0]
+        )
     }
 
     @Test
@@ -137,7 +140,7 @@ class TraceGeometryTest {
             Grid.at(1_000.0),
             Grid.at(1_400.0, 5.0),
             Grid.at(900.0, 10.0),
-            Grid.at(900.0, 2_000.0),
+            Grid.at(900.0, 2_000.0)
         )
         val clean = TraceSpikes.removed(path)
         assertEquals(listOf(path[0], path[3], path[4]), clean)

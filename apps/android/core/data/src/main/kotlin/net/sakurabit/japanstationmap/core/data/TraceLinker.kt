@@ -33,11 +33,10 @@ object TraceLinker {
     private fun endsIn(stations: Set<String>, run: TraceRun): Boolean =
         run.stations.size > 1 && run.stations.last().id in stations
 
-    private fun openRuns(runs: List<TraceRun>): List<Int> =
-        runs.indices.filter { index ->
-            val end = runs[index].stations.lastOrNull()?.id
-            runs.none { it.stations.firstOrNull()?.id == end }
-        }
+    private fun openRuns(runs: List<TraceRun>): List<Int> = runs.indices.filter { index ->
+        val end = runs[index].stations.lastOrNull()?.id
+        runs.none { it.stations.firstOrNull()?.id == end }
+    }
 
     private fun link(run: TraceRun, targets: List<Target>, track: Track): Link? {
         val last = run.legs.lastOrNull() ?: return null

@@ -81,7 +81,7 @@ object FixtureDatabase {
                 FROM station_place;
             DROP TABLE station_place;
             ALTER TABLE older_place RENAME TO station_place;
-        """,
+        """
     )
 
     private fun run(script: String, connection: SQLiteConnection) =
