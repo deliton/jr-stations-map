@@ -81,8 +81,10 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
+      - name: Shell script
+        run: shellcheck apps/android/scripts/*.sh
       - name: Build, install and walk through every flow
-        run: scripts/android-phone.sh
+        run: apps/android/scripts/phone.sh
       - name: Upload the app
         if: always()
         timeout-minutes: 5

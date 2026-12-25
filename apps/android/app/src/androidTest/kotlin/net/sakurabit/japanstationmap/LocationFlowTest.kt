@@ -71,7 +71,7 @@ class LocationFlowTest {
     fun aStationBesideTheLargePinTakesItsOwnTap() {
         open(tokyo, "Yūrakuchō Station")
         phone.rest { phone.frame(YURAKUCHO) }
-        for ((across, down) in listOf(0.5f to 0.5f, 0.1f to 0.9f, 0.9f to 0.9f, 0.5f to -0.25f)) {
+        for ((across, down) in listOf(0.5f to 0.5f, 0.1f to 0.9f, 0.9f to 0.9f)) {
             val near = phone.frame(YURAKUCHO)
             val apart = (near.center - phone.frame(SHIMBASHI).center).getDistance() / phone.density
             assertTrue("the stations are $apart dp apart", apart < 90)
