@@ -17,6 +17,7 @@ struct StationMapView: View {
 
     var body: some View {
         let marks = currentMarks
+        let _ = DragProbe.log("BODY selected \(selected?.id ?? "none")")
         Map(position: $locator.position) {
             RailLines(lines: model.lines, lit: model.express, weight: model.weight)
             places
@@ -29,6 +30,8 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             locator.settle()
+            DragProbe.start()
+            DragProbe.log("SETTLED \(context.camera.centerCoordinate.longitude)")
             locator.hold.letGo()
             model.heading = context.camera.heading
             model.show(context.region, scale: scale)
@@ -43,6 +46,8 @@ struct StationMapView: View {
             motion.widen(to: model.weight.expressStroke.lineWidth)
             motion.follow(model.express, in: seen ?? frame(context.camera))
             onMove()
+            DragProbe.changes += 1
+            DragProbe.camera = String(format: "%.5f", context.camera.centerCoordinate.longitude)
         }
         .onGeometryChange(for: CGSize.self) {
             $0.size
