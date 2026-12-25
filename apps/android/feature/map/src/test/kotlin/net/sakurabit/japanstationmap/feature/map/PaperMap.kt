@@ -88,6 +88,14 @@ class PaperMap {
     }
 
     @Implementation
+    fun setBearing(bearing: Double, x: Double, y: Double, millis: Long) {
+        camera = CameraPosition.Builder(camera).bearing(bearing).build()
+    }
+
+    @Implementation
+    fun getBearing(): Double = camera.bearing
+
+    @Implementation
     fun getZoom(): Double = camera.zoom
 
     @Implementation

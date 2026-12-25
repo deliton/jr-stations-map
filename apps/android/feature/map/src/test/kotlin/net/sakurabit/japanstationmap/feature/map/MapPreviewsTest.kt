@@ -1,42 +1,55 @@
 package net.sakurabit.japanstationmap.feature.map
 
-import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.github.takahirom.roborazzi.captureRoboImage
+import net.sakurabit.japanstationmap.core.design.JRPreview
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
+import org.junit.rules.ErrorCollector
 import org.junit.runner.RunWith
-import org.robolectric.ParameterizedRobolectricTestRunner
-import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
-@RunWith(ParameterizedRobolectricTestRunner::class)
+@RunWith(AndroidJUnit4::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [36], qualifiers = "en-rUS-w375dp-h4000dp-480dpi")
-class MapPreviewsTest(name: String) {
-    private val preview = MapPreviews.all.first { it.name == name }
-
-    init {
-        if (preview.isJapanese) RuntimeEnvironment.setQualifiers("+ja-rJP")
-    }
+class MapPreviewsTest {
+    @get:Rule
+    val screen = createComposeRule()
 
     @get:Rule
-    val rule = createAndroidComposeRule<ComponentActivity>()
+    val errors = ErrorCollector()
 
-    @Test
-    fun looksLikeItsReference() {
-        rule.setContent { Box(Modifier.testTag("preview")) { preview.content() } }
-        rule.onNodeWithTag("preview").captureRoboImage("src/test/snapshots/${preview.fileName}")
+    private fun compare(previews: List<JRPreview>) {
+        assertTrue(previews.isNotEmpty())
+        var shown by mutableStateOf(previews.first())
+        screen.setContent { key(shown.name) { Box(Modifier.testTag(TAG)) { shown.content() } } }
+        for (preview in previews) {
+            shown = preview
+            screen.waitForIdle()
+            errors.checkSucceeds { screen.onNodeWithTag(TAG).captureRoboImage("$FOLDER/${preview.fileName}") }
+        }
     }
 
-    companion object {
-        @JvmStatic
-        @ParameterizedRobolectricTestRunner.Parameters(name = "{0}")
-        fun names(): List<Array<Any>> = MapPreviews.all.map { arrayOf<Any>(it.name) }
+    @Test
+    fun inEnglish() = compare(MapPreviews.all.filterNot { it.isJapanese })
+
+    @Test
+    @Config(qualifiers = "+ja-rJP")
+    fun inJapanese() = compare(MapPreviews.all.filter { it.isJapanese })
+
+    private companion object {
+        const val TAG = "preview"
+        const val FOLDER = "src/test/snapshots"
     }
 }
