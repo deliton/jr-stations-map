@@ -20,15 +20,16 @@ These rules apply to every agent and person who changes this repository. The ful
 
 ## Code
 
-- No code comments, in Swift, scripts or workflows. Explanations go in the PR description or in `docs/`.
+- No code comments, in Swift, Kotlin, scripts or workflows. Explanations go in the PR description or in `docs/`.
 - Put logic where a unit test can reach it. A function stays at or under cyclomatic complexity 10, 40 lines and 5 parameters.
-- Every screen or user flow has an XCUITest, and every file the app ships is listed in `quality/e2e-map.json`: under a feature (with its UI tests), under `fullSuite` or under `noUiImpact`. A new UI test class lives in `JRStationsMapUITests/<ClassName>.swift` and belongs to exactly one feature.
+- Every screen or user flow of the iPhone app has an XCUITest, and every file it ships is listed in `quality/e2e-map.json`: under a feature (with its UI tests), under `fullSuite` or under `noUiImpact`. A new UI test class lives in `JRStationsMapUITests/<ClassName>.swift` and belongs to exactly one feature.
 - Use accessibility identifiers (`screen.element`) for anything a UI test touches.
 
 ## Before you open or update a PR
 
 1. Commit, then run `scripts/verify.sh` on a Mac. It runs the same checks as CI against `origin/main` and prints one line per check.
-2. On a machine without Xcode, run what you can (`python3 scripts/quality/e2e_select.py validate`, `ruff`, the script tests, `shellcheck`, `actionlint`, `python3 scripts/quality/complexity.py`, `jscpd`) and let CI run the rest. Say in "Not verified" which checks only CI ran.
+   For a change in `apps/android`, run `scripts/verify-android.sh` on any computer with the Android SDK.
+2. On a machine without Xcode, run what you can (`python3 scripts/quality/e2e_select.py validate`, `ruff`, the script tests, `shellcheck`, `actionlint`, `python3 scripts/quality/complexity.py`, `python3 scripts/quality/kotlin_comments.py`, `jscpd`) and let CI run the rest. Say in "Not verified" which checks only CI ran.
 3. For a bug fix, write the test first and show it failing on the base code and passing on the branch (see `.claude/skills/verify/SKILL.md`).
 
 ## What never happens

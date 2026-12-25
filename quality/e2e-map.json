@@ -157,6 +157,7 @@
   },
   "noUiImpact": [
     "**/*.md",
+    "apps/android/**",
     "LICENSE",
     ".gitignore",
     ".swift-format",
@@ -168,6 +169,7 @@
     "JRStationsMapTests/**",
     "quality/config.json",
     "scripts/quality/**",
+    "scripts/verify-android.sh",
     "ruff.toml",
     ".periphery.yml",
     ".shellcheckrc",

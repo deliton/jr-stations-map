@@ -11,13 +11,14 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 | Scripts and workflows | ruff, `unittest`, shellcheck, actionlint | Python lint or format, a failing test of the quality scripts, a shell or workflow problem | Linux |
 | Swift format | `swift format lint --strict` (Swift 6.1) | any formatting difference from `.swift-format` | Linux (Docker) |
 | SwiftLint | SwiftLint 0.59.1, `--strict` | any rule in `.swiftlint.yml`, including `no_code_comments`, force unwraps, image accessibility labels, length limits | Linux (Docker) |
-| Complexity | lizard via `scripts/quality/complexity.py` | a Swift function over cyclomatic complexity 10, 40 lines or 5 parameters | Linux |
+| Complexity | lizard via `scripts/quality/complexity.py` | a Swift or Kotlin function over cyclomatic complexity 10, 40 lines or 5 parameters | Linux |
 | Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more | Linux |
 | Secrets | gitleaks 8.24.3 (checksum verified) | a secret in the PR's commits or in the working tree | Linux |
 | Build, unit tests, dead code | `xcodebuild`, `xccov`, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, unused code | macOS 15, Xcode 16.4 |
 | Base coverage from earlier runs, Base coverage, measured | `scripts/quality/evidence.py`, `scripts/quality/base_coverage.sh` | the base commit's coverage is neither known from an earlier run nor measurable | Linux, macOS only when no run has tested that code |
 | Coverage gate | `scripts/quality/coverage_gate.py` | coverage below the floors or below the base commit | Linux |
 | UI tests | XCUITest on iPhone 16 | a failing UI test among those selected | macOS 15, Xcode 16.4 |
+| Android | `scripts/verify-android.sh` | a comment, a formatting difference, a build or lint warning, a failing unit or screenshot test, or coverage below the floors in the Android app; see "The Android app" | Linux |
 | Quality gate | `scripts/quality/gate.py` | any job above did not succeed, or snapshots are being recorded; the UI job may be skipped only when the selection is `none`, and on `main` the build and UI jobs only with a green run of the same code | Linux |
 | Branch name and PR description | `scripts/quality/pr_meta.py` | the branch is not `feature/`, `bug/` or `hotfix/`, or a PR template section is missing or empty | Linux |
 
@@ -45,6 +46,8 @@ flowchart TD
     CH --> BASE[baseline: coverage of the base code from the run that tested it, measured on macOS only when there is none]
     UNIT --> COV[coverage: gate against the floors and the base commit]
     BASE --> COV
+    CH --> AND[android: format, build, lint, tests, coverage]
+    AND --> GATE
     CH --> MODE{selection mode}
     MODE -->|selected or full| UI[ui: XCUITest on iPhone 16]
     MODE -->|none| SKIP[ui skipped]
@@ -172,6 +175,24 @@ The comparison is against exactly the code the pull request merges into. The bas
 ## Build and simulator
 
 `scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it when the build has finished, and runs the tests on that simulator instead of on a parallel-testing clone. The first boot of a simulator on a fresh runner starts hundreds of processes: with the boot in the background, the same build took 345 s instead of 80 s on 22 December, and build plus boot 345 s instead of 171 s. The UI modes build the `JRStationsMapUITests` scheme, which holds the app and the UI tests; the unit mode builds the `JRStationsMap` scheme with every target, so warnings and dead code are still checked everywhere. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
+
+## The Android app
+
+The Android app in `apps/android` has its own job, on Linux, in `.github/workflows/android.yml`. `quality.yml` calls it on every pull request, on `main` and at night, whatever the change touches, and the Quality gate needs it. It runs `scripts/verify-android.sh`, the same script that runs on a computer with the Android SDK:
+
+```mermaid
+flowchart LR
+    C[no code comments] --> F[format: Spotless with ktlint and Compose rules]
+    F --> B[build and Android lint, warnings are errors]
+    B --> T[unit tests and one screenshot test per preview]
+    T --> K[coverage gate on the Kover report]
+```
+
+- The limits are the ones of the iPhone app, from `quality/config.json`: cyclomatic complexity 10, 40 lines and 5 parameters per function, at least 80% coverage in total and 70% in each file the pull request adds or changes. Complexity and duplication run in the jobs that check Swift. Functions marked `@Preview` do not count in the coverage.
+- The coverage of the base commit is not compared yet: the "no drop" rule covers the iPhone app only.
+- Android lint leaves out four rules that turn red when somebody else releases a new version: `AndroidGradlePluginVersion`, `GradleDependency`, `NewerVersionAvailable` and `OldTargetApi`.
+- When the job fails it draws every reference picture again and attaches them to the run as `android-snapshots`, for a pull request written on a machine without the Android SDK.
+- There are no tests on an emulator yet. The files of the Android app are under `noUiImpact` in the e2e map, because no iPhone UI test covers them.
 
 ## On main and every night
 
