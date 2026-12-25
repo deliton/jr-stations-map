@@ -30,6 +30,7 @@ This builds the app and installs it on the connected phone or the running emulat
 | `:feature:station` | The station, history and line screens |
 | `:feature:places` | The place, explore, search, onboarding and credits screens |
 
+<<<<<<< HEAD
 Every module stands alone: a `:feature` module knows the `:core` ones and no other feature, and `:app` joins them. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
 
 ## How :app joins them
@@ -49,6 +50,9 @@ adb shell am start -n net.sakurabit.japanstationmap/.MainActivity --es route pla
 | `--ef splashSeconds 6` | Holds the splash for that long |
 | `--ez drawnPhotos true` | Draws pictures instead of downloading photos |
 | `--ez playbook true` | Opens the component catalog |
+=======
+The other `:feature` modules are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
+>>>>>>> origin/feature/android-map-j2xly9
 
 ## The database
 
@@ -59,6 +63,10 @@ The app bundles the same station database as the iPhone app, and git keeps a sin
 ## The components
 
 `:core:design` draws the iPhone app's components with the same names, and its pictures have the file names of the iPhone's snapshots, so the two can be laid side by side. [docs/android-components.md](../../docs/android-components.md) says how. The build copies the fonts from the iPhone app's folder, which `jr.fonts` in `gradle.properties` names.
+
+## The map
+
+`:feature:map` draws the map with MapLibre and the free tiles of OpenFreeMap, dressed like the muted map of the iPhone app. [docs/android-map.md](../../docs/android-map.md) says what draws what, how to change the style and the letters, and what the tile server sees.
 
 ## Checks
 

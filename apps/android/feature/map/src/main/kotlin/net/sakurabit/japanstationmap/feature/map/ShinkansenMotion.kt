@@ -6,9 +6,6 @@ import androidx.compose.runtime.setValue
 import kotlin.math.abs
 import kotlin.math.hypot
 import kotlin.math.sqrt
-import kotlin.time.Duration
-import kotlin.time.Duration.Companion.milliseconds
-import kotlinx.coroutines.delay
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LineDetail
 import net.sakurabit.japanstationmap.core.data.PlanePoint
@@ -72,15 +69,6 @@ class ShinkansenMotion {
         }
     }
 
-    suspend fun catchUp(pause: Duration = PAUSE, place: () -> MapFrame?) {
-        repeat(PATIENCE) {
-            if (!isRunning || frame != null) return
-            frame = place()
-            draw()
-            if (frame == null) delay(pause)
-        }
-    }
-
     fun cover(covers: List<MapCover>) {
         if (covers == this.covers) return
         this.covers = covers
@@ -133,8 +121,6 @@ class ShinkansenMotion {
         const val MARGIN = 90.0
         const val STRETCH = 1.2
         const val REACH = 20.0
-        const val PATIENCE = 50
-        val PAUSE = 100.milliseconds
 
         fun isWorn(drift: Affine, middle: PlanePoint): Boolean {
             val size = sqrt(abs(drift.area))

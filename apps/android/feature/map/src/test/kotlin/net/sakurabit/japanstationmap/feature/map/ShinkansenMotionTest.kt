@@ -1,7 +1,5 @@
 package net.sakurabit.japanstationmap.feature.map
 
-import kotlin.time.Duration.Companion.milliseconds
-import kotlinx.coroutines.test.runTest
 import net.sakurabit.japanstationmap.core.data.LineDetail
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import org.junit.Assert.assertEquals
@@ -71,21 +69,6 @@ class ShinkansenMotionTest {
         motion.show(listOf(line), LineDetail.Near) { map.frame }
         motion.follow(emptyList()) { map.frame }
         assertTrue(motion.scene.routes.isEmpty())
-    }
-
-    @Test
-    fun aMapThatIsNotReadyYetIsAskedAgain() = runTest {
-        var asked = 0
-        motion.catchUp(0.milliseconds) { map.frame }
-        motion.show(listOf(line("a", 0 to 0, 390 to 420)), LineDetail.Near) { null }
-        motion.catchUp(0.milliseconds) { null }
-        assertTrue(motion.scene.routes.isEmpty())
-        motion.catchUp(0.milliseconds) {
-            asked += 1
-            map.frame.takeIf { asked >= 3 }
-        }
-        assertEquals(1, motion.scene.routes.size)
-        assertEquals(3, asked)
     }
 
     @Test
