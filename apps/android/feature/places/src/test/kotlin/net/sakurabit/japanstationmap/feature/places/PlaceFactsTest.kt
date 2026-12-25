@@ -135,7 +135,7 @@ class PlaceFactsTest {
         val credits = PlaceSample.place.credits
         assertEquals(5, PlaceSample.place.photos.size)
         assertEquals(listOf("Toji-1.jpg", "Toji-3.jpg", "Toji-5.jpg"), credits.photos.map { it.id })
-        assertTrue(credits.openStreetMap)
+        assertTrue(credits.openStreetMap && credits.baseMap)
         assertTrue(PlaceSample.bare.place.credits.openStreetMap)
     }
 
