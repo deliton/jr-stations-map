@@ -91,7 +91,7 @@ fun JRTextStyle.textStyle(color: Color, align: TextAlign = TextAlign.Start): Tex
         fontSize = density.points(size),
         fontFamily = JRFonts.family(face, LocalResources.current),
         letterSpacing = density.points(metrics.tracking * size / metrics.size),
-        lineHeight = with(density) { lineFrame().pitch.toSp() },
+        lineHeight = lineFrame().wholePitch.em,
         lineHeightStyle = spacingBelow,
         localeList = LocaleList(if (isJapanese()) "ja,en" else "en,ja"),
         platformStyle = PlatformTextStyle(includeFontPadding = false),

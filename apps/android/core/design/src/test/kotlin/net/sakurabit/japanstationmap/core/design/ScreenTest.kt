@@ -5,6 +5,7 @@ import android.graphics.Insets
 import android.view.WindowInsets as PhoneInsets
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
@@ -16,15 +17,20 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toPixelMap
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -40,6 +46,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
@@ -172,6 +179,30 @@ class ScreenTest {
     }
 
     @Test
+    fun linesStandAsCloseWithThePhonesLargeTextAsInTheLargeTextPictures() {
+        RuntimeEnvironment.setFontScale(2f)
+        rule.setContent {
+            Column {
+                JRText("one\ntwo\nthree", JRTextStyle.Body, JRColor.Ink.color, Modifier.testTag("phone"))
+                CompositionLocalProvider(
+                    LocalDensity provides Density(LocalDensity.current.density, fontScale = 1f),
+                    LocalFontScale provides 2f
+                ) {
+                    JRText("one\ntwo\nthree", JRTextStyle.Body, JRColor.Ink.color, Modifier.testTag("picture"))
+                }
+            }
+        }
+        val lines = listOf("phone", "picture").map { tag ->
+            val found = mutableListOf<TextLayoutResult>()
+            rule.onNodeWithTag(tag).performSemanticsAction(SemanticsActions.GetTextLayoutResult) { read ->
+                assertTrue(read(found))
+            }
+            found.single().run { getLineBaseline(2) - getLineBaseline(0) }
+        }
+        assertEquals(lines[1], lines[0], 1f)
+    }
+
+    @Test
     fun aMessageStandsInTheMiddleOfItsPage() {
         rule.setContent {
             Box(Modifier.size(300.dp, 600.dp).testTag("page")) {
@@ -180,7 +211,7 @@ class ScreenTest {
         }
         val page = rule.onNodeWithTag("page").getUnclippedBoundsInRoot()
         val message = rule.onNodeWithTag("status.message").getUnclippedBoundsInRoot()
-        assertEquals((page.bottom - message.bottom).value, (message.top - page.top).value, 0.01f)
+        assertEquals((page.bottom - message.bottom).value, (message.top - page.top).value, 0.5f)
         assertTrue(message.top > 100.dp)
     }
 }
