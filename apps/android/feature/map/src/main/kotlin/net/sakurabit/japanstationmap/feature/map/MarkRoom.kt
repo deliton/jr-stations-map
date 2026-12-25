@@ -2,13 +2,13 @@ package net.sakurabit.japanstationmap.feature.map
 
 import android.graphics.Bitmap
 import android.util.DisplayMetrics
+import androidx.core.graphics.createBitmap
 import net.sakurabit.japanstationmap.core.data.Coordinate
 
 data class RoomSize(val width: Int, val height: Int, val anchor: String = "center") {
     val key: String get() = "room $width $height"
 
-    fun picture(): Bitmap =
-        Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888).apply { density = DisplayMetrics.DENSITY_DEFAULT }
+    fun picture(): Bitmap = createBitmap(width, height).apply { density = DisplayMetrics.DENSITY_DEFAULT }
 
     companion object {
         private const val SIDE = 2
