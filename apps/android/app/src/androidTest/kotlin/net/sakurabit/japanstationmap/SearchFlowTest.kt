@@ -53,6 +53,8 @@ class SearchFlowTest {
         phone.see("search.empty")
         phone.shoot("search-empty")
         search("nara")
+        phone.see(result("Kyōto → Nara"))
+        phone.shoot("search-nara")
         open("Kyōto → Nara")
         phone.see("line.Q1157044-jr-west")
         phone.tap("screen.back")

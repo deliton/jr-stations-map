@@ -163,7 +163,7 @@ class ScreenTest {
         }
         val page = rule.onNodeWithTag("page").getUnclippedBoundsInRoot()
         val message = rule.onNodeWithTag("status.message").getUnclippedBoundsInRoot()
-        assertEquals(page.bottom - message.bottom, message.top - page.top)
+        assertEquals((page.bottom - message.bottom).value, (message.top - page.top).value, 0.01f)
         assertTrue(message.top > 100.dp)
     }
 }
