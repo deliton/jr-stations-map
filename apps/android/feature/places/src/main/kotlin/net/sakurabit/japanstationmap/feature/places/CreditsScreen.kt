@@ -24,6 +24,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.time.format.DateTimeParseException
+import java.util.Locale
 import net.sakurabit.japanstationmap.core.data.DatasetInfo
 import net.sakurabit.japanstationmap.core.data.Loadable
 import net.sakurabit.japanstationmap.core.data.LocalizedText
@@ -39,10 +43,6 @@ import net.sakurabit.japanstationmap.core.design.ScreenChrome
 import net.sakurabit.japanstationmap.core.design.SectionTitle
 import net.sakurabit.japanstationmap.core.design.SkeletonListCard
 import net.sakurabit.japanstationmap.core.design.Space
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
-import java.time.format.DateTimeParseException
-import java.util.Locale
 
 private const val SKELETON_ROWS = 4
 private val titleTop = 64.dp
@@ -64,13 +64,13 @@ fun CreditsScreen(
     state: CreditsScreenState,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
-    isAnimated: Boolean = true,
+    isAnimated: Boolean = true
 ) {
     LaunchedEffect(state) { state.load() }
     ScreenChrome(
         onBack = onBack,
         modifier = modifier.fillMaxSize().background(JRColor.BgPage.color),
-        kind = JRIconButtonKind.square,
+        kind = JRIconButtonKind.square
     ) {
         LoadingView(
             state = state.dataset,
@@ -80,7 +80,7 @@ fun CreditsScreen(
                 Box(Modifier.statusBarsPadding().padding(Space.pt16).padding(top = Space.pt40)) {
                     SkeletonListCard(rows = SKELETON_ROWS)
                 }
-            },
+            }
         ) { CreditsShell(it, state.scroll) }
     }
 }
@@ -96,13 +96,13 @@ fun CreditsShell(dataset: DatasetInfo, scroll: ScrollState = rememberScrollState
             .statusBarsPadding()
             .navigationBarsPadding()
             .padding(start = Space.pt16, top = titleTop, end = Space.pt16, bottom = Space.pt40),
-        verticalArrangement = Arrangement.spacedBy(Space.pt12),
+        verticalArrangement = Arrangement.spacedBy(Space.pt12)
     ) {
         JRText(
             text = stringResource(R.string.about_title),
             style = JRTextStyle.TitlePage,
             color = JRColor.Ink.color,
-            modifier = Modifier.semantics { heading() },
+            modifier = Modifier.semantics { heading() }
         )
         AppPageList(onOpen = { links.open(it) })
         SectionTitle(stringResource(R.string.about_sources), Modifier.padding(top = Space.pt20))
@@ -112,7 +112,7 @@ fun CreditsShell(dataset: DatasetInfo, scroll: ScrollState = rememberScrollState
             text = stringResource(R.string.about_unofficial),
             style = JRTextStyle.Caption,
             color = JRColor.TextSecondary.color,
-            modifier = Modifier.padding(top = Space.pt8).testTag("about.unofficial"),
+            modifier = Modifier.padding(top = Space.pt8).testTag("about.unofficial")
         )
     }
 }

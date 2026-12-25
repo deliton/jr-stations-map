@@ -48,7 +48,7 @@ fun NamePair(
 }
 
 @Composable
-private fun SharedLine(
+fun SharedLine(
     gap: Dp,
     modifier: Modifier,
     content: @Composable () -> Unit,

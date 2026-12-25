@@ -21,6 +21,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import kotlin.math.log2
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.PlaceKind
 import net.sakurabit.japanstationmap.core.data.PlaceSummary
@@ -35,7 +36,6 @@ import net.sakurabit.japanstationmap.core.design.RailLine
 import net.sakurabit.japanstationmap.core.design.icon
 import net.sakurabit.japanstationmap.core.design.joinedNames
 import net.sakurabit.japanstationmap.core.design.resolved
-import kotlin.math.log2
 
 private val casingWidth = 9.dp
 private val trackWidth = 6.dp
@@ -54,7 +54,7 @@ fun ExploreMap(around: ExploreSurroundings, plan: ExploreMapPlan, modifier: Modi
         modifier.fillMaxSize().clipToBounds().testTag("explore.map").clearAndSetSemantics {
             contentDescription = label
             stateDescription = names
-        },
+        }
     ) {
         LocalStillMap.current(camera, Modifier.fillMaxSize())
         ExploreTracks(around.tracks, plan)
@@ -63,7 +63,7 @@ fun ExploreMap(around: ExploreSurroundings, plan: ExploreMapPlan, modifier: Modi
         }
         InterchangeHub(
             lines = around.station.lines.map { RailLine.of(it.line) },
-            modifier = Modifier.centredOn(plan.frame.station),
+            modifier = Modifier.centredOn(plan.frame.station)
         )
     }
 }
@@ -86,8 +86,7 @@ private fun ExploreTracks(tracks: List<ExploreTrack>, plan: ExploreMapPlan) {
     }
 }
 
-private fun DrawScope.rounded(width: Dp): Stroke =
-    Stroke(width.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+private fun DrawScope.rounded(width: Dp): Stroke = Stroke(width.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
 
 private fun DrawScope.path(points: List<Coordinate>, plan: ExploreMapPlan): Path = Path().apply {
     points.forEachIndexed { index, coordinate ->

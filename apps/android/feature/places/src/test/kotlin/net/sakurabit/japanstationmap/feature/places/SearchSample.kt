@@ -14,7 +14,7 @@ object SearchSample {
         name = LocalizedText("京都駅", "Kyōto Station"),
         reading = "きょうとえき",
         coordinate = Coordinate(34.985556, 135.758611),
-        city = LocalizedText("京都市下京区", "Shimogyō-ku, Kyoto"),
+        city = LocalizedText("京都市下京区", "Shimogyō-ku, Kyoto")
     )
 
     private val tower = PlaceSearchHit(
@@ -22,7 +22,7 @@ object SearchSample {
         category = "view",
         name = LocalizedText("京都タワー", "Kyoto Tower"),
         city = LocalizedText("京都市下京区", "Shimogyō-ku, Kyoto"),
-        coordinate = Coordinate(34.98750, 135.75944),
+        coordinate = Coordinate(34.98750, 135.75944)
     )
 
     val kyoto = SearchResults(
@@ -31,8 +31,8 @@ object SearchSample {
         lines = listOf(LineSample.kyotoLine),
         places = listOf(tower),
         stationLines = mapOf(
-            kyotoStation.id to with(LineSample) { listOf(kyotoLine, biwakoLine, naraLine, tokaidoLine) },
-        ),
+            kyotoStation.id to with(LineSample) { listOf(kyotoLine, biwakoLine, naraLine, tokaidoLine) }
+        )
     )
 
     val nearKyoto = UserFix(Coordinate(34.9893, 135.7586), accuracyMeters = 10.0)

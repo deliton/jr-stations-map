@@ -26,7 +26,7 @@ object SearchMeta {
     }
 
     fun credits(results: SearchResults): ScreenCredits = ScreenCredits.of(
-        openStreetMap = results.places.any { it.id.startsWith(ScreenCredits.OPEN_STREET_MAP_PREFIX) },
+        openStreetMap = results.places.any { it.id.startsWith(ScreenCredits.OPEN_STREET_MAP_PREFIX) }
     )
 
     fun category(data: String): LocalizedText = when (data) {
@@ -39,25 +39,21 @@ object SearchMeta {
         else -> LocalizedText("寺院", "Temple")
     }
 
-    fun place(hit: PlaceSearchHit): LocalizedText =
-        PlaceFacts.joined(listOfNotNull(category(hit.category), hit.city))
+    fun place(hit: PlaceSearchHit): LocalizedText = PlaceFacts.joined(listOfNotNull(category(hit.category), hit.city))
 }
 
 data class SearchTitles(val stations: String, val lines: String, val places: String)
 
 object SearchFindings {
-    fun station(
-        station: StationSummary,
-        lines: List<LineSummary> = emptyList(),
-        fix: UserFix? = null,
-    ): SearchResult = SearchResult(
-        id = "station/${station.id}",
-        name = station.name,
-        meta = SearchMeta.lines(lines) ?: station.city ?: LocalizedText("JRの駅", "JR station"),
-        tile = SearchTile.Station,
-        lines = RailLine.chips(lines),
-        trailing = userDistance(fix, station.coordinate),
-    )
+    fun station(station: StationSummary, lines: List<LineSummary> = emptyList(), fix: UserFix? = null): SearchResult =
+        SearchResult(
+            id = "station/${station.id}",
+            name = station.name,
+            meta = SearchMeta.lines(lines) ?: station.city ?: LocalizedText("JRの駅", "JR station"),
+            tile = SearchTile.Station,
+            lines = RailLine.chips(lines),
+            trailing = userDistance(fix, station.coordinate)
+        )
 
     fun line(line: LineSummary): SearchResult =
         SearchResult("line/${line.id}", line.name, line.direction, SearchTile.Line(RailLine.of(line)))
@@ -69,7 +65,7 @@ object SearchFindings {
             name = place.name,
             meta = SearchMeta.place(place),
             tile = SearchTile.Place(kind.category.icon, kind.layer),
-            trailing = userDistance(fix, place.coordinate),
+            trailing = userDistance(fix, place.coordinate)
         )
     }
 
@@ -77,9 +73,9 @@ object SearchFindings {
         SearchGroup(
             id = "stations",
             title = titles.stations,
-            results = results.stations.map { station(it, results.stationLines[it.id].orEmpty(), fix) },
+            results = results.stations.map { station(it, results.stationLines[it.id].orEmpty(), fix) }
         ),
         SearchGroup("lines", titles.lines, results.lines.map(::line)),
-        SearchGroup("places", titles.places, results.places.map { place(it, fix) }),
+        SearchGroup("places", titles.places, results.places.map { place(it, fix) })
     ).filter { it.results.isNotEmpty() }
 }

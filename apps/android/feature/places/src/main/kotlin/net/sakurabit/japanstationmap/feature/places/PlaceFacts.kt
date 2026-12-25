@@ -28,7 +28,7 @@ object PlaceFacts {
         "onsen" to LocalizedText("温泉", "Onsen"),
         "leisure" to LocalizedText("レジャー", "Leisure"),
         "roadside" to LocalizedText("道の駅", "Roadside station"),
-        "historic" to LocalizedText("史跡", "Historic site"),
+        "historic" to LocalizedText("史跡", "Historic site")
     )
 
     fun category(data: String): LocalizedText = categories[data] ?: LocalizedText("スポット", "Place")
@@ -50,7 +50,7 @@ object PlaceFacts {
 
     fun joined(parts: List<LocalizedText>): LocalizedText = LocalizedText(
         japanese = parts.joinToString(" · ") { it.japanese },
-        english = parts.joinToString(" · ") { it.english },
+        english = parts.joinToString(" · ") { it.english }
     )
 
     @StringRes
@@ -90,7 +90,7 @@ object PlaceFacts {
         return if (ferry == null) {
             LocalizedText(
                 japanese = "${lines.japanese} · 徒歩${link.walkMinutes}分",
-                english = "${lines.english} · ${link.walkMinutes} min walk",
+                english = "${lines.english} · ${link.walkMinutes} min walk"
             )
         } else {
             LocalizedText("${lines.japanese} · フェリー${ferry}分", "${lines.english} · $ferry min by ferry")
@@ -119,12 +119,12 @@ object PlaceFacts {
         return if (ferry == null) {
             LocalizedText(
                 japanese = "${name.japanese}から徒歩約${link.walkMinutes}分。",
-                english = "About ${link.walkMinutes} min walk from ${name.english}.",
+                english = "About ${link.walkMinutes} min walk from ${name.english}."
             )
         } else {
             LocalizedText(
                 japanese = "${name.japanese}近くの桟橋からフェリーで約${ferry}分。",
-                english = "About $ferry min by ferry from the pier near ${name.english}.",
+                english = "About $ferry min by ferry from the pier near ${name.english}."
             )
         }
     }
@@ -140,7 +140,7 @@ object PlaceFacts {
         val hasMore = lines.size > NAMED_LINES
         return LocalizedText(
             japanese = names.joinToString("・") { it.japanese } + if (hasMore) "ほか" else "",
-            english = (names.map { it.english } + if (hasMore) listOf("and more") else emptyList()).joinToString(", "),
+            english = (names.map { it.english } + if (hasMore) listOf("and more") else emptyList()).joinToString(", ")
         )
     }
 }

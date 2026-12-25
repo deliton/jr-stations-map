@@ -27,7 +27,7 @@ fun ExploreSection(
     places: List<PlaceSummary>,
     onOpenPlace: (String) -> Unit,
     modifier: Modifier = Modifier,
-    startsWith: PlaceFilter = PlaceFilter.All,
+    startsWith: PlaceFilter = PlaceFilter.All
 ) {
     val catalog = remember(places) { ExploreCatalog.of(places) }
     var filter by rememberSaveable { mutableStateOf(startsWith) }
@@ -48,6 +48,6 @@ private fun ExploreEmpty() {
         text = stringResource(R.string.explore_empty),
         style = JRTextStyle.Body,
         color = JRColor.TextSecondary.color,
-        modifier = Modifier.cardSurface().padding(Space.pt20).testTag("explore.empty"),
+        modifier = Modifier.cardSurface().padding(Space.pt20).testTag("explore.empty")
     )
 }

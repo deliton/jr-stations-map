@@ -20,6 +20,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size as Area
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
@@ -40,7 +41,6 @@ import net.sakurabit.japanstationmap.core.design.UserLocationMarker
 import net.sakurabit.japanstationmap.core.design.isAccessibilitySize
 import net.sakurabit.japanstationmap.core.design.rememberReveal
 import net.sakurabit.japanstationmap.core.design.reveal
-import androidx.compose.ui.geometry.Size as Area
 
 private const val COLUMNS = 15
 private const val ROWS = 14
@@ -72,7 +72,7 @@ private fun OnboardingMap(isAnimated: Boolean, modifier: Modifier) {
             .background(JRColor.MapBg.color)
             .drawBehind { blocks(block) }
             .clearAndSetSemantics {},
-        contentAlignment = Alignment.Center,
+        contentAlignment = Alignment.Center
     ) {
         SplashMark({ 1f }, Modifier.scale(MARK_SCALE))
         UserLocationMarker(Modifier.offset(46.dp, 64.dp), isAnimated = isAnimated)
@@ -102,14 +102,14 @@ private fun PermissionPanel(onContinue: () -> Unit, isAnimated: Boolean, modifie
         modifier = modifier
             .navigationBarsPadding()
             .padding(start = Space.pt24, end = Space.pt24, bottom = Space.pt40),
-        verticalArrangement = Arrangement.spacedBy(Space.pt20),
+        verticalArrangement = Arrangement.spacedBy(Space.pt20)
     ) {
         PermissionTexts(Modifier.reveal(texts))
         JRButton(
             title = stringResource(R.string.onboarding_continue),
             onClick = onContinue,
             modifier = Modifier.testTag("onboarding.continue").reveal(button),
-            kind = JRButtonKind.ctaLight,
+            kind = JRButtonKind.ctaLight
         )
     }
 }
@@ -121,13 +121,13 @@ private fun PermissionTexts(modifier: Modifier) {
             text = EYEBROW,
             style = JRTextStyle.JpEyebrow,
             color = JRColor.HistoryOnDark.color,
-            modifier = Modifier.semantics { hideFromAccessibility() },
+            modifier = Modifier.semantics { hideFromAccessibility() }
         )
         JRText(
             text = stringResource(R.string.onboarding_title),
             style = JRTextStyle.TitleStory,
             color = JRColor.OnDark.color,
-            modifier = Modifier.semantics { heading() },
+            modifier = Modifier.semantics { heading() }
         )
         JRText(stringResource(R.string.onboarding_body), JRTextStyle.BodyIntro, JRColor.OnDarkSecondary.color)
     }

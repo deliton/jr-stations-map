@@ -24,7 +24,7 @@ fun SplashMark(progress: () -> Float, modifier: Modifier = Modifier) {
     val tracks = listOf(
         kyoto to JRColor.LineKyoto.color,
         sagano to JRColor.LineSagano.color,
-        nara to JRColor.LineNara.color,
+        nara to JRColor.LineNara.color
     )
     val white = JRColor.OnDark.color
     val ink = JRColor.InkSurface.color

@@ -15,7 +15,7 @@ object PlaceSample {
         photo(2, LocalizedText("金堂", "Kondō")),
         photo(3, LocalizedText("講堂", "Kōdō")),
         photo(4, null),
-        photo(5, LocalizedText("弘法市", "Market day")),
+        photo(5, LocalizedText("弘法市", "Market day"))
     )
 
     val history = LocalizedText(
@@ -25,7 +25,7 @@ object PlaceSample {
         english = "Tō-ji was founded in 796 as a state temple east of Rajōmon, the southern gate of Heian-kyō.\n\n" +
             "In 823 Emperor Saga entrusted it to Kūkai, and it became the center of Shingon Buddhism.\n\n" +
             "The five-story pagoda was rebuilt in 1644 with funds from Tokugawa Iemitsu. " +
-            "At about 55 m it is the tallest wooden pagoda in Japan.",
+            "At about 55 m it is the tallest wooden pagoda in Japan."
     )
 
     private val source = TextSource(
@@ -37,8 +37,8 @@ object PlaceSample {
         licenseUrl = "https://creativecommons.org/licenses/by-sa/4.0/",
         notice = LocalizedText(
             "ウィキペディア日本語版の記事をもとに要約しています。",
-            "Summarized from the Japanese Wikipedia article.",
-        ),
+            "Summarized from the Japanese Wikipedia article."
+        )
     )
 
     private val walk = PlaceStation(StationSample.kyotoSummary, walkMinutes = 15)
@@ -57,18 +57,18 @@ object PlaceSample {
         history = history,
         notes = LocalizedText(
             "毎月21日、空海の命日にちなむ弘法市が開かれる。",
-            "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death.",
+            "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death."
         ),
         website = "https://toji.or.jp/",
         dataSource = "wikidata",
         photos = photos,
         stations = listOf(walk),
-        sources = listOf(source),
+        sources = listOf(source)
     )
 
     val toji = PlaceContent(
         place,
-        listOf(PlaceStationItem(walk, listOf(StationSample.kyotoLine, StationSample.naraLine))),
+        listOf(PlaceStationItem(walk, listOf(StationSample.kyotoLine, StationSample.naraLine)))
     )
 
     val bare = PlaceContent(bare(PlaceKey("Q1", "food"), LocalizedText("京都拉麺小路", "Kyoto Ramen Kōji")), emptyList())
@@ -81,11 +81,11 @@ object PlaceSample {
                 founded = "1989",
                 summary = LocalizedText(
                     "広島県福山市の福山城公園にある博物館",
-                    "Museum in the park of Fukuyama Castle",
+                    "Museum in the park of Fukuyama Castle"
                 ),
                 website = place.website,
                 dataSource = null,
-                photos = drawn(mixed.take(5)),
+                photos = drawn(mixed.take(5))
             )
             return PlaceContent(place, emptyList())
         }
@@ -102,7 +102,7 @@ object PlaceSample {
             height = size.height,
             author = "Japan Station Map",
             license = "CC0",
-            sourceUrl = null,
+            sourceUrl = null
         )
     }
 
@@ -122,7 +122,7 @@ object PlaceSample {
         history = null,
         notes = null,
         website = null,
-        dataSource = "openstreetmap",
+        dataSource = "openstreetmap"
     )
 
     private fun photo(index: Int, caption: LocalizedText?): Photo = Photo(
@@ -134,6 +134,6 @@ object PlaceSample {
         height = 720,
         author = "Wikimedia Commons user ${(index + 1) / 2}",
         license = "CC BY-SA 4.0",
-        sourceUrl = null,
+        sourceUrl = null
     )
 }

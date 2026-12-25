@@ -22,7 +22,5 @@ data class PlaceContent(val place: PlaceDetail, val stations: List<PlaceStationI
     }
 }
 
-const val OPEN_STREET_MAP_SOURCE = "openstreetmap"
-
 val PlaceDetail.credits: ScreenCredits
-    get() = ScreenCredits.of(photos = photos, sources = sources, openStreetMap = dataSource == OPEN_STREET_MAP_SOURCE)
+    get() = ScreenCredits.of(photos = photos, sources = sources, openStreetMap = true)

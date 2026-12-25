@@ -2,9 +2,9 @@ package net.sakurabit.japanstationmap.feature.places
 
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.MapScale
+import net.sakurabit.japanstationmap.core.data.PlaceSummary
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import net.sakurabit.japanstationmap.core.data.PlaneSize
-import net.sakurabit.japanstationmap.core.data.PlaceSummary
 import net.sakurabit.japanstationmap.core.design.Size
 import net.sakurabit.japanstationmap.core.design.Space
 
@@ -38,14 +38,14 @@ data class ExploreMapFrame(val width: Double, val topInset: Double, val openMapW
                 PlaneBox.at(side, topInset, PlaneSize(hit, hit)),
                 PlaneBox.at(width - side - openMapWidth, topInset, PlaneSize(openMapWidth, hit)),
                 PlaneBox.at(0.0, size.height - legalBox.height, legalBox),
-                PlaneBox.at(station.x - half, station.y - half, PlaneSize(STATION_BOX, STATION_BOX)),
+                PlaneBox.at(station.x - half, station.y - half, PlaneSize(STATION_BOX, STATION_BOX))
             )
         }
 
     fun pin(offset: PlaneSize): PlaneBox = PlaneBox.at(
         left = station.x + offset.width - pinBox.width / 2,
         top = station.y + offset.height - pinBox.height,
-        size = pinBox,
+        size = pinBox
     )
 
     companion object {
@@ -62,7 +62,7 @@ data class ExploreMapFrame(val width: Double, val topInset: Double, val openMapW
 data class ExploreMapPlan(val frame: ExploreMapFrame, val scale: MapScale, val places: List<PlaceSummary>) {
     val center: Coordinate
         get() = scale.coordinate(
-            PlaneSize(frame.size.width / 2 - frame.station.x, frame.size.height / 2 - frame.station.y),
+            PlaneSize(frame.size.width / 2 - frame.station.x, frame.size.height / 2 - frame.station.y)
         )
 
     fun point(of: Coordinate): PlanePoint {

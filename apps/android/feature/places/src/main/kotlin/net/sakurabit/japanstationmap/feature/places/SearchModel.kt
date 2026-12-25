@@ -6,13 +6,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import kotlin.time.Duration
+import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import net.sakurabit.japanstationmap.core.data.SearchQuery
 import net.sakurabit.japanstationmap.core.data.SearchResults
 import net.sakurabit.japanstationmap.core.data.StationStore
-import kotlin.time.Duration
-import kotlin.time.Duration.Companion.milliseconds
 
 sealed interface SearchState {
     data object Idle : SearchState

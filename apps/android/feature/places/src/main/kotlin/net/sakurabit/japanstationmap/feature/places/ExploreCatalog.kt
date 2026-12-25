@@ -27,7 +27,7 @@ data class ExploreCatalog(val places: List<Place>) {
             category = PlaceKind.of(summary.category).category,
             distances = distances(summary),
             note = note(summary),
-            photo = summary.photo,
+            photo = summary.photo
         )
 
         fun distances(summary: PlaceSummary): List<TravelDistance> {
@@ -35,10 +35,12 @@ data class ExploreCatalog(val places: List<Place>) {
             val ferry = summary.ferryMinutes
             return when {
                 stops != null -> listOf(TravelDistance.Stops(stops))
+
                 ferry != null -> listOf(TravelDistance.Ferry(ferry))
+
                 else -> listOf(
                     TravelDistance.Walk(summary.walkMinutes),
-                    TravelDistance.Meters(summary.meters.toDouble()),
+                    TravelDistance.Meters(summary.meters.toDouble())
                 )
             }
         }
@@ -48,7 +50,7 @@ data class ExploreCatalog(val places: List<Place>) {
             if (summary.stops == null) return null
             return LocalizedText(
                 japanese = "${via.japanese}から徒歩${summary.walkMinutes}分",
-                english = "${summary.walkMinutes} min walk from ${via.english}",
+                english = "${summary.walkMinutes} min walk from ${via.english}"
             )
         }
     }

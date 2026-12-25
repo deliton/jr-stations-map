@@ -44,7 +44,12 @@ abstract class SnapshotTest {
         draw(name, fontScale = 1f) { Column(Modifier.fillMaxWidth().testTag(SHOT)) { content() } }
     }
 
-    protected fun pair(name: String, ground: JRColor = JRColor.BgPage, inset: Dp = Space.pt16, content: @Composable () -> Unit) {
+    protected fun pair(
+        name: String,
+        ground: JRColor = JRColor.BgPage,
+        inset: Dp = Space.pt16,
+        content: @Composable () -> Unit
+    ) {
         fitting(name) {
             for (isDark in listOf(false, true)) {
                 CompositionLocalProvider(LocalDarkMode provides isDark) {

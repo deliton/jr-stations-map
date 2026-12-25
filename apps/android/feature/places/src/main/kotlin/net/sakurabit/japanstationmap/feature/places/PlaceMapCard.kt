@@ -21,6 +21,7 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.layout
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -54,7 +55,7 @@ fun PlaceMapCard(place: PlaceDetail, stations: List<PlaceStationItem>, modifier:
                 .fillMaxWidth()
                 .height(MAP_HEIGHT.dp)
                 .clip(ContinuousShape(Radius.pt18))
-                .clearAndSetSemantics { contentDescription = label },
+                .clearAndSetSemantics { contentDescription = label }
         ) {
             val size = PlaneSize(maxWidth.value.toDouble(), MAP_HEIGHT.toDouble())
             val camera = remember(place, stations, size) {
@@ -81,7 +82,7 @@ private fun MarkerView(marker: MapMarker, point: PlanePoint) {
         Modifier
             .offset((point.x - MARKER / 2).dp, (point.y - MARKER - MARKER_TIP).dp)
             .size(MARKER.dp, (MARKER + MARKER_TIP).dp)
-            .drawBehind { balloon(marker.tint, glyph) },
+            .drawBehind { balloon(marker.tint, glyph) }
     )
     MarkerName(marker.name, point)
 }
@@ -101,7 +102,7 @@ private fun DrawScope.balloon(tint: Color, glyph: Color) {
     drawRect(
         glyph,
         topLeft = Offset(radius - 0.75.dp.toPx(), head.y),
-        size = Rect(0f, 0f, 1.5.dp.toPx(), radius * 0.85f).size,
+        size = Rect(0f, 0f, 1.5.dp.toPx(), radius * 0.85f).size
     )
 }
 
@@ -115,9 +116,8 @@ private fun MarkerName(name: String, point: PlanePoint) {
     }
     Box(place, contentAlignment = Alignment.TopCenter) {
         val halo = if (isDark) Color.Black.copy(alpha = 0.7f) else Color.White.copy(alpha = 0.9f)
-        BasicText(name, style = style.copy(color = halo, drawStyle = Stroke(HALO_WIDTH)), maxLines = 1)
+        val haloWidth = with(LocalDensity.current) { 2.dp.toPx() }
+        BasicText(name, style = style.copy(color = halo, drawStyle = Stroke(haloWidth)), maxLines = 1)
         BasicText(name, style = style.copy(color = if (isDark) Color.White else Color.Black), maxLines = 1)
     }
 }
-
-private const val HALO_WIDTH = 6f

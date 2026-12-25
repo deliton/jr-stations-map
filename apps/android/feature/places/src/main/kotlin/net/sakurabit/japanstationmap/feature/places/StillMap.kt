@@ -5,15 +5,15 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
+import kotlin.math.PI
+import kotlin.math.ln
+import kotlin.math.log2
+import kotlin.math.tan
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.MapRegion
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import net.sakurabit.japanstationmap.core.data.PlaneSize
 import net.sakurabit.japanstationmap.core.design.JRColor
-import kotlin.math.PI
-import kotlin.math.ln
-import kotlin.math.log2
-import kotlin.math.tan
 
 typealias StillMapBackground = @Composable (StillMapCamera, Modifier) -> Unit
 
@@ -26,7 +26,7 @@ data class StillMapCamera(val center: Coordinate, val zoom: Double) {
 
     fun point(of: Coordinate, size: PlaneSize): PlanePoint = PlanePoint(
         x = size.width / 2 + (across(of) - across(center)) * world,
-        y = size.height / 2 + (down(of) - down(center)) * world,
+        y = size.height / 2 + (down(of) - down(center)) * world
     )
 
     companion object {
@@ -44,8 +44,7 @@ data class StillMapCamera(val center: Coordinate, val zoom: Double) {
 
         private fun across(point: Coordinate): Double = point.longitude / DEGREES
 
-        private fun down(point: Coordinate): Double =
-            -ln(tan(PI / 4 + point.latitude * PI / DEGREES)) / (2 * PI)
+        private fun down(point: Coordinate): Double = -ln(tan(PI / 4 + point.latitude * PI / DEGREES)) / (2 * PI)
     }
 }
 
@@ -62,7 +61,7 @@ object PlaceMapFrame {
         return MapRegion(
             center = Coordinate((south + north) / 2, (west + east) / 2),
             latitudeSpan = maxOf((north - south) * ROOM, MINIMUM_SPAN),
-            longitudeSpan = maxOf((east - west) * ROOM, MINIMUM_SPAN),
+            longitudeSpan = maxOf((east - west) * ROOM, MINIMUM_SPAN)
         )
     }
 }

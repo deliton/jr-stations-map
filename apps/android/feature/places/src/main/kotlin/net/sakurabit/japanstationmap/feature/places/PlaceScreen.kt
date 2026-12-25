@@ -57,7 +57,7 @@ fun PlaceScreen(
     onBack: () -> Unit,
     onOpenStation: (String) -> Unit,
     modifier: Modifier = Modifier,
-    isAnimated: Boolean = true,
+    isAnimated: Boolean = true
 ) {
     LaunchedEffect(state) { state.load() }
     ScreenChrome(onBack, modifier.fillMaxSize().background(JRColor.BgPage.color)) {
@@ -65,7 +65,7 @@ fun PlaceScreen(
             state = state.content,
             modifier = Modifier.fillMaxSize(),
             isAnimated = isAnimated,
-            placeholder = { StationSkeletonPage() },
+            placeholder = { StationSkeletonPage() }
         ) { content ->
             PlaceOverview(content, onOpenStation, scroll = state.scroll, isAnimated = isAnimated)
         }
@@ -78,7 +78,7 @@ fun PlaceOverview(
     onOpenStation: (String) -> Unit,
     scroll: ScrollState = rememberScrollState(),
     isAnimated: Boolean = true,
-    showsMap: Boolean = true,
+    showsMap: Boolean = true
 ) {
     val place = content.place
     val title = rememberReveal(order = 1, isAnimated = isAnimated)
@@ -91,13 +91,13 @@ fun PlaceOverview(
             .verticalScroll(scroll)
             .windowInsetsPadding(WindowInsets.navigationBars)
             .padding(bottom = Space.pt40),
-        verticalArrangement = Arrangement.spacedBy(Space.pt16),
+        verticalArrangement = Arrangement.spacedBy(Space.pt16)
     ) {
         PlacePhotoCarousel(place.photos, PlaceKind.of(place.category).category.icon)
         TitleBlock(
             text = TitleBlockText(PlaceFacts.eyebrow(place), place.name, PlaceFacts.subtitle(place)),
             modifier = Modifier.reveal(title),
-            style = TitleBlockStyle.place,
+            style = TitleBlockStyle.place
         )
         PlaceDetails(content, onOpenStation, showsMap, Modifier.padding(horizontal = Space.pt16).reveal(details))
     }
@@ -108,7 +108,7 @@ private fun PlaceDetails(
     content: PlaceContent,
     onOpenStation: (String) -> Unit,
     showsMap: Boolean,
-    modifier: Modifier,
+    modifier: Modifier
 ) {
     val place = content.place
     val links = LocalUriHandler.current
@@ -117,7 +117,7 @@ private fun PlaceDetails(
             PlaceActions(
                 website = place.website,
                 onOpenMaps = { links.open(PlaceFacts.mapsUrl(place)) },
-                onOpenWebsite = { place.website?.let(links::open) },
+                onOpenWebsite = { place.website?.let(links::open) }
             )
             PlaceStats(content)
         }

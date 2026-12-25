@@ -37,6 +37,7 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.setProgress
 import androidx.compose.ui.unit.dp
+import kotlin.math.roundToInt
 import net.sakurabit.japanstationmap.core.data.Photo
 import net.sakurabit.japanstationmap.core.design.CachedPhoto
 import net.sakurabit.japanstationmap.core.design.ContinuousShape
@@ -53,15 +54,9 @@ import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 import net.sakurabit.japanstationmap.core.design.resolved
 import net.sakurabit.japanstationmap.core.design.selectionRing
-import kotlin.math.roundToInt
 
 @Composable
-fun PlacePhotoCarousel(
-    photos: List<Photo>,
-    icon: JRIcons,
-    modifier: Modifier = Modifier,
-    selected: Int = 0,
-) {
+fun PlacePhotoCarousel(photos: List<Photo>, icon: JRIcons, modifier: Modifier = Modifier, selected: Int = 0) {
     var index by rememberSaveable { mutableIntStateOf(PhotoPager(photos.size, selected).index) }
     val pager = PhotoPager(photos.size, index)
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt12)) {
@@ -84,7 +79,7 @@ private fun BigPhoto(photos: List<Photo>, icon: JRIcons, pager: PhotoPager, onSe
             .clearAndSetSemantics {
                 contentDescription = label
                 adjustable(pager, onSelect)
-            },
+            }
     ) {
         if (photos.isEmpty()) {
             EmptyPhoto(icon, Size.emptyPhotoIcon, Modifier.fillMaxSize())
@@ -99,13 +94,13 @@ private fun BigPhoto(photos: List<Photo>, icon: JRIcons, pager: PhotoPager, onSe
 
 private fun androidx.compose.ui.semantics.SemanticsPropertyReceiver.adjustable(
     pager: PhotoPager,
-    onSelect: (Int) -> Unit,
+    onSelect: (Int) -> Unit
 ) {
     if (pager.count < 2) return
     progressBarRangeInfo = ProgressBarRangeInfo(
         current = pager.index.toFloat(),
         range = 0f..(pager.count - 1).toFloat(),
-        steps = pager.count - 2,
+        steps = pager.count - 2
     )
     setProgress { wanted ->
         onSelect(wanted.roundToInt())
@@ -131,7 +126,7 @@ private fun PlacePhotoThumbs(photos: List<Photo>, icon: JRIcons, selection: Int,
     LazyRow(
         state = row,
         contentPadding = PaddingValues(horizontal = Space.pt16),
-        horizontalArrangement = Arrangement.spacedBy(Space.pt8),
+        horizontalArrangement = Arrangement.spacedBy(Space.pt8)
     ) {
         itemsIndexed(photos, key = { _, photo -> photo.id }) { index, photo ->
             val position = stringResource(R.string.place_photo_position, index + 1, photos.size)
@@ -140,7 +135,7 @@ private fun PlacePhotoThumbs(photos: List<Photo>, icon: JRIcons, selection: Int,
                 icon = icon,
                 isSelected = index == selection,
                 onSelect = { onSelect(index) },
-                modifier = Modifier.testTag("place.photo.$index").semantics { contentDescription = position },
+                modifier = Modifier.testTag("place.photo.$index").semantics { contentDescription = position }
             )
         }
     }
@@ -163,7 +158,7 @@ private fun PlacePhotoThumb(
     icon: JRIcons,
     isSelected: Boolean,
     onSelect: () -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     PlainButton(onSelect, modifier.semantics { selected = isSelected }) {
         CachedPhoto(
@@ -172,7 +167,7 @@ private fun PlacePhotoThumb(
             modifier = Modifier
                 .size(thumbWidth, thumbHeight)
                 .selectionRing(isSelected)
-                .clip(ContinuousShape(Radius.pt10)),
+                .clip(ContinuousShape(Radius.pt10))
         )
     }
 }

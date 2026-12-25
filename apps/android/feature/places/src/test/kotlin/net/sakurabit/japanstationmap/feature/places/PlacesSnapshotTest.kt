@@ -43,7 +43,8 @@ private const val TALL = "en-rUS-w375dp-h4000dp-xxhdpi"
 class PlacesSnapshotTest : SnapshotTest() {
     private val drawn = listOf(DrawnPhoto.tall, DrawnPhoto.landscape, DrawnPhoto.wide)
         .associate { DrawnPhoto.url(it) to DrawnPhoto.drawing(it).asImageBitmap() }
-    private val dataset = DatasetInfo(schemaVersion = 4, fetchedOn = "2026-12-21", stationCount = 4593, placeCount = 6016)
+    private val dataset =
+        DatasetInfo(schemaVersion = 4, fetchedOn = "2026-12-21", stationCount = 4593, placeCount = 6016)
 
     @Test
     fun placeOverview() = page("Place-Overview") {
@@ -173,7 +174,7 @@ class PlacesSnapshotTest : SnapshotTest() {
                 .statusBarsPadding()
                 .verticalScroll(rememberScrollState())
                 .padding(Space.pt16),
-            verticalArrangement = Arrangement.spacedBy(Space.pt24),
+            verticalArrangement = Arrangement.spacedBy(Space.pt24)
         ) { content() }
     }
 

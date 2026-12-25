@@ -52,7 +52,7 @@ fun SearchScreen(
     sources: SearchSources,
     exits: SearchExits,
     modifier: Modifier = Modifier,
-    isAnimated: Boolean = true,
+    isAnimated: Boolean = true
 ) {
     LaunchedEffect(model.trigger, sources.store) { model.run(sources.store) }
     LaunchedEffect(model) { if (isAnimated) model.isEditing = true }
@@ -62,12 +62,12 @@ fun SearchScreen(
             .background(JRColor.Surface.color)
             .statusBarsPadding()
             .navigationBarsPadding()
-            .imePadding(),
+            .imePadding()
     ) {
         SearchHeader(
             state = SearchFieldState(model.text, model.isEditing),
             actions = SearchFieldActions(onText = { model.text = it }, onEditing = { model.isEditing = it }),
-            onBack = exits.onClose,
+            onBack = exits.onClose
         )
         SearchBody(model, sources, exits, isAnimated)
     }
@@ -83,7 +83,7 @@ private fun SearchBody(model: SearchModel, sources: SearchSources, exits: Search
             .verticalScroll(model.scroll),
         transitionSpec = { ContentTransform(fadeIn(Motion.fade()), fadeOut(Motion.fade()), sizeTransform = null) },
         contentKey = ::kind,
-        label = "search",
+        label = "search"
     ) { state ->
         when (state) {
             is SearchState.Idle -> RecentItems(sources.recents, model::pick)
@@ -133,7 +133,7 @@ private fun SearchFound(results: SearchResults, model: SearchModel, sources: Sea
                 sources.recents.add(model.text)
                 exits.onOpen(it.id)
             },
-            modifier = Modifier.testTag("search.results"),
+            modifier = Modifier.testTag("search.results")
         )
         CreditsFooter(credits, Modifier.padding(start = Space.pt16, end = Space.pt16, bottom = Space.pt24))
     }
@@ -143,5 +143,5 @@ private fun SearchFound(results: SearchResults, model: SearchModel, sources: Sea
 internal fun searchTitles(): SearchTitles = SearchTitles(
     stations = stringResource(R.string.search_stations),
     lines = stringResource(R.string.search_lines),
-    places = stringResource(R.string.search_places),
+    places = stringResource(R.string.search_places)
 )

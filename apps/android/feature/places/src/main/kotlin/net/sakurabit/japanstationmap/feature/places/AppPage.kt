@@ -24,7 +24,7 @@ import net.sakurabit.japanstationmap.core.design.isJapanese
 
 enum class AppPage(val path: String, @param:StringRes val title: Int) {
     Privacy("privacy", R.string.about_privacy),
-    Support("support", R.string.about_support),
+    Support("support", R.string.about_support)
     ;
 
     fun url(isJapanese: Boolean): String = "$SITE${if (isJapanese) "ja" else "en"}/$path"
@@ -42,7 +42,7 @@ fun AppPageList(onOpen: (String) -> Unit, modifier: Modifier = Modifier) {
             AppPageRow(
                 page = page,
                 onOpen = { onOpen(page.url(isJapanese)) },
-                modifier = Modifier.dividedFrom(page != AppPage.entries.last()),
+                modifier = Modifier.dividedFrom(page != AppPage.entries.last())
             )
         }
     }
@@ -55,7 +55,7 @@ private fun AppPageRow(page: AppPage, onOpen: () -> Unit, modifier: Modifier) {
         Row(
             modifier = Modifier.padding(vertical = Space.pt14, horizontal = Space.pt16),
             horizontalArrangement = Arrangement.spacedBy(Space.pt14),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             JRText(stringResource(page.title), JRTextStyle.Button, ink, Modifier.weight(1f))
             JRIcon(JRIcons.ChevronRight, Size.iconMD, ink)

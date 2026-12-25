@@ -34,20 +34,20 @@ data class ExploreTrack(val line: RailLine, val points: List<Coordinate>)
 data class ExploreSurroundings(
     val station: StationDetail,
     val places: List<PlaceSummary>,
-    val tracks: List<ExploreTrack>,
+    val tracks: List<ExploreTrack>
 )
 
 data class ExploreHeaderFrame(
     val topInset: Dp,
     val openMapWidth: Dp = ExploreMapFrame.OPEN_MAP_WIDTH.dp,
-    val showsMap: Boolean = true,
+    val showsMap: Boolean = true
 )
 
 @Composable
 fun ExploreHeader(around: ExploreSurroundings, frame: ExploreHeaderFrame, modifier: Modifier = Modifier) {
     Column(
         modifier = modifier.fillMaxWidth().testTag("explore.header"),
-        verticalArrangement = Arrangement.spacedBy(Space.pt20),
+        verticalArrangement = Arrangement.spacedBy(Space.pt20)
     ) {
         ExploreHeaderMap(around, frame)
         Column(Modifier.padding(horizontal = Space.pt20), verticalArrangement = Arrangement.spacedBy(Space.pt4)) {
@@ -56,7 +56,7 @@ fun ExploreHeader(around: ExploreSurroundings, frame: ExploreHeaderFrame, modifi
                 text = stringResource(R.string.explore_title),
                 style = JRTextStyle.TitlePage,
                 color = JRColor.Ink.color,
-                modifier = Modifier.semantics { heading() },
+                modifier = Modifier.semantics { heading() }
             )
         }
     }

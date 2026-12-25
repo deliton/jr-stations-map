@@ -51,7 +51,7 @@ fun PlaceActions(website: String?, onOpenMaps: () -> Unit, onOpenWebsite: () -> 
             title = stringResource(R.string.place_open_in_google_maps),
             onClick = onOpenMaps,
             modifier = Modifier.testTag("place.maps"),
-            icon = JRIcons.Pin,
+            icon = JRIcons.Pin
         )
         if (website != null) {
             val title = stringResource(R.string.place_official_website)
@@ -60,7 +60,7 @@ fun PlaceActions(website: String?, onOpenMaps: () -> Unit, onOpenWebsite: () -> 
                 onClick = onOpenWebsite,
                 modifier = Modifier.testTag("place.website").semantics { contentDescription = "$title, $website" },
                 kind = JRButtonKind.secondary,
-                icon = JRIcons.ArrowRight,
+                icon = JRIcons.ArrowRight
             )
         }
     }
@@ -112,7 +112,7 @@ fun PlaceStory(place: PlaceDetail, modifier: Modifier = Modifier) {
 fun PlaceStationsSection(
     stations: List<PlaceStationItem>,
     onOpenStation: (String) -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     if (stations.isEmpty()) return
     PlaceSection(stringResource(R.string.place_nearest_station), "stations", modifier) {
@@ -126,12 +126,12 @@ fun PlaceStationsSection(
 private fun PlaceStationRow(item: PlaceStationItem, onOpenStation: (String) -> Unit) {
     PlainButton(
         onClick = { onOpenStation(item.id) },
-        modifier = Modifier.fillMaxWidth().testTag("place.station.${item.id}"),
+        modifier = Modifier.fillMaxWidth().testTag("place.station.${item.id}")
     ) {
         Row(
             modifier = Modifier.cardSurface().padding(vertical = Space.pt14, horizontal = Space.pt16),
             horizontalArrangement = Arrangement.spacedBy(Space.pt14),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             StationLineBar(item)
             PlaceStationText(item, Modifier.weight(1f))
@@ -155,7 +155,7 @@ private fun PlaceStationText(item: PlaceStationItem, modifier: Modifier) {
         JRText(
             text = PlaceFacts.approach(item.link, PlaceFacts.lineSummary(item.lines)).resolved(),
             style = JRTextStyle.Caption,
-            color = JRColor.TextSecondary.color,
+            color = JRColor.TextSecondary.color
         )
     }
 }
