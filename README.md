@@ -2,6 +2,15 @@
 
 An interactive map of the JR stations in Japan, in Japanese and English. Pick a station to see photos, the lines that stop there, its history, and places to visit nearby.
 
+<p align="center">
+  <img src="docs/screenshots/iphone/map.webp" width="150" alt="The map around Kyoto: JR lines in their own colors, nearby temples and shrines, and a card for Kyōto Station">
+  <img src="docs/screenshots/iphone/station.webp" width="150" alt="Nara Station: a photo, the opening year 1890 and its three JR lines">
+  <img src="docs/screenshots/iphone/line.webp" width="150" alt="The Yamanote Line: its loop drawn on a dark map, with the official lines it is made of">
+  <img src="docs/screenshots/iphone/explore.webp" width="150" alt="Things to do near Saga-Arashiyama Station: a map, filters and photo cards with walking times">
+</p>
+
+These are screens of the iPhone app. [Its README](apps/ios/README.md#screens) shows more.
+
 This repository holds the app for iPhone, the app for Android and the station data they share.
 
 | App | Folder | Status |
@@ -64,4 +73,4 @@ Copyright (c) 2026 Deliton Junior. The code and the design are under the [PolyFo
 - You may not distribute it, change it or make new works based on it. That includes publishing it on the App Store or on Google Play, as it is or modified.
 - Anything else needs written permission from Deliton Junior.
 
-This is a summary; the [LICENSE](LICENSE) file is what counts. The station data, texts, photo records and fonts come from others and keep their own licenses, listed in [THIRD-PARTY.md](THIRD-PARTY.md).
+This is a summary; the [LICENSE](LICENSE) file is what counts. The station data, texts, photo records, fonts and the photos inside the screenshots come from others and keep their own licenses, listed in [THIRD-PARTY.md](THIRD-PARTY.md).
