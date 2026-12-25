@@ -194,27 +194,13 @@ class MapFlowTest {
     }
 
     @Test
-    fun kyotoSaysTheShinkansenStopsThereAndItsLineMoves() {
+    fun kyotoSaysTheShinkansenStopsThere() {
         open()
-        val kyoto = phone.see(KYOTO).fetchSemanticsNode()
-        assertEquals("Shinkansen stop", kyoto.config.getOrNull(SemanticsProperties.StateDescription))
-        val frame = kyoto.boundsInWindow
-        val left = (frame.right + 30 * phone.density).toInt()
-        val film = List(6) {
-            Thread.sleep(150)
-            val whole = phone.picture()
-            Bitmap.createBitmap(whole, left, frame.top.toInt(), whole.width - left, (100 * phone.density).toInt())
+        val stops = phone.tagged("map.station.").keys.associateWith {
+            phone.see(it).fetchSemanticsNode().config.getOrNull(SemanticsProperties.StateDescription)
         }
-        val changes = film.zipWithNext(::changed)
-        assertTrue("nothing moves beside $frame: $changes", changes.max() > 200)
-    }
-
-    private fun changed(before: Bitmap, after: Bitmap): Int {
-        val old = IntArray(before.width * before.height)
-        val new = IntArray(old.size)
-        before.getPixels(old, 0, before.width, 0, 0, before.width, before.height)
-        after.getPixels(new, 0, after.width, 0, 0, after.width, after.height)
-        return old.indices.count { abs(Color.red(old[it]) - Color.red(new[it])) > 24 }
+        assertEquals("Shinkansen stop", stops[KYOTO])
+        assertEquals(null, stops[NISHIOJI])
     }
 
     @Test

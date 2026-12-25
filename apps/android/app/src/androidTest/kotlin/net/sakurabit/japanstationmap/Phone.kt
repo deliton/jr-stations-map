@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
+import android.graphics.Rect as AndroidRect
 import android.net.ConnectivityManager
 import android.os.Bundle
 import android.os.LocaleList
@@ -92,6 +93,19 @@ class Phone : TestRule {
     }
 
     fun write(scale: Float) = run("settings put system font_scale $scale")
+
+    fun animate(isOn: Boolean) = run("settings put global animator_duration_scale ${if (isOn) 1 else 0}")
+
+    fun described(text: String): AndroidRect {
+        val end = System.currentTimeMillis() + 2 * WAIT
+        while (System.currentTimeMillis() < end) {
+            val node = tests.uiAutomation.rootInActiveWindow?.findAccessibilityNodeInfosByText(text)
+                ?.firstOrNull { it.contentDescription?.toString() == text }
+            if (node != null) return AndroidRect().also(node::getBoundsInScreen)
+            Thread.sleep(PAUSE)
+        }
+        error("nothing is described as $text")
+    }
 
     fun connect(isOn: Boolean) {
         val order = if (isOn) "enable" else "disable"
