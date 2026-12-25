@@ -17,9 +17,12 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import net.sakurabit.japanstationmap.core.data.PhotoRetry
 import net.sakurabit.japanstationmap.core.design.LocalDarkMode
+import net.sakurabit.japanstationmap.core.design.LocalPhotoRetry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -62,6 +65,31 @@ class GroundMapTest {
         rule.waitForIdle()
         assertEquals(listOf(shot), asked)
         assertEquals(Color.RED, color())
+    }
+
+    @Test
+    fun aPictureThatFailedIsTakenAgainWhenTheConnectionIsBack() {
+        val red = Bitmap.createBitmap(4, 4, Bitmap.Config.ARGB_8888).apply { eraseColor(Color.RED) }
+        val retry = PhotoRetry()
+        var asked = 0
+        rule.setContent {
+            CompositionLocalProvider(LocalPhotoRetry provides retry) {
+                Box(Modifier.testTag("box").size(200.dp, 100.dp)) {
+                    GroundPicture(shot, Modifier.size(200.dp, 100.dp)) {
+                        asked += 1
+                        red.asImageBitmap().takeIf { asked > 1 }
+                    }
+                }
+            }
+        }
+        rule.waitForIdle()
+        assertNotEquals(Color.RED, color())
+        retry.again()
+        rule.waitForIdle()
+        assertEquals(Color.RED, color())
+        retry.again()
+        rule.waitForIdle()
+        assertEquals(2, asked)
     }
 
     @Test

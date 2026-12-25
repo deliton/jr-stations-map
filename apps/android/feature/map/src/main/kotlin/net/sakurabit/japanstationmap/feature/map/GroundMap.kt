@@ -7,6 +7,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -23,9 +24,11 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import kotlin.coroutines.resume
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
 import net.sakurabit.japanstationmap.core.data.Coordinate
+import net.sakurabit.japanstationmap.core.design.LocalPhotoRetry
 import net.sakurabit.japanstationmap.core.design.Motion
 import net.sakurabit.japanstationmap.core.design.isDarkMode
 import net.sakurabit.japanstationmap.core.design.isJapanese
@@ -68,18 +71,23 @@ fun GroundMap(center: Coordinate, zoom: Double, modifier: Modifier = Modifier) {
     }
 }
 
+private val onlyRound = MutableStateFlow(0)
+
 @Composable
 fun GroundPicture(shot: GroundShot, modifier: Modifier = Modifier, shoot: suspend (GroundShot) -> ImageBitmap?) {
     var picture by remember { mutableStateOf<ImageBitmap?>(null) }
     val shown = remember { Animatable(0f) }
     val camera by rememberUpdatedState(shoot)
-    LaunchedEffect(shot) {
-        if (shot.isEmpty) return@LaunchedEffect
+    var taken by remember { mutableStateOf<GroundShot?>(null) }
+    val round by (LocalPhotoRetry.current?.round ?: onlyRound).collectAsState()
+    LaunchedEffect(shot, round) {
+        if (shot.isEmpty || taken == shot) return@LaunchedEffect
         val next = camera(shot) ?: return@LaunchedEffect
         picture = next
-        android.util.Log.i("GroundLab", "fading ${shown.value}")
-        shown.animateTo(1f, Motion.fade())
-        android.util.Log.i("GroundLab", "shown ${shown.value}")
+        taken = shot
+    }
+    LaunchedEffect(picture != null) {
+        if (picture != null) shown.animateTo(1f, Motion.fade())
     }
     picture?.let {
         Image(
@@ -118,22 +126,8 @@ object GroundCamera {
         MapLibre.getInstance(context)
         val camera = MapSnapshotter(context, options)
         return suspendCancellableCoroutine { waiting ->
-            android.util.Log.i(
-                "GroundLab",
-                "start $options ${options.width}x${options.height} ${options.cameraPosition}"
-            )
-            waiting.invokeOnCancellation {
-                android.util.Log.i("GroundLab", "cancel $options")
-                camera.cancel()
-            }
-            camera.start({
-                android.util.Log.i("GroundLab", "ready $options ${it.bitmap.width}x${it.bitmap.height} " +
-                    (0 until 20).map { step -> "%08x".format(it.bitmap.getPixel(step * it.bitmap.width / 20, step * it.bitmap.height / 20)) })
-                waiting.resume(it.bitmap.asImageBitmap())
-            }, {
-                android.util.Log.i("GroundLab", "failed $options $it")
-                waiting.resume(null)
-            })
+            waiting.invokeOnCancellation { camera.cancel() }
+            camera.start({ waiting.resume(it.bitmap.asImageBitmap()) }, { waiting.resume(null) })
         }
     }
 }

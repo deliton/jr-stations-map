@@ -225,8 +225,10 @@ class Phone : TestRule {
     fun picture(): Bitmap = checkNotNull(tests.uiAutomation.takeScreenshot()).copy(Bitmap.Config.ARGB_8888, false)
 
     fun shoot(name: String, settle: Long = 1_000) {
-        compose.waitForIdle()
-        Thread.sleep(settle)
+        repeat((settle / PAUSE).toInt()) {
+            compose.waitForIdle()
+            Thread.sleep(PAUSE)
+        }
         val picture = checkNotNull(tests.uiAutomation.takeScreenshot())
         File(pictures, "$name.png").outputStream().use { picture.compress(Bitmap.CompressFormat.PNG, QUALITY, it) }
     }

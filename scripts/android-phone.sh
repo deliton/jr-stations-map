@@ -45,12 +45,6 @@ walk() {
         "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee "$output/$2.txt"
     "$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
 }
-if [ -n "${JR_WALK:-}" ]; then
-    "$adb" shell am instrument -w -e class "$app.$JR_WALK" "$app.test/androidx.test.runner.AndroidJUnitRunner"
-    "$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
-    "$adb" logcat -d > "$output/logcat.txt"
-    exit 0
-fi
 walk notClass walk-without-location
 walk class walk-with-location
 "$adb" logcat -d > "$output/logcat.txt"
