@@ -1,0 +1,132 @@
+package net.sakurabit.japanstationmap.core.design
+
+import android.graphics.Bitmap
+import androidx.activity.ComponentActivity
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toPixelMap
+import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.unit.dp
+import androidx.core.view.WindowCompat
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import java.io.ByteArrayOutputStream
+import java.io.IOException
+import net.sakurabit.japanstationmap.core.data.PhotoRetry
+import net.sakurabit.japanstationmap.core.data.PhotoStore
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import org.junit.runner.RunWith
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+
+@RunWith(AndroidJUnit4::class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = [36], qualifiers = "en-rUS-w375dp-h812dp-480dpi")
+class ScreenTest {
+    @get:Rule
+    val rule = createAndroidComposeRule<ComponentActivity>()
+
+    @get:Rule
+    val folder = TemporaryFolder()
+
+    private val red =
+        ByteArrayOutputStream().use { stream ->
+            val picture = Bitmap.createBitmap(8, 8, Bitmap.Config.ARGB_8888)
+            picture.eraseColor(android.graphics.Color.RED)
+            picture.compress(Bitmap.CompressFormat.PNG, 100, stream)
+            stream.toByteArray()
+        }
+
+    private val fallback = PhotoFallback(JRIcons.Temple, 20.dp)
+
+    private fun centre(): Color {
+        val pixels = rule.onNodeWithTag("photo").captureToImage().toPixelMap()
+        return pixels[pixels.width / 2, pixels.height / 4]
+    }
+
+    private fun showPhoto(
+        store: PhotoStore,
+        retry: PhotoRetry,
+        content: @Composable () -> Unit = {
+            CachedPhoto(CreditSamples.photo, fallback, Modifier.size(100.dp))
+        }
+    ) {
+        rule.setContent {
+            CompositionLocalProvider(
+                LocalPhotoStore provides store,
+                LocalPhotoRetry provides retry,
+                content = content
+            )
+        }
+    }
+
+    @Test
+    fun aPhotoAppearsAndAFailedOneComesBackOnRetry() {
+        var isOnline = false
+        val asked = mutableListOf<String>()
+        val store =
+            PhotoStore(folder.root) { url ->
+                asked += url
+                if (isOnline) red else throw IOException("offline")
+            }
+        val retry = PhotoRetry()
+        showPhoto(store, retry)
+        rule.waitUntil(5_000) { asked.size == 1 }
+        rule.waitForIdle()
+        assertFalse(centre() == Color.Red)
+        isOnline = true
+        retry.again()
+        rule.waitUntil(5_000) { centre() == Color.Red }
+        assertEquals(listOf(CreditSamples.photo.url, CreditSamples.photo.url), asked)
+    }
+
+    @Test
+    fun photosTurnLikePages() {
+        val photos = (1..3).map { CreditSamples.photo.copy(id = "$it", url = "https://photos.test/$it.jpg") }
+        var selection by mutableIntStateOf(0)
+        showPhoto(PhotoStore(folder.root) { red }, PhotoRetry()) {
+            Box(Modifier.size(300.dp, 200.dp)) { PhotoPages(photos, selection, { selection = it }, JRIcons.Temple) }
+        }
+        rule.onRoot().performTouchInput { swipeLeft(startX = 280.dp.toPx(), endX = 20.dp.toPx()) }
+        rule.waitForIdle()
+        assertEquals(1, selection)
+    }
+
+    @Test
+    fun aDarkHeaderAsksForALightClockWhileItIsOnScreen() {
+        var isDark by mutableStateOf(false)
+        var wentBack = 0
+        rule.setContent {
+            CompositionLocalProvider(LocalDarkMode provides false) {
+                ScreenChrome({ wentBack += 1 }, isDark = isDark) { Box(Modifier.size(200.dp)) }
+            }
+        }
+        val window = rule.activity.window
+        val bars = WindowCompat.getInsetsController(window, window.decorView)
+        rule.runOnIdle { bars.isAppearanceLightStatusBars = true }
+        isDark = true
+        rule.runOnIdle { assertFalse(bars.isAppearanceLightStatusBars) }
+        isDark = false
+        rule.runOnIdle { assertTrue(bars.isAppearanceLightStatusBars) }
+        rule.onNodeWithTag("screen.back").performClick()
+        assertEquals(1, wentBack)
+    }
+}
