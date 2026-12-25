@@ -7,6 +7,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import net.sakurabit.japanstationmap.core.data.LineStop
+import net.sakurabit.japanstationmap.core.design.Motion
 
 @Stable
 class StationLineActions(
@@ -14,7 +15,7 @@ class StationLineActions(
     val pin: PagePin,
     val onDepart: (LineStop) -> Unit = {},
     val onLeave: suspend (StationDeparture) -> Boolean = { true },
-    val onOpenPage: (String) -> Unit = {},
+    val onOpenPage: (String) -> Unit = {}
 ) {
     var isFrontPage: () -> Boolean = { true }
 }
@@ -43,7 +44,7 @@ class StretchTraveler(
     private val lineId: String,
     private val state: StationPageState,
     private val actions: StationLineActions,
-    private val reduceMotion: Boolean,
+    private val reduceMotion: Boolean
 ) {
     val motion = StretchMotion(state.stretch(lineId))
 
@@ -59,7 +60,9 @@ class StretchTraveler(
         val stop = stretch.stop(index)
         when {
             stop == null || !stretch.canOpen(index) -> return
+
             stretch.isHere(index) -> step(index)
+
             else -> {
                 actions.onDepart(stop)
                 move(index, leaving = true) { leave(stop) }
@@ -101,6 +104,6 @@ class StretchTraveler(
         val departure = state.departure(lineId, stop) ?: return
         if (actions.onLeave(departure)) return
         stretch = stretch.returnHere()
-        motion.move(stretch, StationMotion.glide)
+        motion.move(stretch, Motion.respecting(reduceMotion, StationMotion.glide))
     }
 }

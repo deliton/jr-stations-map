@@ -12,11 +12,11 @@ import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.unit.Density
-import net.sakurabit.japanstationmap.core.data.PlanePoint
-import net.sakurabit.japanstationmap.core.data.PlaneSize
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
+import net.sakurabit.japanstationmap.core.data.PlanePoint
+import net.sakurabit.japanstationmap.core.data.PlaneSize
 
 private const val NETWORK_WIDTH = 1.5
 private const val CASING_WIDTH = TraceSketch.LINE_WIDTH + 4
@@ -31,7 +31,7 @@ data class TraceText(
     private val density: Density,
     private val isJapanese: Boolean,
     private val main: TextStyle,
-    private val branch: TextStyle,
+    private val branch: TextStyle
 ) {
     val scale: Float get() = density.density
 
@@ -39,7 +39,7 @@ data class TraceText(
         text = StopName.short(mark.name.resolved(isJapanese)),
         style = if (mark.isMain) main else branch,
         density = density,
-        maxLines = 1,
+        maxLines = 1
     )
 
     fun size(text: TextLayoutResult) =
@@ -53,7 +53,7 @@ class TraceDrawing(private val colors: TraceColors, private val text: TraceText)
         sketch = sketch,
         colors = colors,
         names = names(sketch, size),
-        scale = text.scale,
+        scale = text.scale
     )
 
     private fun names(sketch: TraceSketch, size: PlaneSize): List<PlacedName> {
@@ -61,7 +61,7 @@ class TraceDrawing(private val colors: TraceColors, private val text: TraceText)
         val labels = TraceLabels(
             size = size,
             line = sketch.paths.flatMap { TraceCurve.samples(it, SAMPLE_STEP) },
-            rings = sketch.marks.map { it.ring },
+            rings = sketch.marks.map { it.ring }
         )
         val boxes = labels.place(texts.zip(sketch.marks) { text, mark -> TraceName(this.text.size(text), mark.isMain) })
         return texts.zip(boxes).mapNotNull { (text, box) ->
@@ -74,7 +74,7 @@ class TracePicture(
     private val sketch: TraceSketch,
     private val colors: TraceColors,
     private val names: List<PlacedName>,
-    private val scale: Float,
+    private val scale: Float
 ) {
     private val network = Path().apply { sketch.nearby.forEach { addLine(it) } }
     private val curves = sketch.paths.map { points -> Path().apply { addCurve(points) } }
@@ -93,7 +93,12 @@ class TracePicture(
         }
         sketch.marks.forEach { mark ->
             drawCircle(Color.White, pixels(mark.radius), offset(mark.point))
-            drawCircle(colors.line, pixels(mark.radius), offset(mark.point), style = Stroke(pixels(TraceSketch.RING_WIDTH)))
+            drawCircle(
+                colors.line,
+                pixels(mark.radius),
+                offset(mark.point),
+                style = Stroke(pixels(TraceSketch.RING_WIDTH))
+            )
         }
     }
 

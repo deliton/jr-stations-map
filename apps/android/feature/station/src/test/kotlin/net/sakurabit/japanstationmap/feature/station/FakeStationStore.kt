@@ -1,5 +1,6 @@
 package net.sakurabit.japanstationmap.feature.station
 
+import java.io.IOException
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.DatasetInfo
 import net.sakurabit.japanstationmap.core.data.LineProfile
@@ -14,12 +15,11 @@ import net.sakurabit.japanstationmap.core.data.StationDetail
 import net.sakurabit.japanstationmap.core.data.StationHistory
 import net.sakurabit.japanstationmap.core.data.StationSample
 import net.sakurabit.japanstationmap.core.data.StationStore
-import java.io.IOException
 
 class FakeStationStore(
     private val detail: StationDetail? = StationSample.kyoto,
     private val profiles: List<LineProfile> = StationSample.profiles.take(1),
-    private val fails: Boolean = false,
+    private val fails: Boolean = false
 ) : StationStore {
     val asked = mutableListOf<String>()
 
@@ -42,7 +42,9 @@ class FakeStationStore(
 
     override suspend fun mapPlaces(layer: PinLayer, area: StationArea, limit: Int): List<MapPlaceRecord> = emptyList()
 
-    override suspend fun search(query: String): SearchResults = SearchResults(query, emptyList(), emptyList(), emptyList())
+    override suspend fun search(query: String): SearchResults =
+        SearchResults(query, emptyList(), emptyList(), emptyList())
 
-    override suspend fun nearestStations(to: Coordinate, limit: Int): List<NearbyStation> = emptyList()
+    override suspend fun nearestStations(to: Coordinate, limit: Int): List<NearbyStation> =
+        listOfNotNull(detail).map { NearbyStation(it.summary, meters = 0.0) }.take(limit)
 }

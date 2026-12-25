@@ -154,7 +154,7 @@ class HistoryHeaderTest {
         val story = StationStory(
             title = LocalizedText("宿場の歴史", "宿場の歴史"),
             intro = LocalizedText("宿場町として栄えた。", "宿場町として栄えた。"),
-            today = null,
+            today = null
         )
         val header = HistoryHeader.of(story, StationSample.kyoto)
         assertEquals(LocalizedText("京都駅周辺", "Shimogyō-ku, Kyoto"), header.kicker)

@@ -31,7 +31,7 @@ data class StationSlots(
     val explore: StationExplore,
     val actions: StationActions,
     val topInset: Dp,
-    val showsMap: Boolean = true,
+    val showsMap: Boolean = true
 )
 
 @Composable
@@ -39,55 +39,64 @@ fun StationScreen(
     state: StationScreenState,
     explore: StationExplore,
     actions: StationActions,
-    isAnimated: Boolean = true,
+    modifier: Modifier = Modifier,
+    isAnimated: Boolean = true
 ) {
     LaunchedEffect(state) { state.load() }
     val topInset = topInset()
     val topInsetPixels = with(LocalDensity.current) { topInset.roundToPx() }
     ScreenChrome(
-        kind = JRIconButtonKind.Floating,
-        isDark = state.hasDarkHeader(topInsetPixels),
         onBack = actions.onBack,
+        modifier = modifier,
+        kind = JRIconButtonKind.floating,
+        isDark = state.hasDarkHeader(topInsetPixels)
     ) {
-        LoadingView(state.journey, isAnimated, placeholder = { StationSkeletonPage() }) { journey ->
-            StationJourneyView(journey, StationSlots(explore, actions, topInset), isAnimated)
+        LoadingView(state.journey, isAnimated = isAnimated, placeholder = { StationSkeletonPage() }) { journey ->
+            StationJourneyView(journey, StationSlots(explore, actions, topInset), isAnimated = isAnimated)
         }
     }
 }
 
 @Stable
-class PageDissolve {
-    var page: JourneyPage? by mutableStateOf(null)
+class PageDissolve(private val journey: StationJourney) {
+    var leaving: JourneyPage? by mutableStateOf(null)
         private set
-    private val opacity = Animatable(1f)
+    private val progress = Animatable(1f)
 
-    fun opacity(page: JourneyPage): Float = if (page === this.page) opacity.value else 1f
+    fun opacity(page: JourneyPage): Float = if (leaving != null && journey.isFront(page)) progress.value else 1f
 
-    suspend fun show(next: JourneyPage, journey: StationJourney) {
-        opacity.snapTo(1f)
-        page = journey.pages.first()
+    fun depth(page: JourneyPage): Float = if (page === leaving) -Float.MAX_VALUE else -page.id.toFloat()
+
+    suspend fun show(next: JourneyPage) {
+        progress.snapTo(0f)
+        leaving = journey.pages.first()
         journey.show(next)
-        opacity.animateTo(0f, StationMotion.dissolve)
-        page = null
+        progress.animateTo(1f, StationMotion.dissolve)
+        leaving = null
     }
 }
 
 @Composable
-fun StationJourneyView(journey: StationJourney, slots: StationSlots, isAnimated: Boolean) {
-    val dissolve = remember(journey) { PageDissolve() }
-    Box(Modifier.fillMaxSize()) {
-        (listOfNotNull(dissolve.page) + journey.pages).forEach { page ->
+fun StationJourneyView(
+    journey: StationJourney,
+    slots: StationSlots,
+    modifier: Modifier = Modifier,
+    isAnimated: Boolean = true
+) {
+    val dissolve = remember(journey) { PageDissolve(journey) }
+    Box(modifier.fillMaxSize()) {
+        for (page in listOfNotNull(dissolve.leaving) + journey.pages) {
             key(page.id) {
                 val isFront = journey.isFront(page)
                 Box(
                     Modifier
-                        .zIndex(-page.id.toFloat())
+                        .zIndex(dissolve.depth(page))
                         .graphicsLayer { alpha = dissolve.opacity(page) }
-                        .then(if (isFront) Modifier else Modifier.clearAndSetSemantics {}),
+                        .then(if (isFront) Modifier else Modifier.clearAndSetSemantics {})
                 ) {
                     StationOverview(StationWalk(journey, page), slots, isAnimated && page.arrival == null)
                 }
-                LaunchedEffect(page) { arrive(page) { dissolve.show(page, journey) } }
+                LaunchedEffect(page) { arrive(page) { dissolve.show(page) } }
             }
         }
     }

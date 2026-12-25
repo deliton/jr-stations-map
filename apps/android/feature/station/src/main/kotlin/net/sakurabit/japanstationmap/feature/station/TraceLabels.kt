@@ -1,8 +1,8 @@
 package net.sakurabit.japanstationmap.feature.station
 
+import kotlin.math.max
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import net.sakurabit.japanstationmap.core.data.PlaneSize
-import kotlin.math.max
 
 data class PlaneBox(val left: Double, val top: Double, val width: Double, val height: Double) {
     val right: Double get() = left + width
@@ -68,7 +68,7 @@ class TraceLabels(private val size: PlaneSize, private val line: List<PlanePoint
             val columns = listOf(
                 ring.middleX - text.width / 2,
                 ring.middleX + COLUMN_SHIFT,
-                ring.middleX - COLUMN_SHIFT - text.width,
+                ring.middleX - COLUMN_SHIFT - text.width
             )
             val limit = max(EDGE.width, size.width - EDGE.width - text.width)
             return listOf(RING_GAP - 1, FAR_GAP).flatMap { gap ->

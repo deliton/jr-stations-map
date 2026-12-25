@@ -26,7 +26,7 @@ data class TraceSketch(
     val nearby: List<List<PlanePoint>>,
     val dots: List<PlanePoint>,
     val dotRadius: Double?,
-    val marks: List<TraceMark>,
+    val marks: List<TraceMark>
 ) {
     companion object {
         const val LINE_WIDTH = 5.0
@@ -45,7 +45,7 @@ data class TraceSketch(
             nearby = trace.nearby.map { TraceCurve.simplified(it.map(frame::point), NETWORK_TOLERANCE) },
             dots = trace.stations.map(frame::point),
             dotRadius = dotRadius(trace, frame),
-            marks = marks(trace, frame),
+            marks = marks(trace, frame)
         )
 
         private fun path(run: TraceRun, frame: TraceFrame): List<PlanePoint> {

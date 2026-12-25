@@ -11,8 +11,8 @@ data class HistoryHeader(val kicker: LocalizedText, val title: LocalizedText, va
             title = eachLanguage(story?.title, detail.summary.name),
             intro = LocalizedText(
                 japanese = story?.intro?.japanese ?: detail.about?.japanese ?: "",
-                english = story?.intro?.translation ?: detail.about?.translation ?: "",
-            ),
+                english = story?.intro?.translation ?: detail.about?.translation ?: ""
+            )
         )
 
         fun around(station: LocalizedText): LocalizedText =
@@ -23,13 +23,13 @@ data class HistoryHeader(val kicker: LocalizedText, val title: LocalizedText, va
             val around = around(detail.summary.name)
             return LocalizedText(
                 japanese = if (title == null) place.japanese else around.japanese,
-                english = if (title?.isTranslated == true) around.english else place.english,
+                english = if (title?.isTranslated == true) around.english else place.english
             )
         }
 
         private fun eachLanguage(text: LocalizedText?, fallback: LocalizedText) = LocalizedText(
             japanese = text?.japanese ?: fallback.japanese,
-            english = text?.translation ?: fallback.english,
+            english = text?.translation ?: fallback.english
         )
     }
 }

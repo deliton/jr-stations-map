@@ -1,5 +1,6 @@
 package net.sakurabit.japanstationmap.feature.station
 
+import java.io.IOException
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.runTest
@@ -11,7 +12,6 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.io.IOException
 
 class StationJourneyTest {
     private val content = StationPreview.content
@@ -89,7 +89,8 @@ class StationJourneyTest {
     @Test
     fun aStationWithoutTheLineGetsItAtItsOldPlaceWithoutCountingIt() {
         val departure = departure(content, "nara", 1)
-        val bare = StationContent(StationSample.bare, emptyList(), fact = null, HistorySample.empty, places = emptyList())
+        val bare =
+            StationContent(StationSample.bare, emptyList(), fact = null, HistorySample.empty, places = emptyList())
         val arrived = bare.arriving(departure)
         assertEquals(listOf("nara"), arrived.lines.map { it.id })
         assertEquals(0, arrived.ownLineCount)
@@ -102,7 +103,12 @@ class StationJourneyTest {
         val state = StationPageState(content.lines)
         state.setStretch("jr-kyoto", state.stretch("jr-kyoto").depart(2, leaving = true))
         state.returnInterrupted()
-        assertEquals(content.lines, state.lines.map { it.copy(stretch = content.lines.first { line -> line.id == it.id }.stretch) })
+        assertEquals(
+            content.lines,
+            state.lines.map {
+                it.copy(stretch = content.lines.first { line -> line.id == it.id }.stretch)
+            }
+        )
         assertTrue(state.stretch("jr-kyoto").canMove(2))
         assertEquals(1, state.stretch("jr-kyoto").focus)
     }

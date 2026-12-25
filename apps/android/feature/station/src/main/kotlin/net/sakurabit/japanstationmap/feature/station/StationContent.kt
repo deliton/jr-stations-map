@@ -9,13 +9,13 @@ import net.sakurabit.japanstationmap.core.design.ScreenCredits
 import net.sakurabit.japanstationmap.core.design.Segment
 
 enum class StationSection(val segment: Segment) {
-    Overview(Segment.Overview),
-    History(Segment.History),
-    Explore(Segment.Explore),
+    Overview(Segment.overview),
+    History(Segment.history),
+    Explore(Segment.explore)
     ;
 
     companion object {
-        fun of(segment: Segment): StationSection = entries.first { it.segment == segment }
+        fun of(id: String): StationSection = entries.first { it.segment.id == id }
     }
 }
 
@@ -25,7 +25,7 @@ data class StationContent(
     val fact: TownFact?,
     val history: StationHistory,
     val places: List<PlaceSummary>,
-    val tracks: List<StationTrack> = emptyList(),
+    val tracks: List<StationTrack> = emptyList()
 ) {
     val hasPlaces: Boolean get() = places.isNotEmpty()
 
@@ -42,7 +42,9 @@ data class StationContent(
 
     fun credits(section: StationSection): ScreenCredits = when (section) {
         StationSection.History -> ScreenCredits.of(sources = HistoryPage.sources(history))
+
         StationSection.Explore -> ScreenCredits.of(places = places, lineShapes = tracks.isNotEmpty())
+
         StationSection.Overview -> {
             val about = if (detail.about == null) emptyList() else history.sources
             ScreenCredits.of(photos = detail.photos, sources = about + listOfNotNull(fact?.source))
@@ -71,7 +73,7 @@ data class StationContent(
                 fact = TownFact.of(history.town),
                 history = history,
                 places = store.places(id),
-                tracks = StationTracks.load(detail, store),
+                tracks = StationTracks.load(detail, store)
             )
         }
 

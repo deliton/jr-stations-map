@@ -2,6 +2,7 @@ package net.sakurabit.japanstationmap.feature.station
 
 import androidx.compose.runtime.BroadcastFrameClock
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
@@ -13,6 +14,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
+@OptIn(ExperimentalCoroutinesApi::class)
 class StretchTravelerTest {
     private val left = mutableListOf<String>()
     private val state = StationPageState(StationPreview.lines)
@@ -30,7 +32,7 @@ class StretchTravelerTest {
             scope = CoroutineScope(backgroundScope.coroutineContext + clock),
             pin = PagePin(),
             onDepart = { left.add(it.station.id) },
-            onLeave = { isLoaded },
+            onLeave = { isLoaded }
         )
         return StretchTraveler("jr-kyoto", state, actions, reduceMotion)
     }

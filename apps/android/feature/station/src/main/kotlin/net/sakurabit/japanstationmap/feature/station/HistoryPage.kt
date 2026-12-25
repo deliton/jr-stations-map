@@ -1,5 +1,6 @@
 package net.sakurabit.japanstationmap.feature.station
 
+import java.time.Year
 import net.sakurabit.japanstationmap.core.data.GlossaryEntry
 import net.sakurabit.japanstationmap.core.data.HistoryEvent
 import net.sakurabit.japanstationmap.core.data.LocalizedText
@@ -11,7 +12,6 @@ import net.sakurabit.japanstationmap.core.design.GlossaryTerm
 import net.sakurabit.japanstationmap.core.design.HistoryMoments
 import net.sakurabit.japanstationmap.core.design.PresentMoment
 import net.sakurabit.japanstationmap.core.design.TimelineEvent
-import java.time.Year
 
 data class Curiosity(val id: Int, val title: LocalizedText?, val text: LocalizedText)
 
@@ -21,7 +21,7 @@ data class HistoryPage(
     val events: List<TimelineEvent>,
     val today: LocalizedText?,
     val glossary: List<GlossaryTerm>,
-    val curiosities: List<Curiosity>,
+    val curiosities: List<Curiosity>
 ) {
     val hasTimeline: Boolean get() = events.isNotEmpty() || today != null
 
@@ -33,7 +33,7 @@ data class HistoryPage(
         return HistoryMoments(
             past = past.dropLast(1),
             present = past.lastOrNull()?.let(PresentMoment::Latest),
-            upcoming = upcoming,
+            upcoming = upcoming
         )
     }
 
@@ -46,7 +46,7 @@ data class HistoryPage(
                 events = timeline(station = history.events, town = town.dated),
                 today = history.story?.today,
                 glossary = history.glossary.map(::term),
-                curiosities = town.undated,
+                curiosities = town.undated
             )
         }
 

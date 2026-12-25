@@ -29,69 +29,67 @@ import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import net.sakurabit.japanstationmap.core.design.ContinuousShape
+import net.sakurabit.japanstationmap.core.design.Eyebrow
 import net.sakurabit.japanstationmap.core.design.GlossaryList
 import net.sakurabit.japanstationmap.core.design.HistoryTimeline
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRIcon
 import net.sakurabit.japanstationmap.core.design.JRIcons
 import net.sakurabit.japanstationmap.core.design.JRText
 import net.sakurabit.japanstationmap.core.design.JRTextStyle
-import net.sakurabit.japanstationmap.core.design.JRTheme
-import net.sakurabit.japanstationmap.core.design.LocalIsJapanese
-import net.sakurabit.japanstationmap.core.design.LocalReduceMotion
 import net.sakurabit.japanstationmap.core.design.Motion
+import net.sakurabit.japanstationmap.core.design.PlainButton
 import net.sakurabit.japanstationmap.core.design.Radius
+import net.sakurabit.japanstationmap.core.design.SectionTitle
 import net.sakurabit.japanstationmap.core.design.Size
 import net.sakurabit.japanstationmap.core.design.Space
-import net.sakurabit.japanstationmap.core.design.plainClickable
+import net.sakurabit.japanstationmap.core.design.isJapanese
+import net.sakurabit.japanstationmap.core.design.reduceMotion
+import net.sakurabit.japanstationmap.core.design.resolved
 
 private const val CLOSED_DEGREES = 90f
 
 @Composable
-fun StationHistoryHeader(header: HistoryHeader, topInset: Dp) {
-    val isJapanese = LocalIsJapanese.current
-    val intro = header.intro.resolved(isJapanese)
+internal fun StationHistoryHeader(header: HistoryHeader, topInset: Dp) {
+    val intro = header.intro.resolved()
     Column(
         modifier = Modifier
             .fillMaxWidth()
             .testTag("history.header")
-            .background(JRTheme.colors.inkSurface)
+            .background(JRColor.InkSurface.color)
             .padding(horizontal = Space.pt20)
             .padding(top = topInset + Size.hit + Space.pt16, bottom = Space.pt24),
-        verticalArrangement = Arrangement.spacedBy(Space.pt6),
+        verticalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
+        Eyebrow(header.kicker.resolved(), JRColor.HistoryOnDark.color)
         JRText(
-            text = header.kicker.resolved(isJapanese).uppercase(),
-            style = JRTextStyle.eyebrow,
-            color = JRTheme.colors.historyOnDark,
-        )
-        JRText(
-            text = header.title.resolved(isJapanese),
-            style = JRTextStyle.titleStory,
-            color = JRTheme.colors.onDark,
-            modifier = Modifier.testTag("history.title").semantics { heading() },
+            text = header.title.resolved(),
+            style = JRTextStyle.TitleStory,
+            color = JRColor.OnDark.color,
+            modifier = Modifier.testTag("history.title").semantics { heading() }
         )
         if (intro.isNotEmpty()) {
             JRText(
                 text = intro,
-                style = JRTextStyle.bodyIntro,
-                color = JRTheme.colors.onDarkSecondary,
-                modifier = Modifier.testTag("history.intro"),
+                style = JRTextStyle.BodyIntro,
+                color = JRColor.OnDarkSecondary.color,
+                modifier = Modifier.testTag("history.intro")
             )
         }
     }
 }
 
 @Composable
-fun StationHistorySection(page: HistoryPage, isAnimated: Boolean, onNearby: (() -> Unit)?) {
+internal fun StationHistorySection(page: HistoryPage, isAnimated: Boolean, onNearby: (() -> Unit)?) {
     Column(Modifier.testTag("history"), verticalArrangement = Arrangement.spacedBy(Space.pt28)) {
         if (page.hasTimeline) {
             Column(verticalArrangement = Arrangement.spacedBy(Space.pt14)) {
-                SectionHeading(stringResource(R.string.history_timeline), Modifier.padding(horizontal = Space.pt4))
+                SectionTitle(stringResource(R.string.history_timeline), Modifier.padding(horizontal = Space.pt4))
                 HistoryTimeline(
-                    moments = page.timeline(LocalIsJapanese.current),
+                    moments = page.timeline(isJapanese()),
                     isAnimated = isAnimated,
                     onNearby = onNearby,
-                    modifier = Modifier.testTag("history.timeline"),
+                    modifier = Modifier.testTag("history.timeline")
                 )
             }
         }
@@ -107,30 +105,33 @@ fun StationHistorySection(page: HistoryPage, isAnimated: Boolean, onNearby: (() 
 @Composable
 private fun CuriosityList(curiosities: List<Curiosity>) {
     Column(Modifier.testTag("history.curiosities"), verticalArrangement = Arrangement.spacedBy(Space.pt14)) {
-        SectionHeading(stringResource(R.string.history_curiosities), Modifier.padding(horizontal = Space.pt4))
+        SectionTitle(stringResource(R.string.history_curiosities), Modifier.padding(horizontal = Space.pt4))
         curiosities.forEach { CuriosityCard(it) }
     }
 }
 
 @Composable
-fun CuriosityCard(curiosity: Curiosity, startsOpen: Boolean = false) {
+internal fun CuriosityCard(curiosity: Curiosity, startsOpen: Boolean = false) {
     var isOpen by rememberSaveable(curiosity.id) { mutableStateOf(startsOpen) }
-    val reduceMotion = LocalReduceMotion.current
+    val reduceMotion = reduceMotion()
     val title = curiosity.title
-    Column(Modifier.fillMaxWidth().background(JRTheme.colors.surface, ContinuousShape(Radius.pt16))) {
+    Column(Modifier.fillMaxWidth().background(JRColor.Surface.color, ContinuousShape(Radius.pt16))) {
         if (title != null) {
             CuriosityTitle(
-                title = title.resolved(LocalIsJapanese.current),
+                title = title.resolved(),
                 isOpen = isOpen,
-                modifier = Modifier
-                    .testTag("history.curiosity.${curiosity.id}")
-                    .plainClickable({ isOpen = !isOpen }),
+                onToggle = { isOpen = !isOpen },
+                modifier = Modifier.testTag("history.curiosity.${curiosity.id}")
             )
         }
         AnimatedVisibility(
             visible = isOpen || title == null,
-            enter = fadeIn(Motion.snappy(reduceMotion)) + expandVertically(Motion.snappy(reduceMotion), clip = false),
-            exit = fadeOut(Motion.snappy(reduceMotion)) + shrinkVertically(Motion.snappy(reduceMotion), clip = false),
+            enter =
+                fadeIn(Motion.respecting(reduceMotion, Motion.snappy())) +
+                    expandVertically(Motion.respecting(reduceMotion, Motion.snappy()), clip = false),
+            exit =
+                fadeOut(Motion.respecting(reduceMotion, Motion.snappy())) +
+                    shrinkVertically(Motion.respecting(reduceMotion, Motion.snappy()), clip = false)
         ) {
             CuriosityBody(curiosity)
         }
@@ -138,35 +139,34 @@ fun CuriosityCard(curiosity: Curiosity, startsOpen: Boolean = false) {
 }
 
 @Composable
-private fun CuriosityTitle(title: String, isOpen: Boolean, modifier: Modifier) {
+private fun CuriosityTitle(title: String, isOpen: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier) {
     val turn by animateFloatAsState(
         targetValue = if (isOpen) -CLOSED_DEGREES else CLOSED_DEGREES,
-        animationSpec = Motion.snappy(LocalReduceMotion.current),
+        animationSpec = Motion.respecting(reduceMotion(), Motion.snappy()),
+        label = "turn"
     )
     val value = stringResource(if (isOpen) R.string.station_expanded else R.string.station_collapsed)
-    Row(
-        modifier = modifier
-            .semantics { stateDescription = value }
-            .fillMaxWidth()
-            .heightIn(min = 56.dp)
-            .padding(horizontal = Space.pt16, vertical = Space.pt12),
-        horizontalArrangement = Arrangement.spacedBy(Space.pt12),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        JRText(text = title, style = JRTextStyle.term, color = JRTheme.colors.ink, modifier = Modifier.weight(1f))
-        JRIcon(JRIcons.ChevronRight, Size.icon, JRTheme.colors.textLabel, Modifier.rotate(turn))
+    PlainButton(onToggle, modifier.fillMaxWidth().semantics { stateDescription = value }) {
+        Row(
+            modifier = Modifier.heightIn(min = 56.dp).padding(horizontal = Space.pt16, vertical = Space.pt12),
+            horizontalArrangement = Arrangement.spacedBy(Space.pt12),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            JRText(title, JRTextStyle.Term, JRColor.Ink.color, Modifier.weight(1f))
+            JRIcon(JRIcons.ChevronRight, Size.icon, JRColor.TextLabel.color, Modifier.rotate(turn))
+        }
     }
 }
 
 @Composable
 private fun CuriosityBody(curiosity: Curiosity) {
     JRText(
-        text = curiosity.text.resolved(LocalIsJapanese.current),
-        style = JRTextStyle.bodyCompact,
-        color = JRTheme.colors.textBody,
+        text = curiosity.text.resolved(),
+        style = JRTextStyle.BodyCompact,
+        color = JRColor.TextBody.color,
         modifier = Modifier
             .testTag("history.curiosity.${curiosity.id}.text")
             .padding(horizontal = Space.pt16)
-            .padding(top = if (curiosity.title == null) Space.pt16 else 0.dp, bottom = Space.pt16),
+            .padding(top = if (curiosity.title == null) Space.pt16 else 0.dp, bottom = Space.pt16)
     )
 }

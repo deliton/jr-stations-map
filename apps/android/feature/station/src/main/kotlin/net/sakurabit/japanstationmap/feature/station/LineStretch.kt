@@ -1,7 +1,7 @@
 package net.sakurabit.japanstationmap.feature.station
 
-import net.sakurabit.japanstationmap.core.data.LineStop
 import kotlin.math.abs
+import net.sakurabit.japanstationmap.core.data.LineStop
 
 enum class StretchRole { Previous, Current, Next }
 
@@ -11,18 +11,19 @@ data class StretchCell(
     val stop: LineStop?,
     val hasLineBefore: Boolean,
     val hasLineAfter: Boolean,
-    val isVisible: Boolean,
+    val isVisible: Boolean
 ) {
     val isSelected: Boolean get() = role == StretchRole.Current
 }
 
+@ConsistentCopyVisibility
 data class LineStretch private constructor(
     val stops: List<LineStop>,
     val isLoop: Boolean,
     val here: Int,
     val focus: Int = here,
     val center: Int = here,
-    val travel: StretchTravel = StretchTravel(),
+    val travel: StretchTravel = StretchTravel()
 ) {
     val isMoving: Boolean get() = travel.isMoving
     val isLeaving: Boolean get() = travel.isLeaving
@@ -47,7 +48,7 @@ data class LineStretch private constructor(
         stop = stop(index),
         hasLineBefore = contains(index) && contains(index - 1),
         hasLineAfter = contains(index) && contains(index + 1),
-        isVisible = abs(index - center) <= 1,
+        isVisible = abs(index - center) <= 1
     )
 
     private fun role(index: Int): StretchRole = when {
@@ -65,7 +66,7 @@ data class LineStretch private constructor(
         return copy(
             center = if (index > focus) index - 1 else index + 1,
             focus = index,
-            travel = StretchTravel(isMoving = true, isLeaving = leaving, moves = moves + 1),
+            travel = StretchTravel(isMoving = true, isLeaving = leaving, moves = moves + 1)
         )
     }
 
@@ -73,11 +74,9 @@ data class LineStretch private constructor(
 
     fun settle(): LineStretch = arrive().copy(center = focus)
 
-    fun returnHere(): LineStretch =
-        copy(focus = here, travel = travel.copy(isLeaving = false)).settle()
+    fun returnHere(): LineStretch = copy(focus = here, travel = travel.copy(isLeaving = false)).settle()
 
-    fun landed(): LineStretch =
-        copy(here = wrapped(focus), travel = travel.copy(isMoving = false, isLeaving = false))
+    fun landed(): LineStretch = copy(here = wrapped(focus), travel = travel.copy(isMoving = false, isLeaving = false))
 
     private fun wrapped(index: Int): Int = index.mod(stops.size)
 
@@ -93,11 +92,7 @@ data class LineStretch private constructor(
     }
 }
 
-data class StretchTravel(
-    val isMoving: Boolean = false,
-    val isLeaving: Boolean = false,
-    val moves: Int = 0,
-)
+data class StretchTravel(val isMoving: Boolean = false, val isLeaving: Boolean = false, val moves: Int = 0)
 
 object StretchPath {
     private data class Trunk(val stops: List<LineStop>, val index: Int)

@@ -12,7 +12,9 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.getValue
@@ -21,6 +23,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import net.sakurabit.japanstationmap.core.data.LineLayout
 import net.sakurabit.japanstationmap.core.data.LineProfile
@@ -28,8 +31,8 @@ import net.sakurabit.japanstationmap.core.data.LineStopGroup
 import net.sakurabit.japanstationmap.core.data.Loadable
 import net.sakurabit.japanstationmap.core.data.StationStore
 import net.sakurabit.japanstationmap.core.design.CreditsFooter
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRIconButtonKind
-import net.sakurabit.japanstationmap.core.design.JRTheme
 import net.sakurabit.japanstationmap.core.design.LoadingView
 import net.sakurabit.japanstationmap.core.design.RevealState
 import net.sakurabit.japanstationmap.core.design.ScreenChrome
@@ -54,9 +57,14 @@ class LineScreenState(private val id: String, private val store: StationStore?) 
 }
 
 @Composable
-fun LineScreen(state: LineScreenState, actions: StationActions, isAnimated: Boolean = true) {
+fun LineScreen(
+    state: LineScreenState,
+    actions: StationActions,
+    modifier: Modifier = Modifier,
+    isAnimated: Boolean = true
+) {
     LaunchedEffect(state) { state.load() }
-    ScreenChrome(kind = JRIconButtonKind.Square, onBack = actions.onBack) {
+    ScreenChrome(actions.onBack, modifier, JRIconButtonKind.square) {
         LoadingView(
             state = state.profile,
             isAnimated = isAnimated,
@@ -64,37 +72,46 @@ fun LineScreen(state: LineScreenState, actions: StationActions, isAnimated: Bool
                 Box(Modifier.padding(Space.pt16).padding(top = Space.pt40 + topInset())) {
                     SkeletonListCard(rows = SKELETON_ROWS)
                 }
-            },
+            }
         ) { profile ->
-            LineShell(profile, state.list, actions, isAnimated)
+            LineShell(profile, LinePageLook(topInset(), actions, isAnimated), state.list)
         }
     }
 }
 
-private class LineReveals(val header: RevealState, val trace: RevealState, val links: RevealState, val stops: RevealState)
+private class LineReveals(
+    val header: RevealState,
+    val trace: RevealState,
+    val links: RevealState,
+    val stops: RevealState
+)
 
 @Composable
 private fun rememberLineReveals(isAnimated: Boolean) = LineReveals(
     header = rememberReveal(order = 1, isAnimated = isAnimated),
     trace = rememberReveal(order = 2, isAnimated = isAnimated),
     links = rememberReveal(order = 3, isAnimated = isAnimated),
-    stops = rememberReveal(order = 4, isAnimated = isAnimated),
+    stops = rememberReveal(order = 4, isAnimated = isAnimated)
 )
 
+@Immutable
+data class LinePageLook(val topInset: Dp, val actions: StationActions, val isAnimated: Boolean)
+
 @Composable
-fun LineShell(profile: LineProfile, list: LazyListState, actions: StationActions, isAnimated: Boolean) {
+internal fun LineShell(profile: LineProfile, look: LinePageLook, list: LazyListState = rememberLazyListState()) {
+    val actions = look.actions
     val groups = remember(profile) { LineLayout.groups(profile) }
-    val reveals = rememberLineReveals(isAnimated)
+    val reveals = rememberLineReveals(look.isAnimated)
     val bottomInset = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     LazyColumn(
-        modifier = Modifier.fillMaxSize().background(JRTheme.colors.bgPage).testTag("line.${profile.line.id}"),
+        modifier = Modifier.fillMaxSize().background(JRColor.BgPage.color).testTag("line.${profile.line.id}"),
         state = list,
         contentPadding = PaddingValues(
             start = Space.pt16,
-            top = 64.dp + topInset(),
+            top = 64.dp + look.topInset,
             end = Space.pt16,
-            bottom = Space.pt40 + bottomInset,
-        ),
+            bottom = Space.pt40 + bottomInset
+        )
     ) {
         item(key = "header") { LineHeader(profile, Modifier.reveal(reveals.header)) }
         profile.trace.area?.let { area ->
@@ -107,7 +124,7 @@ fun LineShell(profile: LineProfile, list: LazyListState, actions: StationActions
                 LineRelationsCard(
                     LineRelations.of(profile),
                     onOpen = actions.onOpenLine,
-                    modifier = Modifier.padding(top = Space.pt16).reveal(reveals.links),
+                    modifier = Modifier.padding(top = Space.pt16).reveal(reveals.links)
                 )
             }
         }

@@ -1,5 +1,7 @@
 package net.sakurabit.japanstationmap.feature.station
 
+import kotlin.math.abs
+import kotlin.math.cos
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LineSample
 import net.sakurabit.japanstationmap.core.data.LineTrace
@@ -18,11 +20,8 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import kotlin.math.abs
-import kotlin.math.cos
 
-private fun points(vararg pairs: Pair<Double, Double>): List<PlanePoint> =
-    pairs.map { PlanePoint(it.first, it.second) }
+private fun points(vararg pairs: Pair<Double, Double>): List<PlanePoint> = pairs.map { PlanePoint(it.first, it.second) }
 
 class TraceCurveTest {
     @Test
@@ -110,7 +109,7 @@ class TraceSketchTest {
             name = LocalizedText(id, id),
             reading = null,
             coordinate = Coordinate(35 + north / degrees, 135 + east / (degrees * cos(Math.toRadians(35.0)))),
-            city = null,
+            city = null
         )
     }
 
@@ -170,7 +169,7 @@ class LineMapColorTest {
     @Test
     fun linesThatAlreadyShowKeepTheirColor() {
         assertEquals(color("B67C2B"), LineMapColor.line("B67C2B"))
-        assertEquals(LineColor.fallback, LineMapColor.line(null))
+        assertEquals(LineColor.fallbackRGB, LineMapColor.line(null))
     }
 
     @Test

@@ -13,19 +13,14 @@ import net.sakurabit.japanstationmap.core.data.LineStop
 
 data class StationArrival(val lineId: String, val top: Double, val openLines: Set<String>)
 
-data class StationDeparture(
-    val stop: LineStop,
-    val line: StationLineItem,
-    val place: Int,
-    val openLines: Set<String>,
-)
+data class StationDeparture(val stop: LineStop, val line: StationLineItem, val place: Int, val openLines: Set<String>)
 
 @Stable
 class JourneyPage(
     val id: Int,
     val content: StationContent,
     val arrival: StationArrival? = null,
-    section: StationSection = StationSection.Overview,
+    section: StationSection = StationSection.Overview
 ) {
     val state = StationPageState(content.lines, arrival?.openLines.orEmpty(), section)
     val pin = PagePin()
@@ -41,7 +36,7 @@ class StationJourney(
     content: StationContent,
     private val scope: CoroutineScope,
     section: StationSection = StationSection.Overview,
-    private val load: suspend (String) -> StationContent?,
+    private val load: suspend (String) -> StationContent?
 ) {
     var pages: List<JourneyPage> by mutableStateOf(listOf(JourneyPage(id = 0, content = content, section = section)))
         private set
@@ -66,7 +61,7 @@ class StationJourney(
         val arrival = StationArrival(
             lineId = departure.line.id,
             top = top,
-            openLines = departure.openLines + departure.line.id,
+            openLines = departure.openLines + departure.line.id
         )
         pages = pages + JourneyPage(id = pages.last().id + 1, content = content.arriving(departure), arrival = arrival)
     }

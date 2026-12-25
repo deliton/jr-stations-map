@@ -3,9 +3,9 @@ package net.sakurabit.japanstationmap.feature.station
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableDoubleStateOf
 import androidx.compose.runtime.setValue
-import kotlinx.coroutines.delay
 import kotlin.math.abs
 import kotlin.math.max
+import kotlinx.coroutines.delay
 
 data class PageHeights(val content: Double, val view: Double)
 
