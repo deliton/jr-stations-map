@@ -56,7 +56,7 @@ class StationTripTest {
                 996.0 to TravelDistance.RoughKilometers(1.0),
                 1240.0 to TravelDistance.RoughKilometers(1.2),
                 9960.0 to TravelDistance.RoughKilometers(10.0),
-                370_400.0 to TravelDistance.RoughKilometers(370.0),
+                370_400.0 to TravelDistance.RoughKilometers(370.0)
             )
         for ((meters, distance) in distances) {
             assertEquals("$meters", distance, distanceAway(meters))

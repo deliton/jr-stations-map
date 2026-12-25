@@ -4,11 +4,7 @@ import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LineKind
 import net.sakurabit.japanstationmap.core.data.LinePath
 
-data class ExpressPath(
-    val id: String,
-    val lineId: String,
-    val coordinates: List<Coordinate>,
-) {
+data class ExpressPath(val id: String, val lineId: String, val coordinates: List<Coordinate>) {
     companion object {
         fun unshared(lines: List<LinePath>): List<ExpressPath> {
             val drawn = mutableSetOf<Pair<Coordinate, Coordinate>>()
@@ -21,7 +17,7 @@ data class ExpressPath(
 
         private fun fresh(
             track: List<Coordinate>,
-            drawn: MutableSet<Pair<Coordinate, Coordinate>>,
+            drawn: MutableSet<Pair<Coordinate, Coordinate>>
         ): List<List<Coordinate>> {
             val stretches = mutableListOf<MutableList<Coordinate>>()
             var isOpen = false
@@ -34,10 +30,7 @@ data class ExpressPath(
             return stretches
         }
 
-        fun leg(
-            start: Coordinate,
-            end: Coordinate,
-        ): Pair<Coordinate, Coordinate> {
+        fun leg(start: Coordinate, end: Coordinate): Pair<Coordinate, Coordinate> {
             val order = compareBy(Coordinate::longitude, Coordinate::latitude)
             return if (order.compare(start, end) <= 0) start to end else end to start
         }

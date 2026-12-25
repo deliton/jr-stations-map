@@ -4,6 +4,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableDoubleStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import kotlin.math.abs
+import kotlin.math.max
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -18,13 +20,11 @@ import net.sakurabit.japanstationmap.core.data.StationLanguage
 import net.sakurabit.japanstationmap.core.data.StationMapStore
 import net.sakurabit.japanstationmap.core.data.StationRecord
 import net.sakurabit.japanstationmap.core.design.StationHubLabelFrame
-import kotlin.math.abs
-import kotlin.math.max
 
 class StationMapModel(
     private val store: StationMapStore?,
     private val language: StationLanguage,
-    private val worker: CoroutineDispatcher = Dispatchers.Default,
+    private val worker: CoroutineDispatcher = Dispatchers.Default
 ) {
     var stations by mutableStateOf(emptyList<StationRecord>())
         private set
@@ -45,15 +45,9 @@ class StationMapModel(
     private var ranked = emptyList<StationRecord>()
     private var requests = 0
 
-    private class Page(
-        val ranked: List<StationRecord>,
-        val shelf: LineShelf,
-    )
+    private class Page(val ranked: List<StationRecord>, val shelf: LineShelf)
 
-    suspend fun show(
-        region: MapRegion,
-        scale: Double = levelScale(region),
-    ) {
+    suspend fun show(region: MapRegion, scale: Double = levelScale(region)) {
         val store = store ?: return
         requests += 1
         val request = requests
@@ -71,11 +65,7 @@ class StationMapModel(
         showsLinks = LineDetail.fitting(region) == LineDetail.Near
     }
 
-    private suspend fun read(
-        store: StationMapStore,
-        region: MapRegion,
-        scale: Double,
-    ): Page {
+    private suspend fun read(store: StationMapStore, region: MapRegion, scale: Double): Page {
         val detail = LineDetail.fitting(region)
         val all = ranked.ifEmpty { store.stations(language) }
         val found = store.linePaths(detail, around(region), known.mapValues { it.value.path })
@@ -93,10 +83,7 @@ class StationMapModel(
         status = MapStatus.Unreadable
     }
 
-    suspend fun follow(
-        region: MapRegion,
-        scale: Double = levelScale(region),
-    ) {
+    suspend fun follow(region: MapRegion, scale: Double = levelScale(region)) {
         thin(region, scale)
         if (LineDetail.fitting(region) != LineDetail.Near) showsLinks = false
         val before = shelf
@@ -104,10 +91,7 @@ class StationMapModel(
         if (after != before && before === shelf) draw(after)
     }
 
-    fun thin(
-        region: MapRegion,
-        scale: Double = levelScale(region),
-    ) {
+    fun thin(region: MapRegion, scale: Double = levelScale(region)) {
         if (scale * StationDensity.step >= shownScale) return
         shownScale = scale
         weigh(region)
@@ -135,7 +119,7 @@ class StationMapModel(
         kept: Set<String>,
         selected: SelectedStation?,
         places: List<MapPlaceRecord> = emptyList(),
-        user: Coordinate? = null,
+        user: Coordinate? = null
     ): MapMarks {
         val shown = pins(kept)
         val layout = TagLayout(shownScale, heading, selected?.id, weight.dot, places.map { it.coordinate })
@@ -146,14 +130,11 @@ class StationMapModel(
             dot = weight.dot,
             labelIsAbove = crowdsLabel(selected, kept, user),
             places = places,
-            user = user,
+            user = user
         )
     }
 
-    private fun tagged(
-        pins: List<StationRecord>,
-        selectedId: String?,
-    ): List<StationRecord> {
+    private fun tagged(pins: List<StationRecord>, selectedId: String?): List<StationRecord> {
         val stops = pins.filter { it.isShinkansenStop }
         val chosen = stops.filter { it.id == selectedId }
         val others =
@@ -164,11 +145,7 @@ class StationMapModel(
         return chosen + others
     }
 
-    fun crowdsLabel(
-        hub: SelectedStation?,
-        kept: Set<String>,
-        user: Coordinate? = null,
-    ): Boolean {
+    fun crowdsLabel(hub: SelectedStation?, kept: Set<String>, user: Coordinate? = null): Boolean {
         if (hub == null) return false
         val middle = spot(hub.coordinate)
         val label = HubBox.label(StationHubLabelFrame.width(hub.name), above = false)
@@ -177,11 +154,7 @@ class StationMapModel(
             pins(kept).any { it.id != hub.id && covers(it.place, weight.dot / 2 - 2) }
     }
 
-    fun station(
-        at: PlanePoint,
-        from: Coordinate,
-        kept: Set<String>,
-    ): StationRecord? {
+    fun station(at: PlanePoint, from: Coordinate, kept: Set<String>): StationRecord? {
         val middle = spot(from)
         return pins(kept)
             .map { it to screenOffset(it.place, middle) - at }
@@ -190,10 +163,8 @@ class StationMapModel(
             ?.first
     }
 
-    private fun screenOffset(
-        place: Coordinate,
-        middle: PlanePoint,
-    ): PlanePoint = StationDensity.turned((spot(place) - middle) * shownScale, heading)
+    private fun screenOffset(place: Coordinate, middle: PlanePoint): PlanePoint =
+        StationDensity.turned((spot(place) - middle) * shownScale, heading)
 
     fun links(kept: Set<String>): List<StationRecord> =
         if (showsLinks) pins(kept).filter { it.link.isNotEmpty() } else emptyList()
@@ -201,23 +172,19 @@ class StationMapModel(
     companion object {
         fun levelScale(region: MapRegion): Double = StationDensity.scale(region, StationMapDefaults.size.width)
 
-        fun spaced(
-            stations: List<StationRecord>,
-            scale: Double,
-        ): List<StationRecord> = stations.filter { it.clearance * scale >= StationDensity.SPACING }
+        fun spaced(stations: List<StationRecord>, scale: Double): List<StationRecord> =
+            stations.filter { it.clearance * scale >= StationDensity.SPACING }
 
         fun isClear(
             station: StationRecord,
             others: List<StationRecord>,
             scale: Double,
-            spacing: Double = StationDensity.SPACING,
+            spacing: Double = StationDensity.SPACING
         ): Boolean = others.all { StationDensity.distance(station.place, it.place) * scale >= spacing }
 
         private fun around(region: MapRegion): StationArea = StationArea(region).widened(StationMapDefaults.MARGIN)
 
-        private fun count(
-            stations: List<StationRecord>,
-            region: MapRegion,
-        ): Int = StationArea(region).let { area -> stations.count { it.place in area } }
+        private fun count(stations: List<StationRecord>, region: MapRegion): Int =
+            StationArea(region).let { area -> stations.count { it.place in area } }
     }
 }

@@ -15,11 +15,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.constrainWidth
 
 @Composable
-fun LineOrStack(
-    gap: Dp,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
+fun LineOrStack(gap: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Layout(content, modifier) { measurables, constraints ->
         val space = gap.roundToPx()
         val wished = measurables.sumOf { it.maxIntrinsicWidth(Constraints.Infinity) } + space * (measurables.size - 1)
@@ -44,11 +40,7 @@ fun LineOrStack(
 }
 
 @Composable
-fun SqueezedPair(
-    gap: Dp,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
+fun SqueezedPair(gap: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Layout(content, modifier) { measurables, constraints ->
         val space = gap.roundToPx()
         val wishes = measurables.map { it.maxIntrinsicWidth(Constraints.Infinity) }
@@ -66,41 +58,26 @@ fun SqueezedPair(
 }
 
 object LineRows {
-    fun squeezed(
-        wishes: List<Int>,
-        room: Int,
-    ): List<Int> {
+    fun squeezed(wishes: List<Int>, room: Int): List<Int> {
         if (wishes.sum() <= room) return wishes
         val shorter = wishes.indices.minBy { wishes[it] }
         val first = minOf(wishes[shorter], room / 2)
         return wishes.indices.map { if (it == shorter) first else maxOf(room - first, 0) }
     }
 
-
     fun halves(count: Int): List<IntRange> {
         val first = (count + 1) / 2
         return listOf(0 until first, first until count).filterNot { it.isEmpty() }
     }
 
-    fun width(
-        widths: List<Int>,
-        gap: Int,
-    ): Int = widths.sum() + gap * maxOf(widths.size - 1, 0)
+    fun width(widths: List<Int>, gap: Int): Int = widths.sum() + gap * maxOf(widths.size - 1, 0)
 
-    fun fitting(
-        widths: List<Int>,
-        gap: Int,
-        room: Int,
-    ): List<IntRange> = if (width(widths, gap) <= room) listOf(widths.indices) else halves(widths.size)
+    fun fitting(widths: List<Int>, gap: Int, room: Int): List<IntRange> =
+        if (width(widths, gap) <= room) listOf(widths.indices) else halves(widths.size)
 }
 
 @Composable
-fun OneOrTwoRows(
-    gap: Dp,
-    bleed: Dp,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
+fun OneOrTwoRows(gap: Dp, bleed: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     BoxWithConstraints(modifier) {
         val room = constraints.maxWidth
         Box(Modifier.bleeding(bleed).horizontalScroll(rememberScrollState()).padding(horizontal = bleed)) {
@@ -124,9 +101,8 @@ fun OneOrTwoRows(
     }
 }
 
-private fun Modifier.bleeding(edge: Dp): Modifier =
-    layout { measurable, constraints ->
-        val extra = 2 * edge.roundToPx()
-        val placeable = measurable.measure(constraints.copy(minWidth = 0, maxWidth = constraints.maxWidth + extra))
-        layout(maxOf(placeable.width - extra, 0), placeable.height) { placeable.place(-extra / 2, 0) }
-    }
+private fun Modifier.bleeding(edge: Dp): Modifier = layout { measurable, constraints ->
+    val extra = 2 * edge.roundToPx()
+    val placeable = measurable.measure(constraints.copy(minWidth = 0, maxWidth = constraints.maxWidth + extra))
+    layout(maxOf(placeable.width - extra, 0), placeable.height) { placeable.place(-extra / 2, 0) }
+}

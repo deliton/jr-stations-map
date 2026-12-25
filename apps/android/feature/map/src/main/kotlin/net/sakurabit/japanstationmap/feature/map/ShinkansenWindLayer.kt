@@ -28,10 +28,7 @@ import net.sakurabit.japanstationmap.core.design.LocalHoldsMotion
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 
 @Composable
-fun ShinkansenWindLayer(
-    motion: ShinkansenMotion,
-    modifier: Modifier = Modifier,
-) {
+fun ShinkansenWindLayer(motion: ShinkansenMotion, modifier: Modifier = Modifier) {
     val scene = motion.scene
     if (scene.routes.isEmpty() || !scene.isClose) return
     val density = LocalDensity.current.density
@@ -42,7 +39,8 @@ fun ShinkansenWindLayer(
     val phase = windPhase()
     Canvas(modifier.fillMaxSize().clearAndSetSemantics {}) {
         val flow = PathEffect.dashPathEffect(pattern, phase() * (ShinkansenWind.period * density).toFloat())
-        val stroke = Stroke(ShinkansenWind.WIDTH.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round, pathEffect = flow)
+        val stroke =
+            Stroke(ShinkansenWind.WIDTH.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round, pathEffect = flow)
         withTransform({ transform(WindPaths.matrix(motion.drift, density)) }) {
             clipPath(holes, ClipOp.Difference) {
                 for (path in paths) drawPath(path, color, ShinkansenWind.OPACITY.toFloat(), stroke)
@@ -59,47 +57,33 @@ private fun windPhase(): () -> Float {
             initialValue = 1f,
             targetValue = 0f,
             animationSpec = infiniteRepeatable(tween((ShinkansenWind.SECONDS * 1000).toInt(), easing = LinearEasing)),
-            label = "wind",
+            label = "wind"
         )
     return { phase.value }
 }
 
 object WindPaths {
-    fun of(
-        routes: List<List<PlanePoint>>,
-        density: Float,
-    ): List<Path> = routes.map { path(ShinkansenRoute.beside(it, ShinkansenWind.OFFSET), density) }
+    fun of(routes: List<List<PlanePoint>>, density: Float): List<Path> =
+        routes.map { path(ShinkansenRoute.beside(it, ShinkansenWind.OFFSET), density) }
 
-    fun holes(
-        holes: List<ShinkansenHole>,
-        density: Float,
-    ): Path =
-        Path().apply {
-            for (hole in holes) addRoundRect(rounded(hole.box, hole.corner, density))
-        }
+    fun holes(holes: List<ShinkansenHole>, density: Float): Path = Path().apply {
+        for (hole in holes) addRoundRect(rounded(hole.box, hole.corner, density))
+    }
 
-    fun matrix(
-        drift: Affine,
-        density: Float,
-    ): Matrix =
-        Matrix().apply {
-            values[Matrix.ScaleX] = drift.a.toFloat()
-            values[Matrix.SkewY] = drift.b.toFloat()
-            values[Matrix.SkewX] = drift.c.toFloat()
-            values[Matrix.ScaleY] = drift.d.toFloat()
-            values[Matrix.TranslateX] = (drift.tx * density).toFloat()
-            values[Matrix.TranslateY] = (drift.ty * density).toFloat()
-        }
+    fun matrix(drift: Affine, density: Float): Matrix = Matrix().apply {
+        values[Matrix.ScaleX] = drift.a.toFloat()
+        values[Matrix.SkewY] = drift.b.toFloat()
+        values[Matrix.SkewX] = drift.c.toFloat()
+        values[Matrix.ScaleY] = drift.d.toFloat()
+        values[Matrix.TranslateX] = (drift.tx * density).toFloat()
+        values[Matrix.TranslateY] = (drift.ty * density).toFloat()
+    }
 
-    private fun path(
-        route: List<PlanePoint>,
-        density: Float,
-    ): Path =
-        Path().apply {
-            route.forEachIndexed { index, point ->
-                val x = (point.x * density).toFloat()
-                val y = (point.y * density).toFloat()
-                if (index == 0) moveTo(x, y) else lineTo(x, y)
-            }
+    private fun path(route: List<PlanePoint>, density: Float): Path = Path().apply {
+        route.forEachIndexed { index, point ->
+            val x = (point.x * density).toFloat()
+            val y = (point.y * density).toFloat()
+            if (index == 0) moveTo(x, y) else lineTo(x, y)
         }
+    }
 }

@@ -26,6 +26,10 @@ import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.NestedScrollSource
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.layout.Measurable
+import androidx.compose.ui.layout.MeasurePolicy
+import androidx.compose.ui.layout.MeasureResult
+import androidx.compose.ui.layout.MeasureScope
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.Constraints
@@ -42,10 +46,7 @@ import net.sakurabit.japanstationmap.core.design.Motion
 import net.sakurabit.japanstationmap.core.design.StationSkeletonPage
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 
-data class SheetRoom(
-    val full: Dp,
-    val under: Dp = 0.dp,
-)
+data class SheetRoom(val full: Dp, val under: Dp = 0.dp)
 
 @Composable
 fun PullableSheet(
@@ -53,7 +54,7 @@ fun PullableSheet(
     actions: SheetActions,
     modifier: Modifier = Modifier,
     pull: SheetPull = remember { SheetPull() },
-    content: @Composable () -> Unit,
+    content: @Composable () -> Unit
 ) {
     SideEffect { pull.full = room.full.value.toDouble() }
     DisposableEffect(pull) { onDispose(pull::reset) }
@@ -65,7 +66,7 @@ fun PullableSheet(
             HeightLimit(
                 limit = pull.ceiling.coerceAtMost(TALLEST_SHEET).dp,
                 modifier = Modifier.graphicsLayer { alpha = (1 - pull.reveal).toFloat() },
-                extra = { pull.drop.dp.value * hand.density },
+                extra = { pull.drop.dp.value * hand.density }
             ) {
                 Box(Modifier.animateContentSize(Motion.respecting(reduceMotion(), Motion.snappy()))) { content() }
             }
@@ -78,15 +79,20 @@ fun PullableSheet(
                     state = slide,
                     orientation = Orientation.Vertical,
                     onDragStarted = { hand.start() },
-                    onDragStopped = { hand.stop(it) },
+                    onDragStopped = { hand.stop(it) }
                 ),
-    ) { measurables, constraints ->
+        measurePolicy = remember(pull, room.under) { SheetPolicy(pull, room.under) }
+    )
+}
+
+private class SheetPolicy(private val pull: SheetPull, private val under: Dp) : MeasurePolicy {
+    override fun MeasureScope.measure(measurables: List<Measurable>, constraints: Constraints): MeasureResult {
         val sheet = measurables[1].measure(constraints.copy(minWidth = 0, minHeight = 0))
         pull.rest = sheet.height.toDp().value.toDouble()
         val lift = pull.lift.dp.roundToPx()
-        val height = sheet.height + lift + room.under.roundToPx()
+        val height = sheet.height + lift + under.roundToPx()
         val ground = measurables[0].measure(Constraints.fixed(constraints.maxWidth, height))
-        layout(constraints.maxWidth, maxOf(sheet.height - pull.drop.dp.roundToPx(), 0)) {
+        return layout(constraints.maxWidth, maxOf(sheet.height - pull.drop.dp.roundToPx(), 0)) {
             ground.place(0, -lift)
             sheet.place(0, -lift)
         }
@@ -103,7 +109,7 @@ private fun SheetGround(pull: SheetPull) {
         Modifier
             .clearAndSetSemantics {}
             .background(JRColor.Surface.color, shape)
-            .clip(shape),
+            .clip(shape)
     ) {
         if (pull.lift > 0) {
             Box(
@@ -111,7 +117,7 @@ private fun SheetGround(pull: SheetPull) {
                     .graphicsLayer { alpha = pull.reveal.toFloat() }
                     .drawBehind { drawRect(page) }
                     .wrapContentHeight(Alignment.Top, unbounded = true)
-                    .requiredHeight(pull.full.dp),
+                    .requiredHeight(pull.full.dp)
             ) {
                 StationSkeletonPage()
             }
@@ -120,10 +126,7 @@ private fun SheetGround(pull: SheetPull) {
 }
 
 @Composable
-private fun rememberSheetHand(
-    pull: SheetPull,
-    actions: SheetActions,
-): SheetHand {
+private fun rememberSheetHand(pull: SheetPull, actions: SheetActions): SheetHand {
     val latest = rememberUpdatedState(actions)
     val spring: AnimationSpec<Float>? = if (reduceMotion()) null else Motion.follow()
     val glide = rememberUpdatedState(spring)
@@ -139,7 +142,7 @@ private class SheetHand(
     private val pull: SheetPull,
     private val scope: CoroutineScope,
     ruler: Density,
-    private val finish: suspend (SheetDrag) -> Unit,
+    private val finish: suspend (SheetDrag) -> Unit
 ) : NestedScrollConnection {
     val density = ruler.density
     var canOpen: () -> Boolean = { false }
@@ -160,21 +163,14 @@ private class SheetHand(
         scope.launch { finish(end) }
     }
 
-    override fun onPreScroll(
-        available: Offset,
-        source: NestedScrollSource,
-    ): Offset {
+    override fun onPreScroll(available: Offset, source: NestedScrollSource): Offset {
         if (distance >= 0 || available.y >= 0) return Offset.Zero
         val taken = maxOf(available.y, (distance * density).toFloat())
         move(taken)
         return Offset(0f, taken)
     }
 
-    override fun onPostScroll(
-        consumed: Offset,
-        available: Offset,
-        source: NestedScrollSource,
-    ): Offset {
+    override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
         if (available.y <= 0 || source != NestedScrollSource.UserInput) return Offset.Zero
         move(available.y)
         return Offset(0f, available.y)

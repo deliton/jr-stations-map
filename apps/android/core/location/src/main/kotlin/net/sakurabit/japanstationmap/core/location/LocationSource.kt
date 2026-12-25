@@ -3,7 +3,7 @@ package net.sakurabit.japanstationmap.core.location
 enum class LocationAccess {
     Undecided,
     Denied,
-    Allowed,
+    Allowed
 }
 
 sealed interface LocationEvent {
@@ -25,13 +25,8 @@ interface LocationSource {
     fun stop()
 }
 
-fun locationAccess(
-    isGranted: Boolean,
-    isEnabled: Boolean,
-    isRefused: Boolean,
-): LocationAccess =
-    when {
-        isGranted && isEnabled -> LocationAccess.Allowed
-        isGranted || isRefused -> LocationAccess.Denied
-        else -> LocationAccess.Undecided
-    }
+fun locationAccess(isGranted: Boolean, isEnabled: Boolean, isRefused: Boolean): LocationAccess = when {
+    isGranted && isEnabled -> LocationAccess.Allowed
+    isGranted || isRefused -> LocationAccess.Denied
+    else -> LocationAccess.Undecided
+}

@@ -9,6 +9,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
@@ -27,10 +28,7 @@ class StampSheet {
 
     val missing: Set<Stamp> get() = wanted - pressed.keys
 
-    fun want(
-        stamps: Set<Stamp>,
-        ink: Any?,
-    ) {
+    fun want(stamps: Set<Stamp>, ink: Any?) {
         if (ink != this.ink) {
             this.ink = ink
             pressed = emptyMap()
@@ -39,10 +37,7 @@ class StampSheet {
         if (pressed.size > MOST) pressed = pressed.filterKeys(stamps::contains)
     }
 
-    fun press(
-        stamp: Stamp,
-        picture: Bitmap,
-    ) {
+    fun press(stamp: Stamp, picture: Bitmap) {
         pressed = pressed + (stamp to picture)
     }
 
@@ -52,10 +47,7 @@ class StampSheet {
 }
 
 @Composable
-fun StampPress(
-    sheet: StampSheet,
-    modifier: Modifier = Modifier,
-) {
+fun StampPress(sheet: StampSheet, modifier: Modifier = Modifier) {
     Box(modifier.size(0.dp).clearAndSetSemantics {}) {
         for (stamp in sheet.missing) {
             key(stamp) { Impression(stamp) { sheet.press(stamp, it) } }
@@ -64,15 +56,13 @@ fun StampPress(
 }
 
 @Composable
-private fun Impression(
-    stamp: Stamp,
-    onPress: (Bitmap) -> Unit,
-) {
+private fun Impression(stamp: Stamp, onPress: (Bitmap) -> Unit) {
     val layer = rememberGraphicsLayer()
+    val press by rememberUpdatedState(onPress)
     Box(
         Modifier
             .requiredSize(stamp.size.width.dp, stamp.size.height.dp)
-            .drawWithContent { layer.record { this@drawWithContent.drawContent() } },
+            .drawWithContent { layer.record { this@drawWithContent.drawContent() } }
     ) {
         stamp.Draw()
     }
@@ -80,6 +70,6 @@ private fun Impression(
         withFrameNanos {}
         withFrameNanos {}
         val picture = layer.toImageBitmap().asAndroidBitmap()
-        onPress(picture.copy(Bitmap.Config.ARGB_8888, false))
+        press(picture.copy(Bitmap.Config.ARGB_8888, false))
     }
 }

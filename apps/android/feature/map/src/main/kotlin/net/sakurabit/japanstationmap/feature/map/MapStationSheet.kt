@@ -34,36 +34,26 @@ import net.sakurabit.japanstationmap.core.design.resolved
 import net.sakurabit.japanstationmap.core.location.StationTrip
 
 sealed interface MapRoute {
-    data class Station(
-        val id: String,
-    ) : MapRoute
+    data class Station(val id: String) : MapRoute
 
-    data class Nearby(
-        val id: String,
-    ) : MapRoute
+    data class Nearby(val id: String) : MapRoute
 
-    data class Place(
-        val id: String,
-    ) : MapRoute
+    data class Place(val id: String) : MapRoute
 }
 
-data class StationSheetState(
-    val selection: MapSelection,
-    val trip: StationTrip? = null,
-    val isNearest: Boolean = false,
-)
+data class StationSheetState(val selection: MapSelection, val trip: StationTrip? = null, val isNearest: Boolean = false)
 
 @Composable
 fun MapStationSheet(
     state: StationSheetState,
     onOpen: (MapRoute) -> Unit,
     modifier: Modifier = Modifier,
-    onDeselect: (() -> Unit)? = null,
+    onDeselect: (() -> Unit)? = null
 ) {
     val label = stringResource(R.string.map_deselect)
     BottomSheet(
         modifier = modifier.testTag("map.sheet"),
-        handle = onDeselect?.let { SheetHandle(label, "map.sheet.deselect", it) },
+        handle = onDeselect?.let { SheetHandle(label, "map.sheet.deselect", it) }
     ) {
         val lines = state.selection.detail.lines
         SheetHeader(state)
@@ -90,24 +80,18 @@ private fun SheetHeader(state: StationSheetState) {
 }
 
 @Composable
-private fun SheetTrip(
-    trip: StationTrip?,
-    alignment: Alignment.Horizontal,
-) {
+private fun SheetTrip(trip: StationTrip?, alignment: Alignment.Horizontal) {
     if (trip == null) return
     TripSummary(
         distance = trip.distance,
         walkMinutes = trip.walkMinutes,
         modifier = Modifier.padding(top = Space.pt4).testTag("map.sheet.trip"),
-        alignment = alignment,
+        alignment = alignment
     )
 }
 
 @Composable
-private fun SheetTitle(
-    state: StationSheetState,
-    modifier: Modifier,
-) {
+private fun SheetTitle(state: StationSheetState, modifier: Modifier = Modifier) {
     val station = state.selection.detail.summary
     val city = station.city
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt4)) {
@@ -115,7 +99,7 @@ private fun SheetTitle(
             Eyebrow(
                 text = stringResource(R.string.map_nearest_station),
                 color = JRColor.TextSecondary.color,
-                modifier = Modifier.testTag("map.sheet.nearest"),
+                modifier = Modifier.testTag("map.sheet.nearest")
             )
         } else if (city != null) {
             Eyebrow(city.resolved(), JRColor.TextSecondary.color)
@@ -133,65 +117,53 @@ private fun SheetNames(name: LocalizedText) {
             style = JRTextStyle.TitleSheet,
             color = JRColor.Ink.color,
             modifier = Modifier.testTag("map.sheet.name").semantics { heading() },
-            fit = fit,
+            fit = fit
         )
         JRText(
             text = name.counterpart(),
             style = JRTextStyle.JpSheet,
             color = JRColor.Ink.color,
             modifier = Modifier.semantics { hideFromAccessibility() },
-            fit = fit,
+            fit = fit
         )
     }
 }
 
 @Composable
-private fun SheetButtons(
-    selection: MapSelection,
-    onOpen: (MapRoute) -> Unit,
-) {
+private fun SheetButtons(selection: MapSelection, onOpen: (MapRoute) -> Unit) {
     val id = selection.detail.id
     val open = { onOpen(MapRoute.Station(id)) }
     val openNearby = { onOpen(MapRoute.Nearby(id)) }
     if (isAccessibilitySize()) {
         Column(verticalArrangement = Arrangement.spacedBy(Space.pt10)) {
-            OpenButton(Modifier.fillMaxWidth(), open)
-            if (selection.hasPlaces) NearbyButton(Modifier.fillMaxWidth(), openNearby)
+            OpenButton(open, Modifier.fillMaxWidth())
+            if (selection.hasPlaces) NearbyButton(openNearby, Modifier.fillMaxWidth())
         }
     } else {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.pt10)) {
-            OpenButton(Modifier.weight(1f), open)
-            if (selection.hasPlaces) NearbyButton(Modifier.weight(1f), openNearby)
+            OpenButton(open, Modifier.weight(1f))
+            if (selection.hasPlaces) NearbyButton(openNearby, Modifier.weight(1f))
         }
     }
 }
 
 @Composable
-private fun OpenButton(
-    modifier: Modifier,
-    onClick: () -> Unit,
-) {
+private fun OpenButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
     JRButton(stringResource(R.string.map_open_station), onClick, modifier.testTag("map.sheet.open"))
 }
 
 @Composable
-private fun NearbyButton(
-    modifier: Modifier,
-    onClick: () -> Unit,
-) {
+private fun NearbyButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
     JRButton(
         title = stringResource(R.string.map_whats_nearby),
         onClick = onClick,
         modifier = modifier.testTag("map.sheet.nearby"),
-        kind = JRButtonKind.secondary,
+        kind = JRButtonKind.secondary
     )
 }
 
 @Composable
-fun StationSheetLines(
-    lines: List<RailLine>,
-    modifier: Modifier = Modifier,
-) {
+fun StationSheetLines(lines: List<RailLine>, modifier: Modifier = Modifier) {
     Box(modifier) {
         OneOrTwoRows(gap = Space.pt6, bleed = Space.pt20) {
             for (line in lines) LineBadge(line)

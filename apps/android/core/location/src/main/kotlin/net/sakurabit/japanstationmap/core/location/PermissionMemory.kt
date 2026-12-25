@@ -7,9 +7,7 @@ interface PermissionMemory {
     var isRefused: Boolean
 }
 
-class StoredPermissionMemory(
-    context: Context,
-) : PermissionMemory {
+class StoredPermissionMemory(context: Context) : PermissionMemory {
     private val store = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
     override var isRefused: Boolean

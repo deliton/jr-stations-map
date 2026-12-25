@@ -9,21 +9,21 @@ import android.provider.Settings
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.location.LocationManagerCompat
 
-data class AlertWords(
-    @param:StringRes val title: Int,
-    @param:StringRes val message: Int,
-) {
+data class AlertWords(@param:StringRes val title: Int, @param:StringRes val message: Int) {
     companion object {
-        fun of(notice: LocationNotice): AlertWords =
-            when (notice) {
-                LocationNotice.Off -> AlertWords(R.string.map_location_off, R.string.map_location_off_message)
-                LocationNotice.Far -> AlertWords(R.string.map_location_far, R.string.map_location_far_message)
-                LocationNotice.Unknown ->
-                    AlertWords(R.string.map_location_unknown, R.string.map_location_unknown_message)
-            }
+        fun of(notice: LocationNotice): AlertWords = when (notice) {
+            LocationNotice.Off -> AlertWords(R.string.map_location_off, R.string.map_location_off_message)
+
+            LocationNotice.Far -> AlertWords(R.string.map_location_far, R.string.map_location_far_message)
+
+            LocationNotice.Unknown ->
+                AlertWords(R.string.map_location_unknown, R.string.map_location_unknown_message)
+        }
     }
 }
 
@@ -37,13 +37,11 @@ object LocationSettings {
 }
 
 @Composable
-fun LocationAlert(
-    notice: LocationNotice?,
-    onDismiss: () -> Unit,
-) {
+fun LocationAlert(notice: LocationNotice?, onDismiss: () -> Unit) {
     val context = LocalContext.current
+    val dismiss by rememberUpdatedState(onDismiss)
     DisposableEffect(notice, context) {
-        val dialog = notice?.let { alert(context, it, onDismiss) }
+        val dialog = notice?.let { alert(context, it) { dismiss() } }
         dialog?.show()
         onDispose {
             dialog?.setOnDismissListener(null)
@@ -52,11 +50,7 @@ fun LocationAlert(
     }
 }
 
-private fun alert(
-    context: Context,
-    notice: LocationNotice,
-    onDismiss: () -> Unit,
-): AlertDialog {
+private fun alert(context: Context, notice: LocationNotice, onDismiss: () -> Unit): AlertDialog {
     val words = AlertWords.of(notice)
     val builder =
         AlertDialog

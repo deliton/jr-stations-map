@@ -9,10 +9,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class UserFixTest {
-    private fun reading(
-        accuracy: Double?,
-        age: Double = 0.0,
-    ) = LocationReading(Coordinate(35.0, 135.0), accuracy, age)
+    private fun reading(accuracy: Double?, age: Double = 0.0) = LocationReading(Coordinate(35.0, 135.0), accuracy, age)
 
     @Test
     fun oldAndInvalidPositionsAreIgnored() {

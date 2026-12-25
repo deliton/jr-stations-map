@@ -33,9 +33,9 @@ object MapSamples {
                 "東海道新幹線",
                 "東北新幹線",
                 "上越新幹線",
-                "北陸新幹線",
+                "北陸新幹線"
             ),
-            hasPlaces = true,
+            hasPlaces = true
         )
     val toji = place("Q1046403", "temple", LocalizedText("東寺", "Tō-ji"), isLandmark = true)
     val places =
@@ -46,7 +46,7 @@ object MapSamples {
             place("Q795048", "garden", LocalizedText("渉成園", "Shōsei Garden")),
             place("Q147286", "museum", LocalizedText("京都国立博物館", "Kyoto National Museum")),
             place("osm:node/1", "food", LocalizedText("京都拉麺小路", "Kyoto Ramen Kōji")),
-            place("Q1201304", "view", LocalizedText("京都タワー", "Kyoto Tower")),
+            place("Q1201304", "view", LocalizedText("京都タワー", "Kyoto Tower"))
         )
     private val stationLines =
         listOf(
@@ -54,7 +54,7 @@ object MapSamples {
             RailLine.of(LocalizedText("琵琶湖線", "Biwako Line"), "0FA394"),
             RailLine.of(LocalizedText("嵯峨野線", "Sagano Line"), "B04ADB"),
             RailLine.of(LocalizedText("奈良線", "Nara Line"), "E8452C"),
-            RailLine.of(LocalizedText("東海道新幹線", "Tōkaidō Shinkansen"), "0B1220", isShinkansen = true),
+            RailLine.of(LocalizedText("東海道新幹線", "Tōkaidō Shinkansen"), "0B1220", isShinkansen = true)
         )
 
     fun hub(lines: Int): HubStamp {
@@ -64,11 +64,7 @@ object MapSamples {
         return HubStamp(selected, labelIsAbove = false, tag = TagSide.Right)
     }
 
-    private fun sheet(
-        name: LocalizedText,
-        lines: List<String>,
-        hasPlaces: Boolean = false,
-    ): MapSelection {
+    private fun sheet(name: LocalizedText, lines: List<String>, hasPlaces: Boolean = false): MapSelection {
         val stops =
             lines.map { title ->
                 val line = LocalizedText(title, title)
@@ -78,10 +74,6 @@ object MapSamples {
         return MapSelection(StationSample.bare.copy(summary = station, lines = stops), fact = null, hasPlaces)
     }
 
-    private fun place(
-        id: String,
-        category: String,
-        name: LocalizedText,
-        isLandmark: Boolean = false,
-    ) = MapPlaceRecord(id, category, name, Coordinate(34.98, 135.75), isLandmark, walkMinutes = 15)
+    private fun place(id: String, category: String, name: LocalizedText, isLandmark: Boolean = false) =
+        MapPlaceRecord(id, category, name, Coordinate(34.98, 135.75), isLandmark, walkMinutes = 15)
 }

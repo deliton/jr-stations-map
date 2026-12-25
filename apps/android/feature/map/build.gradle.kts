@@ -48,6 +48,13 @@ extensions.getByType<LibraryAndroidComponentsExtension>().onVariants { variant -
     variant.sources.assets?.addGeneratedSourceDirectory(fillGlyphRanges, FillGlyphRanges::output)
 }
 
+roborazzi {
+    @OptIn(com.github.takahirom.roborazzi.ExperimentalRoborazziApi::class)
+    generateComposePreviewRobolectricTests {
+        enable = false
+    }
+}
+
 dependencies {
     implementation(project(":core:design"))
     implementation(project(":core:location"))

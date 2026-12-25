@@ -11,11 +11,8 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class MapPinLayoutTest {
-    private fun record(
-        id: String,
-        across: Double,
-        down: Double = 100.0,
-    ) = MapFixtures.place(id, "temple", Coordinate(down, across))
+    private fun record(id: String, across: Double, down: Double = 100.0) =
+        MapFixtures.place(id, "temple", Coordinate(down, across))
 
     private val flat = { place: Coordinate -> PlanePoint(place.longitude, place.latitude) }
 
@@ -33,7 +30,7 @@ class MapPinLayoutTest {
                 Triple(100, 30, false),
                 Triple(100, 18, true),
                 Triple(150, 45, false),
-                Triple(168, 45, true),
+                Triple(168, 45, true)
             )
         for ((x, y, fits) in cases) {
             val layout = MapPinLayout(listOf(PlanePoint(x.toDouble(), y.toDouble())))
@@ -49,7 +46,7 @@ class MapPinLayoutTest {
                 Triple(true, 164, false),
                 Triple(true, 184, true),
                 Triple(true, 30, true),
-                Triple(false, 30, false),
+                Triple(false, 30, false)
             )
         for ((isAbove, down, fits) in cases) {
             val layout =
@@ -67,7 +64,7 @@ class MapPinLayoutTest {
                 Triple(100, 162, false),
                 Triple(100, 164, true),
                 Triple(100, 8, false),
-                Triple(100, 5, true),
+                Triple(100, 5, true)
             )
         for ((x, y, fits) in cases) {
             val layout = MapPinLayout(emptyList(), hub = PlanePoint(x.toDouble(), y.toDouble()))
@@ -125,7 +122,7 @@ class MapPinLayoutTest {
                 PlanePoint(180.0, 300.0) to CalloutSpot(PlanePoint(180.0, 250.0), 0.0, CalloutPlacement.AbovePin),
                 PlanePoint(20.0, 300.0) to CalloutSpot(PlanePoint(130.0, 250.0), -94.0, CalloutPlacement.AbovePin),
                 PlanePoint(340.0, 300.0) to CalloutSpot(PlanePoint(230.0, 250.0), 94.0, CalloutPlacement.AbovePin),
-                PlanePoint(150.0, 60.0) to CalloutSpot(PlanePoint(150.0, 64.0), 0.0, CalloutPlacement.BelowPin),
+                PlanePoint(150.0, 60.0) to CalloutSpot(PlanePoint(150.0, 64.0), 0.0, CalloutPlacement.BelowPin)
             )
         for ((tip, spot) in spots) {
             assertEquals(spot, CalloutSpot.at(tip, size))

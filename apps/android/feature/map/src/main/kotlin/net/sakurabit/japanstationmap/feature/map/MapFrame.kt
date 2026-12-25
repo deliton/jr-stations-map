@@ -1,13 +1,11 @@
 package net.sakurabit.japanstationmap.feature.map
 
-import net.sakurabit.japanstationmap.core.data.Coordinate
-import net.sakurabit.japanstationmap.core.data.PlanePoint
 import kotlin.math.abs
 import kotlin.math.hypot
+import net.sakurabit.japanstationmap.core.data.Coordinate
+import net.sakurabit.japanstationmap.core.data.PlanePoint
 
-data class MapFrame(
-    val toWorld: Affine,
-) {
+data class MapFrame(val toWorld: Affine) {
     val toScreen: Affine = toWorld.inverted()
 
     val scale: Double
@@ -21,10 +19,7 @@ data class MapFrame(
         const val RULER = 100.0
         const val WORLD = 1_000_000.0
 
-        fun around(
-            middle: PlanePoint,
-            place: (PlanePoint) -> Coordinate?,
-        ): MapFrame? {
+        fun around(middle: PlanePoint, place: (PlanePoint) -> Coordinate?): MapFrame? {
             val marks =
                 listOf(middle, PlanePoint(middle.x + RULER, middle.y), PlanePoint(middle.x, middle.y + RULER))
             val corners = marks.mapNotNull(place).map(::worldSpot)

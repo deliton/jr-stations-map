@@ -1,8 +1,6 @@
 package net.sakurabit.japanstationmap.core.location
 
-class FixFilter(
-    private val now: () -> Long,
-) {
+class FixFilter(private val now: () -> Long) {
     private var best: UserFix? = null
     private var bestAt = 0L
 

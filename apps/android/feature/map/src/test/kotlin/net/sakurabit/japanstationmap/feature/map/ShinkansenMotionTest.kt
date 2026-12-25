@@ -1,5 +1,6 @@
 package net.sakurabit.japanstationmap.feature.map
 
+import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.test.runTest
 import net.sakurabit.japanstationmap.core.data.LineDetail
 import net.sakurabit.japanstationmap.core.data.PlanePoint
@@ -7,20 +8,15 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import kotlin.time.Duration.Companion.milliseconds
 
 class ShinkansenMotionTest {
     private val map = SampleMap()
     private val motion = ShinkansenMotion()
 
-    private fun line(
-        id: String,
-        from: Pair<Int, Int>,
-        to: Pair<Int, Int>,
-    ) = ExpressPath(
+    private fun line(id: String, from: Pair<Int, Int>, to: Pair<Int, Int>) = ExpressPath(
         id,
         id,
-        listOf(from, to).map { (x, y) -> map.place(PlanePoint(x.toDouble(), y.toDouble())) },
+        listOf(from, to).map { (x, y) -> map.place(PlanePoint(x.toDouble(), y.toDouble())) }
     )
 
     @Test
@@ -78,20 +74,19 @@ class ShinkansenMotionTest {
     }
 
     @Test
-    fun aMapThatIsNotReadyYetIsAskedAgain() =
-        runTest {
-            var asked = 0
-            motion.catchUp(0.milliseconds) { map.frame }
-            motion.show(listOf(line("a", 0 to 0, 390 to 420)), LineDetail.Near) { null }
-            motion.catchUp(0.milliseconds) { null }
-            assertTrue(motion.scene.routes.isEmpty())
-            motion.catchUp(0.milliseconds) {
-                asked += 1
-                map.frame.takeIf { asked >= 3 }
-            }
-            assertEquals(1, motion.scene.routes.size)
-            assertEquals(3, asked)
+    fun aMapThatIsNotReadyYetIsAskedAgain() = runTest {
+        var asked = 0
+        motion.catchUp(0.milliseconds) { map.frame }
+        motion.show(listOf(line("a", 0 to 0, 390 to 420)), LineDetail.Near) { null }
+        motion.catchUp(0.milliseconds) { null }
+        assertTrue(motion.scene.routes.isEmpty())
+        motion.catchUp(0.milliseconds) {
+            asked += 1
+            map.frame.takeIf { asked >= 3 }
         }
+        assertEquals(1, motion.scene.routes.size)
+        assertEquals(3, asked)
+    }
 
     @Test
     fun onlyMarksOnTheLineAreCutOutOfIt() {
@@ -103,7 +98,7 @@ class ShinkansenMotionTest {
             305.0,
             motion.scene.holes
                 .first()
-                .box.middle.y,
+                .box.middle.y
         )
         motion.cover(emptyList())
         assertTrue(motion.scene.holes.isEmpty())

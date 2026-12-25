@@ -20,7 +20,7 @@ object MapPalette {
             "district" to "#9A9A98",
             "city" to "#8F8F8F",
             "stationName" to "#1C1C1E",
-            "stationHalo" to "#FFFFFF",
+            "stationHalo" to "#FFFFFF"
         )
 
     private val dark =
@@ -40,14 +40,14 @@ object MapPalette {
             "district" to "#8F9196",
             "city" to "#9EA0A5",
             "stationName" to "#F2F2F7",
-            "stationHalo" to "#1C1C1E",
+            "stationHalo" to "#1C1C1E"
         )
 
     private val shared =
         mapOf(
             "glow" to JRColor.ShinkansenGlow,
             "casing" to JRColor.LineCasing,
-            "accent" to JRColor.Accent,
+            "accent" to JRColor.Accent
         )
 
     fun colors(isDark: Boolean): Map<String, String> =
@@ -62,11 +62,7 @@ object MapStyle {
     private val japanese = listOf("name:ja", "name")
     private val english = listOf("name:en", "name:latin", "name")
 
-    fun json(
-        template: String,
-        isDark: Boolean,
-        isJapanese: Boolean,
-    ): String {
+    fun json(template: String, isDark: Boolean, isJapanese: Boolean): String {
         val names = (if (isJapanese) japanese else english).joinToString(",") { """["get","$it"]""" }
         val filled = template.replace("\"@name\"", """["coalesce",$names]""").replace("\"@empty\"", EMPTY)
         return MapPalette.colors(isDark).entries.fold(filled) { style, (name, color) ->
