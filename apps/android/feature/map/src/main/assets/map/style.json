@@ -134,7 +134,7 @@
     { "id": "station", "type": "circle", "source": "stations", "filter": ["==", ["get", "isHub"], false],
       "paint": { "circle-color": "#FFFFFF", "circle-stroke-color": ["get", "color"], "circle-radius": 7.5, "circle-stroke-width": 4 } },
     { "id": "station-name", "type": "symbol", "source": "stations", "filter": ["==", ["get", "isHub"], false],
-      "layout": { "text-field": ["get", "title"], "text-font": ["InterSemiBold"], "text-size": 10, "text-max-width": 9,
+      "layout": { "text-field": ["get", "title"], "text-font": ["InterSemiBold"], "text-size": 10, "text-max-width": 99,
         "text-anchor": "top", "text-offset": [0, 2.5], "text-padding": 2, "symbol-sort-key": ["get", "order"] },
       "paint": { "text-color": "@stationName", "text-halo-color": "@stationHalo", "text-halo-width": 1.4 } },
     { "id": "place", "type": "symbol", "source": "places",
