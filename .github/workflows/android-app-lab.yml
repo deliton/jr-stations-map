@@ -3,7 +3,7 @@ name: Android app lab
 on:
   push:
     branches: [feature/android-places-o6ogqe]
-    paths-ignore: [.github/workflows/android-old-lab.yml, .github/workflows/android-app-lab.yml]
+    paths-ignore: [.github/workflows/**]
 
 permissions:
   contents: read
