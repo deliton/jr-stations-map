@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -19,6 +20,8 @@ import androidx.compose.ui.semantics.isTraversalGroup
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.traversalIndex
 import androidx.core.view.WindowCompat
+
+val LocalScreenIsFront = compositionLocalOf { true }
 
 @Composable
 fun ScreenChrome(
@@ -44,7 +47,7 @@ fun ScreenChrome(
                     .semantics { traversalIndex = -1f },
         )
     }
-    if (isDark) LightStatusBar()
+    if (isDark && LocalScreenIsFront.current) LightStatusBar()
 }
 
 @Composable
