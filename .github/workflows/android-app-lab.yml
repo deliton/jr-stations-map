@@ -9,7 +9,7 @@ permissions:
 
 concurrency:
   group: android-app-lab
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   checks:
@@ -109,7 +109,7 @@ jobs:
         run: |
           tail -20 build/android/phone/emulator.txt
           grep -E "FATAL|ANR in|E AndroidRuntime" build/android/phone/logcat.txt | tail -80 || true
-          grep -iE "mbgl|maplibre|snapshot|TestRunner: (started|finished)" build/android/phone/logcat.txt | grep -vE "ServiceManager|TaskSnapshot" | cut -c1-260 | tail -400 || true
+          grep -iE "GroundLab|mbgl|maplibre|snapshot|TestRunner: (started|finished)" build/android/phone/logcat.txt | grep -vE "ServiceManager|TaskSnapshot" | cut -c1-260 | tail -400 || true
           pip install -q pillow
           python3 - <<'P'
           import base64, glob, io, os

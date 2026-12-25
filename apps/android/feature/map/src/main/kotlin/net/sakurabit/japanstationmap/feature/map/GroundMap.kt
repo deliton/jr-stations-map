@@ -116,8 +116,12 @@ object GroundCamera {
         MapLibre.getInstance(context)
         val camera = MapSnapshotter(context, options)
         return suspendCancellableCoroutine { waiting ->
-            waiting.invokeOnCancellation { camera.cancel() }
-            camera.start({ waiting.resume(it.bitmap.asImageBitmap()) }, { waiting.resume(null) })
+            android.util.Log.i("GroundLab", "start $options ${options.width}x${options.height} ${options.cameraPosition}")
+            waiting.invokeOnCancellation { android.util.Log.i("GroundLab", "cancel $options"); camera.cancel() }
+            camera.start({
+                android.util.Log.i("GroundLab", "ready $options ${it.bitmap.width}x${it.bitmap.height}")
+                waiting.resume(it.bitmap.asImageBitmap())
+            }, { android.util.Log.i("GroundLab", "failed $options $it"); waiting.resume(null) })
         }
     }
 }

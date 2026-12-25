@@ -24,7 +24,7 @@ if [ -z "$("$adb" devices | sed -n '2p')" ]; then
     export ANDROID_AVD_HOME="$PWD/$phone_home"
     mkdir -p "$ANDROID_AVD_HOME"
     "$tools/sdkmanager" --install emulator platform-tools "$image" < /dev/null | tail -1
-    echo no | "$tools/avdmanager" create avd --force --name jr-phone --package "$image" --device pixel_6
+    echo no | "$tools/avdmanager" create avd --force --name jr-phone --package "$image" --device medium_phone
     "$sdk/emulator/emulator" -avd jr-phone -no-window -no-audio -no-boot-anim -no-snapshot -memory 4096 \
         -gpu swiftshader_indirect > "$output/emulator.txt" 2>&1 &
     trap '"$adb" emu kill > /dev/null 2>&1 || true' EXIT
@@ -45,6 +45,12 @@ walk() {
         "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee "$output/$2.txt"
     "$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
 }
+if [ -n "${JR_WALK:-}" ]; then
+    "$adb" shell am instrument -w -e class "$app.$JR_WALK" "$app.test/androidx.test.runner.AndroidJUnitRunner"
+    "$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
+    "$adb" logcat -d > "$output/logcat.txt"
+    exit 0
+fi
 walk notClass walk-without-location
 walk class walk-with-location
 "$adb" logcat -d > "$output/logcat.txt"
