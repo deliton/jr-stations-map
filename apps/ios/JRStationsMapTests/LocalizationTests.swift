@@ -67,7 +67,7 @@ struct LocalizationTests {
     }
 
     @Test func theAppHasTheIdentifierTheStoreWillKeep() {
-        #expect(Bundle.main.bundleIdentifier == "com.delitonjunior.JapanStationMap")
+        #expect(Bundle.main.bundleIdentifier == "net.sakurabit.JapanStationMap")
     }
 
     @Test(arguments: [(1, "1 term"), (6, "6 terms")])
