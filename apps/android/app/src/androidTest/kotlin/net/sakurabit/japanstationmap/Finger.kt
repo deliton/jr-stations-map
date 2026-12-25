@@ -11,6 +11,7 @@ import androidx.compose.ui.geometry.lerp
 
 class Finger(private val phone: UiAutomation) {
     private var start = 0L
+    private var now = 0L
 
     fun tap(point: Offset) = move(listOf(listOf(point, point)), millis = 50)
 
@@ -29,10 +30,13 @@ class Finger(private val phone: UiAutomation) {
     private fun move(fingers: List<List<Offset>>, millis: Long) {
         val second = 1 shl MotionEvent.ACTION_POINTER_INDEX_SHIFT
         start = SystemClock.uptimeMillis()
+        now = start
         send(MotionEvent.ACTION_DOWN, fingers.take(1).map { it.first() })
         if (fingers.size > 1) send(MotionEvent.ACTION_POINTER_DOWN or second, fingers.map { it.first() })
         for (step in fingers.first().indices) {
-            SystemClock.sleep(millis / fingers.first().size)
+            val pause = millis / fingers.first().size
+            SystemClock.sleep(pause)
+            now += pause
             send(MotionEvent.ACTION_MOVE, fingers.map { it[step] })
         }
         if (fingers.size > 1) send(MotionEvent.ACTION_POINTER_UP or second, fingers.map { it.last() })
@@ -55,7 +59,7 @@ class Finger(private val phone: UiAutomation) {
             }
         }
         val event = MotionEvent.obtain(
-            start, SystemClock.uptimeMillis(), action, points.size, hands.toTypedArray(), spots.toTypedArray(),
+            start, now, action, points.size, hands.toTypedArray(), spots.toTypedArray(),
             0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0
         )
         phone.injectInputEvent(event, true)
