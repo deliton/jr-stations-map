@@ -23,4 +23,5 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     testImplementation(testFixtures(project(":core:data")))
+    testImplementation(testFixtures(project(":feature:places")))
 }

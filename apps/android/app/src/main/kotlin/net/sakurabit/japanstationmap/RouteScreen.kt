@@ -16,7 +16,7 @@ import net.sakurabit.japanstationmap.feature.station.StationContent
 import net.sakurabit.japanstationmap.feature.station.StationExplore
 import net.sakurabit.japanstationmap.feature.station.StationScreen
 
-private val explore = StationExplore(
+val stationExplore = StationExplore(
     header = { slot ->
         val around = remember(slot.content) { surroundings(slot.content) }
         ExploreHeader(around, ExploreHeaderFrame(slot.topInset, slot.openMapWidth, slot.showsMap))
@@ -40,7 +40,7 @@ fun stationActions(router: Router): StationActions = StationActions(
 @Composable
 fun RouteScreen(screen: ScreenState, actions: StationActions) {
     when (screen) {
-        is ScreenState.Station -> StationScreen(screen.state, explore, actions)
+        is ScreenState.Station -> StationScreen(screen.state, stationExplore, actions)
         is ScreenState.Place -> PlaceScreen(screen.state, actions.onBack, actions.onOpenStation)
         is ScreenState.Line -> LineScreen(screen.state, actions)
         is ScreenState.Credits -> CreditsScreen(screen.state, actions.onBack)

@@ -16,10 +16,7 @@ import net.sakurabit.japanstationmap.core.data.SettingsStorage
 import net.sakurabit.japanstationmap.core.data.StationDatabaseException
 import net.sakurabit.japanstationmap.core.data.StationSample
 import net.sakurabit.japanstationmap.core.data.StationStore
-import net.sakurabit.japanstationmap.core.location.LocationAccess
-import net.sakurabit.japanstationmap.core.location.LocationEvent
 import net.sakurabit.japanstationmap.core.location.LocationModel
-import net.sakurabit.japanstationmap.core.location.LocationSource
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
@@ -119,16 +116,5 @@ class AppModelTest {
     fun aLaunchRouteOpensThatScreen() = runTest {
         val model = model(OneStation(), options = quick.copy(route = Route.Line("x")))
         assertEquals(listOf(Route.Line("x")), model.router.path)
-    }
-
-    private object QuietSource : LocationSource {
-        override val access = LocationAccess.Undecided
-        override var onEvent: ((LocationEvent) -> Unit)? = null
-
-        override fun ask() = Unit
-
-        override fun start() = Unit
-
-        override fun stop() = Unit
     }
 }

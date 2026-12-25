@@ -81,15 +81,15 @@ fun CreditsScreen(
                     SkeletonListCard(rows = SKELETON_ROWS)
                 }
             }
-        ) { CreditsShell(it, state.scroll) }
+        ) { CreditsShell(it, scroll = state.scroll) }
     }
 }
 
 @Composable
-fun CreditsShell(dataset: DatasetInfo, scroll: ScrollState = rememberScrollState()) {
+fun CreditsShell(dataset: DatasetInfo, modifier: Modifier = Modifier, scroll: ScrollState = rememberScrollState()) {
     val links = LocalUriHandler.current
     Column(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxSize()
             .testTag("credits")
             .verticalScroll(scroll)

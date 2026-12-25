@@ -1,0 +1,108 @@
+package net.sakurabit.japanstationmap
+
+import androidx.activity.ComponentActivity
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import java.io.File
+import kotlin.time.Duration
+import kotlinx.coroutines.MainScope
+import net.sakurabit.japanstationmap.core.data.MemoryStorage
+import net.sakurabit.japanstationmap.core.data.PhotoStore
+import net.sakurabit.japanstationmap.core.data.StationLibrary
+import net.sakurabit.japanstationmap.core.data.StationStore
+import net.sakurabit.japanstationmap.core.design.LocalHoldsMotion
+import net.sakurabit.japanstationmap.core.location.LocationModel
+import net.sakurabit.japanstationmap.feature.map.StationMapDefaults
+import net.sakurabit.japanstationmap.feature.places.DrawnPhoto
+import net.sakurabit.japanstationmap.feature.station.StationActions
+import org.junit.Assert.assertEquals
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import org.junit.runner.RunWith
+import org.robolectric.annotation.Config
+
+@RunWith(AndroidJUnit4::class)
+@Config(sdk = [36], qualifiers = "w375dp-h812dp-xxhdpi")
+class AppScreensTest {
+    @get:Rule
+    val compose = createAndroidComposeRule<ComponentActivity>()
+
+    @get:Rule
+    val folder = TemporaryFolder()
+
+    private val library = StationLibrary(File(checkNotNull(System.getProperty("jr.database"))))
+
+    private fun model(store: StationStore? = library) = AppModel(
+        services = AppServices(
+            storage = MemoryStorage(),
+            photos = PhotoStore(File(folder.root, "photos"), fetch = DrawnPhoto::fetch),
+            location = LocationModel(QuietSource, MainScope()),
+            open = { AppStores(checkNotNull(store), map = null) }
+        ),
+        options = LaunchOptions(splashHold = Duration.ZERO),
+        warmUpNear = StationMapDefaults.start.center
+    )
+
+    private fun show(model: AppModel) = compose.setContent {
+        CompositionLocalProvider(LocalHoldsMotion provides true) { RootScreen(model) }
+    }
+
+    private fun waitFor(tag: String) {
+        compose.waitUntil(WAIT) { compose.onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().isNotEmpty() }
+    }
+
+    @Test
+    fun aBrokenStartOffersToTryAgain() {
+        val model = model(store = null)
+        show(model)
+        compose.waitUntil(WAIT) { model.phase == AppPhase.Failed }
+        compose.onNodeWithText("Try again").performClick()
+        compose.waitUntil(WAIT) { model.attempt == 1 && model.phase == AppPhase.Failed }
+    }
+
+    @Test
+    fun theFirstStartAsksAboutLocation() {
+        val model = model()
+        show(model)
+        waitFor("onboarding.continue")
+        compose.onNodeWithTag("onboarding.continue").assertIsDisplayed()
+        assertEquals(AppPhase.Onboarding, model.phase)
+    }
+
+    @Test
+    fun everyRouteShowsItsScreen() {
+        val states = ScreenStates(library, MainScope())
+        var entry by mutableStateOf(StackEntry(0, Route.Credits))
+        compose.setContent {
+            CompositionLocalProvider(LocalHoldsMotion provides true) {
+                key(entry.key) { RouteScreen(states.of(entry), StationActions.none) }
+            }
+        }
+        waitFor("credits")
+        for ((index, page) in pages.withIndex()) {
+            entry = StackEntry(index + 1, page.first)
+            waitFor(page.second)
+        }
+    }
+
+    private companion object {
+        const val WAIT = 20_000L
+        val pages = listOf(
+            Route.Station("Q801046") to "station.openMap",
+            Route.Nearby("Q801046") to "explore.header",
+            Route.Place("Q1046403") to "place.maps",
+            Route.Line("Q1157044-jr-west") to "line.trace"
+        )
+    }
+}

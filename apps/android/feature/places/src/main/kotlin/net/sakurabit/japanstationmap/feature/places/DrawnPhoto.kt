@@ -6,6 +6,7 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.RectF
 import android.util.Size
+import androidx.core.graphics.createBitmap
 import java.io.ByteArrayOutputStream
 
 object DrawnPhoto {
@@ -32,7 +33,7 @@ object DrawnPhoto {
     }
 
     fun drawing(size: Size): Bitmap {
-        val bitmap = Bitmap.createBitmap(size.width, size.height, Bitmap.Config.ARGB_8888)
+        val bitmap = createBitmap(size.width, size.height)
         val canvas = Canvas(bitmap)
         val side = minOf(size.width, size.height).toFloat()
         val paint = Paint(Paint.ANTI_ALIAS_FLAG)

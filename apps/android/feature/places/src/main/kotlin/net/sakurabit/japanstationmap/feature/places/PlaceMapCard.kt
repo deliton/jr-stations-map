@@ -78,13 +78,15 @@ private fun markers(place: PlaceDetail, stations: List<PlaceStationItem>): List<
 @Composable
 private fun MarkerView(marker: MapMarker, point: PlanePoint) {
     val glyph = if (marker.tint == JRColor.Ink.color && isDarkMode()) JRColor.InkSurface.color else Color.White
-    Box(
-        Modifier
-            .offset((point.x - MARKER / 2).dp, (point.y - MARKER - MARKER_TIP).dp)
-            .size(MARKER.dp, (MARKER + MARKER_TIP).dp)
-            .drawBehind { balloon(marker.tint, glyph) }
-    )
-    MarkerName(marker.name, point)
+    Box(Modifier.fillMaxSize()) {
+        Box(
+            Modifier
+                .offset((point.x - MARKER / 2).dp, (point.y - MARKER - MARKER_TIP).dp)
+                .size(MARKER.dp, (MARKER + MARKER_TIP).dp)
+                .drawBehind { balloon(marker.tint, glyph) }
+        )
+        MarkerName(marker.name, point)
+    }
 }
 
 private fun DrawScope.balloon(tint: Color, glyph: Color) {

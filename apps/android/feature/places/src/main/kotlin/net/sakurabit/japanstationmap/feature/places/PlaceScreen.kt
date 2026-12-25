@@ -67,24 +67,26 @@ fun PlaceScreen(
             isAnimated = isAnimated,
             placeholder = { StationSkeletonPage() }
         ) { content ->
-            PlaceOverview(content, onOpenStation, scroll = state.scroll, isAnimated = isAnimated)
+            PlaceOverview(content, onOpenStation, scroll = state.scroll, look = PlaceLook(isAnimated))
         }
     }
 }
+
+data class PlaceLook(val isAnimated: Boolean = true, val showsMap: Boolean = true)
 
 @Composable
 fun PlaceOverview(
     content: PlaceContent,
     onOpenStation: (String) -> Unit,
+    modifier: Modifier = Modifier,
     scroll: ScrollState = rememberScrollState(),
-    isAnimated: Boolean = true,
-    showsMap: Boolean = true
+    look: PlaceLook = PlaceLook()
 ) {
     val place = content.place
-    val title = rememberReveal(order = 1, isAnimated = isAnimated)
-    val details = rememberReveal(order = 2, isAnimated = isAnimated)
+    val title = rememberReveal(order = 1, isAnimated = look.isAnimated)
+    val details = rememberReveal(order = 2, isAnimated = look.isAnimated)
     Column(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxSize()
             .background(JRColor.BgPage.color)
             .testTag("place.${place.id}")
@@ -99,7 +101,7 @@ fun PlaceOverview(
             modifier = Modifier.reveal(title),
             style = TitleBlockStyle.place
         )
-        PlaceDetails(content, onOpenStation, showsMap, Modifier.padding(horizontal = Space.pt16).reveal(details))
+        PlaceDetails(content, onOpenStation, look.showsMap, Modifier.padding(horizontal = Space.pt16).reveal(details))
     }
 }
 

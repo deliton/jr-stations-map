@@ -43,17 +43,18 @@ private const val TALL = "en-rUS-w375dp-h4000dp-xxhdpi"
 class PlacesSnapshotTest : SnapshotTest() {
     private val drawn = listOf(DrawnPhoto.tall, DrawnPhoto.landscape, DrawnPhoto.wide)
         .associate { DrawnPhoto.url(it) to DrawnPhoto.drawing(it).asImageBitmap() }
+    private val still = PlaceLook(isAnimated = false, showsMap = false)
     private val dataset =
         DatasetInfo(schemaVersion = 4, fetchedOn = "2026-12-21", stationCount = 4593, placeCount = 6016)
 
     @Test
     fun placeOverview() = page("Place-Overview") {
-        PlaceOverview(PlaceSample.toji, onOpenStation = {}, isAnimated = false, showsMap = false)
+        PlaceOverview(PlaceSample.toji, onOpenStation = {}, look = still)
     }
 
     @Test
     fun placeFewDetails() = page("Place-Few-details") {
-        PlaceOverview(PlaceSample.bare, onOpenStation = {}, isAnimated = false, showsMap = false)
+        PlaceOverview(PlaceSample.bare, onOpenStation = {}, look = still)
     }
 
     @Test
@@ -61,7 +62,7 @@ class PlacesSnapshotTest : SnapshotTest() {
         CompositionLocalProvider(LocalLoadedPhotos provides drawn) {
             ScreenChrome(onBack = {}) {
                 val content = PlaceSample.fivePhotosAndALongName
-                PlaceOverview(content, onOpenStation = {}, isAnimated = false, showsMap = false)
+                PlaceOverview(content, onOpenStation = {}, look = still)
             }
         }
     }
