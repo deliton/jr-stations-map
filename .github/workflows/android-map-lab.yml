@@ -69,8 +69,23 @@ jobs:
           date >> lab/run.txt
           timeout 60 $A pull "/sdcard/Android/data/$P/files/pictures/." lab/ || true
           grep -iE "Mbgl|maplibre|AndroidRuntime|ANR|Choreographer|DEBUG" "$RUNNER_TEMP/log.txt" | tail -300 > lab/log.txt || true
-      - uses: actions/upload-artifact@v7
+      - name: Show
         if: always()
-        with:
-          name: ${{ matrix.gpu }}-${{ matrix.test }}
-          path: lab
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 - <<'EOF'
+          import base64, glob, io, os
+          from PIL import Image
+          for path in sorted(glob.glob("lab/*")):
+              name = os.path.basename(path)
+              if name.endswith(".png"):
+                  shot = Image.open(path).convert("RGB")
+                  out = io.BytesIO()
+                  shot.save(out, "JPEG", quality=90)
+                  data, name = out.getvalue(), name[:-4] + ".jpg"
+              else:
+                  data = open(path, "rb").read()[-30000:]
+              text = base64.b64encode(data).decode()
+              for at in range(0, len(text), 4000):
+                  print("PIC", name, text[at:at + 4000])
+          EOF
