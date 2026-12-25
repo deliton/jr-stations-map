@@ -1,5 +1,7 @@
 package net.sakurabit.japanstationmap.core.design
 
+import kotlin.math.roundToInt
+
 enum class JRFace {
     SpaceGroteskMedium,
     SpaceGroteskBold,
@@ -13,35 +15,50 @@ enum class JRFace {
 
     val isJapanese: Boolean get() = this == NotoSansJPMedium || this == NotoSansJPBold
 
-    val lineHeight: Float
+    val ascent: Float
         get() =
             when (this) {
-                SpaceGroteskMedium, SpaceGroteskBold -> 1.276f
-                NotoSansJPMedium, NotoSansJPBold -> 1.448f
-                else -> 1.20996f
+                SpaceGroteskMedium, SpaceGroteskBold -> 0.984f
+                NotoSansJPMedium, NotoSansJPBold -> 1.16f
+                else -> 1984f / 2048f
             }
+
+    val descent: Float
+        get() =
+            when (this) {
+                SpaceGroteskMedium, SpaceGroteskBold -> 0.292f
+                NotoSansJPMedium, NotoSansJPBold -> 0.288f
+                else -> 494f / 2048f
+            }
+
+    val lineHeight: Float get() = ascent + descent
 }
 
 enum class JRTextScale(
-    private vararg val sizes: Int,
+    private vararg val lineHeights: Int,
 ) {
-    Title(28, 30, 32, 34, 38, 43, 48, 53, 58),
-    Title2(22, 24, 26, 28, 34, 39, 44, 50, 56),
-    Title3(20, 22, 24, 26, 31, 37, 43, 49, 55),
-    Headline(17, 19, 21, 23, 28, 33, 40, 47, 53),
-    Body(17, 19, 21, 23, 28, 33, 40, 47, 53),
-    Subheadline(15, 17, 19, 21, 25, 30, 36, 42, 49),
-    Footnote(13, 15, 17, 19, 23, 27, 33, 38, 44),
-    Caption(12, 14, 16, 18, 22, 26, 32, 37, 43),
-    Caption2(11, 13, 15, 17, 20, 24, 29, 34, 40),
+    Title(31, 32, 33, 34, 37, 39, 41, 46, 51, 57, 62, 68),
+    Title2(24, 25, 26, 28, 30, 32, 34, 41, 47, 52, 59, 66),
+    Title3(22, 23, 24, 25, 28, 30, 32, 38, 44, 51, 58, 65),
+    Headline(19, 20, 21, 22, 24, 26, 29, 34, 40, 48, 56, 62),
+    Body(19, 20, 21, 22, 24, 26, 29, 34, 40, 48, 56, 62),
+    Subheadline(16, 18, 19, 20, 22, 24, 28, 31, 37, 43, 50, 58),
+    Footnote(16, 16, 16, 18, 20, 22, 24, 29, 33, 40, 46, 52),
+    Caption(13, 13, 13, 16, 19, 21, 23, 28, 32, 39, 44, 51),
+    Caption2(13, 13, 13, 13, 18, 20, 22, 25, 30, 35, 41, 48),
     ;
 
+    fun size(
+        points: Float,
+        fontScale: Float,
+    ): Float = (points * factor(fontScale)).roundToInt().toFloat()
+
     fun factor(fontScale: Float): Float {
-        val steps = Body.sizes.map { it / Body.sizes[0].toFloat() }
+        val steps = bodySizes.map { it / BODY_SIZE }
         val upper = steps.indexOfFirst { it > fontScale }
-        return when {
-            fontScale <= 1f -> fontScale
-            upper < 0 -> ratio(steps.lastIndex) * fontScale / steps.last()
+        return when (upper) {
+            -1 -> ratio(steps.lastIndex) * fontScale / steps.last()
+            0 -> ratio(0) * fontScale / steps.first()
             else -> {
                 val share = (fontScale - steps[upper - 1]) / (steps[upper] - steps[upper - 1])
                 ratio(upper - 1) + (ratio(upper) - ratio(upper - 1)) * share
@@ -49,12 +66,16 @@ enum class JRTextScale(
         }
     }
 
-    private fun ratio(step: Int): Float = sizes[step] / sizes[0].toFloat()
+    private fun ratio(step: Int): Float = lineHeights[step] / lineHeights[LARGE].toFloat()
 
     companion object {
         const val ACCESSIBILITY_FONT_SCALE = 1.5f
+        const val MEDIUM = 16f / 17f
         const val ACCESSIBILITY_3 = 40f / 17f
         const val ACCESSIBILITY_5 = 53f / 17f
+        private const val BODY_SIZE = 17f
+        private const val LARGE = 3
+        private val bodySizes = listOf(14, 15, 16, 17, 19, 21, 23, 28, 33, 40, 47, 53)
     }
 }
 

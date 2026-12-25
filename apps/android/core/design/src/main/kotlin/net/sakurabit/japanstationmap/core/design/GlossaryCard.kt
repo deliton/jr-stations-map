@@ -57,7 +57,10 @@ fun GlossaryList(
 ) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt10)) {
         Row(Modifier.fillMaxWidth().padding(horizontal = Space.pt4)) {
-            SectionTitle(stringResource(R.string.design_glossary), Modifier.weight(1f).alignByBaseline())
+            SectionTitle(
+                title = stringResource(R.string.design_glossary),
+                modifier = Modifier.weight(1f).padding(end = Space.pt16).alignByBaseline(),
+            )
             JRText(
                 text = pluralStringResource(R.plurals.design_glossary_terms, entries.size, entries.size),
                 style = JRTextStyle.Caption,

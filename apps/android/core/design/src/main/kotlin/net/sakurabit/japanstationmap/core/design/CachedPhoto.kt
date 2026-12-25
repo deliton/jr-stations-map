@@ -101,7 +101,7 @@ fun CachedPhoto(
     val round by (LocalPhotoRetry.current?.round ?: firstRound).collectAsState()
     LaunchedEffect(photo?.url, round, store) { loader.load(photo?.url, store) }
     val ready = photo?.let { LocalLoadedPhotos.current[it.url] }
-    val state = if (ready != null && loader.state is PhotoState.Waiting) PhotoState.Shown(ready) else loader.state
+    val state = if (ready != null && loader.state !is PhotoState.Shown) PhotoState.Shown(ready) else loader.state
     Box(modifier.clipToBounds().testTag("photo")) {
         PhotoPlaceholder(Modifier.fillMaxSize())
         AnimatedContent(

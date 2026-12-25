@@ -180,7 +180,7 @@ fun RecentSearchRow(
             verticalAlignment = Alignment.CenterVertically,
         ) {
             SearchTileView(SearchTile.Recent)
-            JRText(text, JRTextStyle.Placeholder, JRColor.Ink.color, Modifier.weight(1f))
+            JRText(text, JRTextStyle.Placeholder, JRColor.Ink.color, Modifier.weight(1f).padding(end = Space.pt12))
         }
     }
 }

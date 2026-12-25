@@ -73,6 +73,7 @@ private fun CalloutBox(content: MapCalloutContent) {
             look = IconTileLook(JRIcons.ArrowRight, Size.iconSM, layer.onTint.color, layer.tint.color),
             size = 32.dp,
             shape = ContinuousShape(Radius.pt10),
+            modifier = Modifier.jrShadow(JRShadow.callout, ContinuousShape(Radius.pt10)),
         )
     }
 }

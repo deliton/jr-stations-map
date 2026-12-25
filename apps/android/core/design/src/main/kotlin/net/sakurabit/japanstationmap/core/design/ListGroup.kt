@@ -37,7 +37,7 @@ fun ListRow(
                 title = item.title.resolved(),
                 subtitle = item.subtitle.resolved(),
                 colors = TitlePairColors(JRColor.Ink, JRColor.TextSecondary),
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).padding(end = Space.pt14),
             )
             JRIcon(JRIcons.ChevronRight, Size.iconMD, JRColor.Ink.color)
         }
@@ -149,7 +149,7 @@ fun NavCard(
                 size = Size.tileLarge,
                 shape = ContinuousShape(Radius.pt12),
             )
-            TitlePair(text.title, text.subtitle, style.titles, Modifier.weight(1f))
+            TitlePair(text.title, text.subtitle, style.titles, Modifier.weight(1f).padding(end = Space.pt14))
             JRIcon(JRIcons.ChevronRight, Size.iconMD, style.chevron.color)
         }
     }

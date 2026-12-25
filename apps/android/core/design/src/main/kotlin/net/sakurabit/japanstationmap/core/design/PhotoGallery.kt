@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -191,7 +192,10 @@ fun PhotoGallery(
     ) {
         PhotoHero(style, current, thumbs.size, onBack)
         Row(
-            modifier = Modifier.padding(horizontal = Space.pt16),
+            modifier =
+                Modifier
+                    .wrapContentWidth(Alignment.CenterHorizontally, unbounded = true)
+                    .padding(horizontal = Space.pt16),
             horizontalArrangement = Arrangement.spacedBy(Space.pt8),
         ) {
             thumbs.forEachIndexed { index, thumb ->

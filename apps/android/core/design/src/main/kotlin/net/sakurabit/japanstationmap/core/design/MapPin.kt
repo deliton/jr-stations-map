@@ -12,7 +12,6 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Outline
 import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.PathOperation
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -67,20 +66,6 @@ data class MapPlace(
     val id: String = name.japanese,
 )
 
-private object PinShape : Shape {
-    override fun createOutline(
-        size: Size,
-        layoutDirection: LayoutDirection,
-        density: Density,
-    ): Outline {
-        val tail = with(density) { Size(MapPinSize.tailWidth.toPx(), MapPinSize.tailHeight.toPx()) }
-        val circle = Path().apply { addOval(Rect(0f, 0f, size.width, size.width)) }
-        val left = (size.width - tail.width) / 2
-        val point = PinTail.tail(Rect(left, size.height - tail.height, left + tail.width, size.height))
-        return Outline.Generic(Path.combine(PathOperation.Union, circle, point))
-    }
-}
-
 @Composable
 fun MapPin(
     place: MapPlace,
@@ -93,24 +78,30 @@ fun MapPin(
         modifier =
             modifier
                 .clearAndSetSemantics { contentDescription = label }
-                .size(size.diameter, size.diameter + MapPinSize.tailHeight - MapPinSize.overlap)
-                .jrShadow(JRShadow.pin, PinShape),
+                .size(size.diameter, size.diameter + MapPinSize.tailHeight - MapPinSize.overlap),
         contentAlignment = Alignment.TopCenter,
     ) {
         Box(
             modifier =
                 Modifier
                     .size(size.diameter)
-                    .background(place.layer.tint.color, CircleShape)
-                    .innerBorder(2.5.dp, white, CircleShape),
+                    .jrShadow(JRShadow.pin, CircleShape)
+                    .background(place.layer.tint.color, CircleShape),
             contentAlignment = Alignment.Center,
         ) {
-            JRIcon(place.icon, size.icon, place.layer.onTint.color)
+            JRIcon(
+                icon = place.icon,
+                size = size.icon,
+                color = place.layer.onTint.color,
+                modifier = Modifier.castShadow(JRShadow.pin, place.icon),
+            )
+            Box(Modifier.size(size.diameter).ringShadow(JRShadow.pin, 2.5.dp).innerBorder(2.5.dp, white, CircleShape))
         }
         Box(
             Modifier
                 .offset(y = size.diameter - MapPinSize.overlap)
                 .size(MapPinSize.tailWidth, MapPinSize.tailHeight)
+                .jrShadow(JRShadow.pin, PinTail())
                 .background(white, PinTail()),
         )
     }

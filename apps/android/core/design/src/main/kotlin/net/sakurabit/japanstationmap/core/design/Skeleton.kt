@@ -37,7 +37,7 @@ fun SkeletonBlock(
             .drawBehind {
                 if (phase == null) return@drawBehind
                 val band = size.width * 2
-                val left = size.width * (0.5f - 2 * phase()) - size.width / 2
+                val left = size.width * (0.5f - 2 * phase())
                 drawRect(
                     brush = Brush.horizontalGradient(listOf(base, bright, base), startX = left, endX = left + band),
                     topLeft = Offset(left, 0f),

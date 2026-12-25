@@ -57,7 +57,7 @@ fun SearchBar(
                 text = placeholder,
                 style = JRTextStyle.Placeholder,
                 color = JRColor.OnFloatingSecondary.color,
-                modifier = Modifier.weight(1f),
+                modifier = Modifier.weight(1f).padding(end = Space.pt10),
             )
         }
     }

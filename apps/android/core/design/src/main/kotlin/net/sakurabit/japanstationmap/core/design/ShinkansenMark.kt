@@ -12,6 +12,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Brush
@@ -80,7 +81,7 @@ fun ShinkansenTrain(
     modifier: Modifier = Modifier,
 ) {
     val stripe = JRColor.ShinkansenStripe.color
-    Canvas(modifier.size(size)) { drawTrain(hull, window, stripe) }
+    Canvas(modifier.size(size).clipToBounds()) { drawTrain(hull, window, stripe) }
 }
 
 private fun DrawScope.drawTrain(
@@ -132,16 +133,17 @@ object ShinkansenTagFrame {
 fun ShinkansenTag(modifier: Modifier = Modifier) {
     val edge = ShinkansenTagFrame.EDGE.dp
     val casing = JRColor.LineCasing.color
-    val glow = JRColor.ShinkansenTagGlow.color.copy(alpha = 0.9f)
+    val glow = JRShadow(JRColor.ShinkansenTagGlow.color.copy(alpha = 0.9f), blur = 12.dp, offsetY = 0.dp)
     val fill = Brush.horizontalGradient(listOf(JRColor.ShinkansenBright.color, JRColor.OnColored.color))
     CompositionLocalProvider(LocalFontScale provides 1f) {
         Row(
             modifier =
                 modifier
                     .clearAndSetSemantics {}
-                    .jrShadow(JRShadow(glow, blur = 12.dp, offsetY = 0.dp), RoundedCornerShape(Radius.pt11))
+                    .jrShadow(glow, RoundedCornerShape(Radius.pt11))
                     .background(casing, RoundedCornerShape(Radius.pt11))
                     .padding(edge)
+                    .jrShadow(glow, RoundedCornerShape(Radius.pt11 - edge))
                     .background(fill, RoundedCornerShape(Radius.pt11 - edge))
                     .height(ShinkansenTagFrame.HEIGHT.dp - edge * 2)
                     .padding(start = Space.pt5, end = 7.dp),

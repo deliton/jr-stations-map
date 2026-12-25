@@ -157,10 +157,16 @@ private fun NowMarker(
                     .size(32.dp)
                     .jrShadow(JRShadow.now, CircleShape)
                     .background(fill, CircleShape)
+                    .ringShadow(JRShadow.now, 3.dp)
                     .innerBorder(3.dp, white, CircleShape),
             contentAlignment = Alignment.Center,
         ) {
-            JRIcon(JRIcons.ClockRecent, Size.iconSM, white)
+            JRIcon(
+                icon = JRIcons.ClockRecent,
+                size = Size.iconSM,
+                color = white,
+                modifier = Modifier.castShadow(JRShadow.now, JRIcons.ClockRecent),
+            )
         }
     }
 }
@@ -210,7 +216,7 @@ private fun PresentCardHeader(moment: PresentMoment) {
             text = title,
             style = JRTextStyle.TitleToday,
             color = JRColor.OnDark.color,
-            modifier = Modifier.weight(1f).semantics { heading() },
+            modifier = Modifier.weight(1f).padding(end = Space.pt8).semantics { heading() },
         )
         Box(
             modifier =

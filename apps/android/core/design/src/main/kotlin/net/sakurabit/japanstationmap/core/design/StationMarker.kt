@@ -98,7 +98,9 @@ fun InterchangeHub(
                 .jrShadow(JRShadow.hub, CircleShape)
                 .drawBehind { for (sector in sectors) drawArc(sector.color, sector.start, sector.sweep, true) }
                 .padding(InterchangeHubFrame.RING.dp)
+                .jrShadow(JRShadow.hub, CircleShape)
                 .background(JRColor.InkSurface.color, CircleShape)
+                .ringShadow(JRShadow.hub, 2.5.dp)
                 .innerBorder(2.5.dp, JRColor.OnColored.color, CircleShape),
         contentAlignment = Alignment.Center,
     ) {

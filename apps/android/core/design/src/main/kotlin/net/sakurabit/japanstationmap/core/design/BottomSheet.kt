@@ -127,7 +127,7 @@ fun NearestStationSheet(
             horizontalArrangement = Arrangement.spacedBy(Space.pt12),
             verticalAlignment = Alignment.Bottom,
         ) {
-            NearestStationTitle(station.name, Modifier.weight(1f))
+            NearestStationTitle(station.name, Modifier.weight(1f).padding(end = Space.pt12))
             TripSummary(station.distance, station.walkMinutes)
         }
         LineBadgeGroup(station.lines)
