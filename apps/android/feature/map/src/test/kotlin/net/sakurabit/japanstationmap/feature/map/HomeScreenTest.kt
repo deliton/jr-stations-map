@@ -59,7 +59,7 @@ import org.robolectric.shadows.ShadowAlertDialog
 @Config(
     sdk = [36],
     qualifiers = "en-rUS-w393dp-h852dp-xxhdpi",
-    shadows = [PaperMap::class, PaperGlide::class],
+    shadows = [PaperMap::class, PaperGlide::class, PaperInk::class, PaperPress::class],
     instrumentedPackages = ["org.maplibre.android"]
 )
 class HomeScreenTest {
