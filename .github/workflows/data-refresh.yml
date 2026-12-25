@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  DATABASE: JRStationsMap/Stations/jr-stations.sqlite
+  DATABASE: database/jr-stations.sqlite
 
 jobs:
   refresh:

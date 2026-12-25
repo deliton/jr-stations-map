@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from e2e_select import Change, classify, glob_to_regex, select, validate
+from e2e_select import Change, classify, glob_to_regex, parse_changes, select, validate
 
 ROOT = Path(__file__).resolve().parents[3]
 MAPPING = {
@@ -57,6 +57,24 @@ class SelectTests(unittest.TestCase):
     def test_deleted_source_still_runs_its_feature(self):
         result = self.run_select("App/Home/Old.swift", status="D")
         self.assertEqual(result.only_testing("AppUITests"), ["AppUITests/HomeUITests"])
+
+    def test_moved_file_runs_the_features_of_both_places(self):
+        moved = parse_changes("R100\tApp/Home/Pin.swift\tApp/Map/Pin.swift\n")
+        self.assertEqual(select(moved, MAPPING).tests, {"HomeUITests", "MapUITests", "PinUITests"})
+
+    def test_a_folder_that_left_the_map_is_judged_by_its_new_place(self):
+        moved = parse_changes("R097\tOld/Map/Pin.swift\tApp/Map/Pin.swift\nD\tOld/Gone.swift\n")
+        result = select(moved, MAPPING)
+        self.assertEqual(result.tests, {"MapUITests", "PinUITests"})
+        self.assertEqual(result.unmapped, ["Old/Gone.swift"])
+
+    def test_a_file_moved_to_an_unmapped_place_is_an_error(self):
+        moved = parse_changes("R100\tApp/Map/Pin.swift\tNew/Pin.swift\n")
+        self.assertEqual(select(moved, MAPPING).mode, "error")
+
+    def test_a_moved_ui_test_runs_itself(self):
+        moved = parse_changes("R100\tOldUITests/MapUITests.swift\tAppUITests/MapUITests.swift\n")
+        self.assertEqual(select(moved, MAPPING).tests, {"MapUITests"})
 
     def test_project_file_forces_full_suite(self):
         result = self.run_select("App/Home/HomeView.swift", "App.xcodeproj/project.pbxproj")

@@ -1,5 +1,7 @@
 # Location
 
+This page is about the iPhone app. Source paths without a root, such as `App/` or `Screens/`, are inside `apps/ios/JRStationsMap/`.
+
 The app uses the person's position for four things: the map opens on the nearest JR station, the map shows where they are and can go back there, the station sheet shows how far the station is and how long the walk takes, and Search shows how far each station and place is. It asks for "when in use" only. The position stays in memory on the phone: it is never saved, logged or sent by the app.
 
 | Part | File |

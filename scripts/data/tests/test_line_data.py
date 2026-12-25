@@ -11,7 +11,7 @@ import station_rules
 
 ROOT = Path(__file__).resolve().parents[3]
 DATA = ROOT / "data"
-DATABASE = ROOT / "JRStationsMap" / "Stations" / "jr-stations.sqlite"
+DATABASE = ROOT / "database" / "jr-stations.sqlite"
 
 
 def station(sid: str, lon: float) -> dict:

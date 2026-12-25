@@ -121,6 +121,15 @@ def evaluate(current: dict, baseline: dict | None, changed: list[str], rules: di
     return errors, lines
 
 
+def renamed_paths(listing: str) -> dict[str, str]:
+    rows = [line.split("\t") for line in listing.splitlines() if line.startswith("R")]
+    return {old: new for _, old, new in rows}
+
+
+def follow_renames(baseline: dict, renames: dict[str, str]) -> dict:
+    return baseline | {"files": {renames.get(path, path): entry for path, entry in baseline["files"].items()}}
+
+
 def load(path: str | None) -> dict | None:
     if path is None:
         return None
@@ -149,6 +158,8 @@ def check(args: argparse.Namespace) -> int:
     if current is None:
         raise SystemExit(f"error: {args.current} has no coverage data")
     baseline = load(args.baseline) if args.baseline else None
+    if baseline and args.renamed_files:
+        baseline = follow_renames(baseline, renamed_paths(Path(args.renamed_files).read_text(encoding="utf-8")))
     changed = []
     if args.changed_files:
         changed = [line.strip() for line in Path(args.changed_files).read_text().splitlines() if line.strip()]
@@ -175,6 +186,7 @@ def main(argv: list[str] | None = None) -> int:
     chk.add_argument("--current", required=True)
     chk.add_argument("--baseline")
     chk.add_argument("--changed-files")
+    chk.add_argument("--renamed-files")
     chk.add_argument("--config", default=str(CONFIG))
     chk.add_argument("--summary")
     args = parser.parse_args(argv)

@@ -8,8 +8,6 @@ on:
         type: string
         default: ""
   workflow_dispatch:
-  push:
-    branches: [feature/monorepo-a7awv1, feature/android-design-0u6xkj]
 
 permissions:
   contents: read
@@ -52,12 +50,6 @@ jobs:
         with:
           path: ${{ env.LIBRARIES }}
           key: ${{ steps.libraries.outputs.cache-primary-key }}${{ job.status != 'success' && format('-partial-{0}', github.run_id) || '' }}
-      - name: TEMPORARY print the picture
-        if: always()
-        working-directory: apps/android
-        run: |
-          ./gradlew --console=plain -q recordRoborazziDebug
-          for f in $(find . -path '*/src/test/snapshots/*.png'); do echo "PNG $f $(base64 -w0 "$f")"; done
       - name: Upload the reports
         if: always()
         timeout-minutes: 5
