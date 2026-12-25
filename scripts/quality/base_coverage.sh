@@ -11,13 +11,16 @@ rm -rf "$worktree"
 git worktree add --detach "$worktree" "$base_sha" >/dev/null
 trap 'git -C "$repo_root" worktree remove --force "$worktree"' EXIT
 
-if [ ! -d "$worktree/JRStationsMapTests" ]; then
+project_dir="$worktree/apps/ios"
+[ -d "$project_dir" ] || project_dir="$worktree"
+
+if [ ! -d "$project_dir/JRStationsMapTests" ]; then
     echo "base $base_sha has no unit test target, writing an empty baseline"
     echo '{"target": "JRStationsMap.app", "files": {}}' > "$output"
     exit 0
 fi
 
-PROJECT_DIR="$worktree" DERIVED_DATA="$worktree/build/DerivedData" \
+PROJECT_DIR="$project_dir" DERIVED_DATA="$worktree/build/DerivedData" \
     "$repo_root/scripts/quality/xcode.sh" unit "$worktree/build/unit.xcresult"
 python3 "$repo_root/scripts/quality/coverage_gate.py" extract \
     --xcresult "$worktree/build/unit.xcresult" \

@@ -17,7 +17,7 @@ import wikidata
 
 ROOT = Path(__file__).resolve().parents[3]
 DATA = ROOT / "data"
-DATABASE = ROOT / "JRStationsMap" / "Stations" / "jr-stations.sqlite"
+DATABASE = ROOT / "database" / "jr-stations.sqlite"
 
 
 def parsed(qid: str, name: str, part_of: str | None = None, lat: float = 35.0, lon: float = 135.0) -> dict:

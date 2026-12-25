@@ -62,7 +62,7 @@ object TraceGeometry {
         val end = piece[at.segment + 1]
         return Coordinate(
             latitude = start.latitude + (end.latitude - start.latitude) * at.fraction,
-            longitude = start.longitude + (end.longitude - start.longitude) * at.fraction,
+            longitude = start.longitude + (end.longitude - start.longitude) * at.fraction
         )
     }
 

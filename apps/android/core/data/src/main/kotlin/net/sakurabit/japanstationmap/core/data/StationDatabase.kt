@@ -13,7 +13,7 @@ interface StationMapStore {
     suspend fun linePaths(
         detail: LineDetail,
         area: StationArea,
-        known: Map<String, LinePath> = emptyMap(),
+        known: Map<String, LinePath> = emptyMap()
     ): List<LinePath>
 }
 
@@ -34,7 +34,7 @@ class StationDatabase(file: File, private val dispatcher: CoroutineDispatcher = 
     override suspend fun linePaths(
         detail: LineDetail,
         area: StationArea,
-        known: Map<String, LinePath>,
+        known: Map<String, LinePath>
     ): List<LinePath> = reading {
         val bounds = listOf(detail.level, area.north, area.south, area.east, area.west)
         connection.rows(LINES, bounds) { row -> known[row.text(0)] ?: path(row) }
@@ -52,7 +52,7 @@ class StationDatabase(file: File, private val dispatcher: CoroutineDispatcher = 
         lineColors = row.text(4).split(",").filter { it.isNotEmpty() }.sorted(),
         lineCount = row.integer(5),
         link = EncodedPolyline.decode(row.text(6)),
-        isShinkansenStop = row.integer(7) == 1,
+        isShinkansenStop = row.integer(7) == 1
     )
 
     private fun path(row: StationRow): LinePath = LinePath(
@@ -61,7 +61,7 @@ class StationDatabase(file: File, private val dispatcher: CoroutineDispatcher = 
         colorHex = row.optionalText(2),
         coordinates = EncodedPolyline.decode(row.text(3)),
         lanes = LaneMark.parse(row.optionalText(4)),
-        kind = LineKind.of(row.text(5)),
+        kind = LineKind.of(row.text(5))
     )
 
     private fun spread(ranked: List<StationRecord>): List<StationRecord> {

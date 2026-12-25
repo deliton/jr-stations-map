@@ -5,7 +5,7 @@ data class StationSummary(
     val name: LocalizedText,
     val reading: String?,
     val coordinate: Coordinate,
-    val city: LocalizedText?,
+    val city: LocalizedText?
 )
 
 data class StationOperator(val id: String, val name: LocalizedText)
@@ -22,7 +22,7 @@ data class StationDetail(
     val operators: List<StationOperator>,
     val lines: List<StationLine>,
     val otherLines: List<OtherLine>,
-    val photos: List<Photo>,
+    val photos: List<Photo>
 ) {
     val id: String get() = summary.id
 

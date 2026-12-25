@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - JRStationsMap/Stations/jr-stations.sqlite
+      - database/jr-stations.sqlite
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  DATABASE: JRStationsMap/Stations/jr-stations.sqlite
+  DATABASE: database/jr-stations.sqlite
 
 jobs:
   release:

@@ -17,7 +17,7 @@ The [PolyForm Strict License](LICENSE) covers the app's own code and design. It 
 
 ## The bundled database
 
-`JRStationsMap/Stations/jr-stations.sqlite`, and the copies published under Releases, are built from the files above. No part of the database is under the PolyForm Strict License. Each table keeps the license of the data in it:
+`database/jr-stations.sqlite`, and the copies published under Releases, are built from the files above. No part of the database is under the PolyForm Strict License. Each table keeps the license of the data in it:
 
 | Tables | License |
 | --- | --- |
@@ -31,11 +31,11 @@ Anyone may reuse this data under those licenses. The scripts that build it, in `
 
 ## Fonts
 
-| Files in `JRStationsMap/Resources/Fonts` and `fonts` | License |
+| Files in `apps/ios/JRStationsMap/Resources/Fonts` and `fonts` | License |
 | --- | --- |
-| Inter | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/Inter-OFL.txt) |
-| Noto Sans JP, cut to the characters the app shows, and the complete files in `fonts/` it is cut from | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
-| Space Grotesk | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/SpaceGrotesk-OFL.txt) |
+| Inter | [SIL Open Font License 1.1](apps/ios/JRStationsMap/Resources/Fonts/Inter-OFL.txt) |
+| Noto Sans JP, cut to the characters the app shows, and the complete files in `fonts/` it is cut from | [SIL Open Font License 1.1](apps/ios/JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
+| Space Grotesk | [SIL Open Font License 1.1](apps/ios/JRStationsMap/Resources/Fonts/SpaceGrotesk-OFL.txt) |
 
 ## Android libraries
 
@@ -45,6 +45,9 @@ Gradle downloads these when it builds the Android app. Their code is not in this
 | --- | --- |
 | [AndroidX and Jetpack Compose](https://developer.android.com/jetpack/androidx) | Apache License 2.0 |
 | [Kotlin](https://github.com/JetBrains/kotlin) and [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) | Apache License 2.0 |
+| [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | Apache License 2.0 |
+| [SQLite](https://sqlite.org/copyright.html), inside AndroidX SQLite | Public domain |
+| [ICU4J](https://github.com/unicode-org/icu), tests only | Unicode License v3 |
 | [MapLibre Native](https://github.com/maplibre/maplibre-native) | BSD 2-Clause |
 | [Robolectric](https://github.com/robolectric/robolectric), tests only | MIT |
 | [Roborazzi](https://github.com/takahirom/roborazzi), tests only | Apache License 2.0 |

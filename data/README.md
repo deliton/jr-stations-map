@@ -1,6 +1,6 @@
 # Station data
 
-These files are the source of the database the app ships (`JRStationsMap/Stations/jr-stations.sqlite`). They are written by `scripts/data/refresh.py`, never by hand. `coverage.json` counts, per company, how many shown stations sit on at least one line, how many lines are in one piece and how many have a shape.
+These files are the source of the database the apps ship (`database/jr-stations.sqlite`). They are written by `scripts/data/refresh.py`, never by hand. `coverage.json` counts, per company, how many shown stations sit on at least one line, how many lines are in one piece and how many have a shape.
 
 | File | Content | Source | License |
 | --- | --- | --- | --- |
@@ -183,6 +183,6 @@ When a change to the database reaches `main`, the **Data release** workflow publ
 Locally:
 
 ```sh
-python3 scripts/data/refresh.py --data data --database JRStationsMap/Stations/jr-stations.sqlite --report build/data-report.md
-python3 scripts/data/build_db.py --data data --database JRStationsMap/Stations/jr-stations.sqlite --check
+python3 scripts/data/refresh.py --data data --database database/jr-stations.sqlite --report build/data-report.md
+python3 scripts/data/build_db.py --data data --database database/jr-stations.sqlite --check
 ```

@@ -1,6 +1,6 @@
 # Privacy manifest
 
-`JRStationsMap/PrivacyInfo.xcprivacy` is the file Apple reads to know what the app collects and why it calls certain system APIs. Xcode copies it to the root of `JRStationsMap.app`. App Store Connect refuses an upload that calls one of those APIs without declaring it.
+`apps/ios/JRStationsMap/PrivacyInfo.xcprivacy` is the file Apple reads to know what the iPhone app collects and why it calls certain system APIs. Xcode copies it to the root of `JRStationsMap.app`. App Store Connect refuses an upload that calls one of those APIs without declaring it.
 
 ## What it declares, and why it is true
 
@@ -27,7 +27,7 @@ If Prefire ever leaves the app target, the boot time entry has to go with it, an
 - the manifest declares an API that the compiled code does not use;
 - a reason code is not one Apple accepts from an app for that API.
 
-It looks for the symbol and selector names in the compiled files, so it also sees what a Swift package brings in. The list is a copy of [Apple's list](https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype) as of 21 December 2026, in `JRStationsMapTests/PrivacyManifest.swift`. Apple changes the list now and then.
+It looks for the symbol and selector names in the compiled files, so it also sees what a Swift package brings in. The list is a copy of [Apple's list](https://developer.apple.com/documentation/bundleresources/app-privacy-configuration/nsprivacyaccessedapitypes/nsprivacyaccessedapitype) as of 21 December 2026, in `apps/ios/JRStationsMapTests/PrivacyManifest.swift`. Apple changes the list now and then.
 
 The check cannot tell whether data leaves the device. A change that sends anything about the person to a server, adds analytics or crash reporting, or adds a package that does, has to update `NSPrivacyCollectedDataTypes` and the answers below by hand.
 

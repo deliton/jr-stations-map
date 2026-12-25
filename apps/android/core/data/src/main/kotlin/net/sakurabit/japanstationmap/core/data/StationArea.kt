@@ -7,7 +7,7 @@ data class StationArea(val south: Double, val north: Double, val west: Double, v
         south = region.center.latitude - region.latitudeSpan / 2,
         north = region.center.latitude + region.latitudeSpan / 2,
         west = region.center.longitude - region.longitudeSpan / 2,
-        east = region.center.longitude + region.longitudeSpan / 2,
+        east = region.center.longitude + region.longitudeSpan / 2
     )
 
     fun widened(by: Double): StationArea {
@@ -16,6 +16,5 @@ data class StationArea(val south: Double, val north: Double, val west: Double, v
         return StationArea(south - height, north + height, west - width, east + width)
     }
 
-    operator fun contains(point: Coordinate): Boolean =
-        point.latitude in south..north && point.longitude in west..east
+    operator fun contains(point: Coordinate): Boolean = point.latitude in south..north && point.longitude in west..east
 }

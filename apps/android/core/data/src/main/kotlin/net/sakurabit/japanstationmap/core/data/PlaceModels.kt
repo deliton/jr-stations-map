@@ -9,7 +9,7 @@ data class Photo(
     val height: Int,
     val author: String,
     val license: String,
-    val sourceUrl: String?,
+    val sourceUrl: String?
 )
 
 data class PlaceSummary(
@@ -22,7 +22,7 @@ data class PlaceSummary(
     val stops: Int?,
     val via: LocalizedText? = null,
     val ferryMinutes: Int? = null,
-    val photo: Photo? = null,
+    val photo: Photo? = null
 )
 
 data class PlaceStation(val station: StationSummary, val walkMinutes: Int, val ferryMinutes: Int? = null) {
@@ -46,7 +46,7 @@ data class PlaceDetail(
     val dataSource: String? = null,
     val photos: List<Photo> = emptyList(),
     val stations: List<PlaceStation> = emptyList(),
-    val sources: List<TextSource> = emptyList(),
+    val sources: List<TextSource> = emptyList()
 )
 
 data class MapPlaceRecord(
@@ -55,7 +55,7 @@ data class MapPlaceRecord(
     val name: LocalizedText,
     val coordinate: Coordinate,
     val isLandmark: Boolean,
-    val walkMinutes: Int?,
+    val walkMinutes: Int?
 ) {
     val kind: PlaceKind get() = PlaceKind.of(category)
 }

@@ -4,7 +4,7 @@ internal class PlaceQueries(
     private val database: StationConnection,
     private val cache: LibraryCache,
     private val stations: StationQueries,
-    private val history: HistoryQueries,
+    private val history: HistoryQueries
 ) {
     private fun column(name: String, table: String, prefix: String = ""): String {
         val columns = cache.value(LibraryKey.Columns(table)) { database.columns(table) }
@@ -39,7 +39,7 @@ internal class PlaceQueries(
         stops = row.optionalInteger(8),
         via = row.optionalText(9)?.let { LocalizedText.of(it, row.optionalText(10)) },
         ferryMinutes = row.optionalInteger(21),
-        photo = StationQueries.photo(row, first = 11),
+        photo = StationQueries.photo(row, first = 11)
     )
 
     fun place(id: String): PlaceDetail? {
@@ -51,7 +51,7 @@ internal class PlaceQueries(
         return database.first(sql, listOf(id), ::detail)?.copy(
             photos = stations.photos("place", id),
             stations = nearestStations(id),
-            sources = history.sources("place", id),
+            sources = history.sources("place", id)
         )
     }
 
@@ -71,7 +71,7 @@ internal class PlaceQueries(
             history = text(14),
             notes = text(16),
             website = row.optionalText(18)?.let(WebAddress::website),
-            dataSource = row.optionalText(19),
+            dataSource = row.optionalText(19)
         )
     }
 
@@ -106,7 +106,7 @@ internal class PlaceQueries(
                 name = LocalizedText.of(row.text(4), row.optionalText(5)),
                 coordinate = Coordinate(row.real(2), row.real(3)),
                 isLandmark = row.integer(6) == 1,
-                walkMinutes = row.optionalInteger(7),
+                walkMinutes = row.optionalInteger(7)
             )
         }
     }

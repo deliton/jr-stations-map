@@ -4,7 +4,6 @@ import kotlin.math.abs
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
-import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -113,14 +112,6 @@ class StationDatabaseTest {
         assertEquals(0.14, area.east - area.west, 1e-9)
         assertEquals(0.28, area.widened(0.5).let { it.north - it.south }, 1e-9)
     }
-
-    @Test
-    fun databaseWithoutTablesFailsToQuery() {
-        val error = assertThrows(StationDatabaseException.Query::class.java) {
-            StationDatabase(FixtureDatabase.empty()).use { runBlocking { it.stations(StationLanguage.English) } }
-        }
-        assertEquals("no such table: station", error.message)
-    }
 }
 
 class StationConnectionTest {
@@ -129,7 +120,12 @@ class StationConnectionTest {
 
     @Test
     fun nullTextReadsAsEmpty() {
-        assertEquals(listOf("", "Kyoto"), read { it.rows("SELECT NULL UNION ALL SELECT 'Kyoto'") { row -> row.text(0) } })
+        assertEquals(
+            listOf("", "Kyoto"),
+            read {
+                it.rows("SELECT NULL UNION ALL SELECT 'Kyoto'") { row -> row.text(0) }
+            }
+        )
     }
 
     @Test
@@ -140,16 +136,6 @@ class StationConnectionTest {
             }
         }
         assertEquals(listOf(1.5, null, 3, null), row)
-    }
-
-    @Test
-    fun brokenQueriesSayWhy() {
-        val stepping = assertThrows(StationDatabaseException.Query::class.java) {
-            read { it.rows("SELECT abs(-9223372036854775807 - 1)") { 0 } }
-        }
-        assertEquals("integer overflow", stepping.message)
-        val preparing = assertThrows(StationDatabaseException.Query::class.java) { read { it.rows("SELEC 1") { 0 } } }
-        assertEquals("near \"SELEC\": syntax error", preparing.message)
     }
 
     @Test

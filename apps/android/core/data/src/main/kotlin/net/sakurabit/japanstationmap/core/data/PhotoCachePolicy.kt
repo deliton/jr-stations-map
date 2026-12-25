@@ -8,14 +8,14 @@ data class PhotoCachePolicy(
     val lifetime: Duration,
     val downloadsToKeep: Int,
     val permanentByteLimit: Long,
-    val forgetAfter: Duration,
+    val forgetAfter: Duration
 ) {
     companion object {
         val standard = PhotoCachePolicy(
             lifetime = 3.days,
             downloadsToKeep = 3,
             permanentByteLimit = 200L * 1024 * 1024,
-            forgetAfter = 30.days,
+            forgetAfter = 30.days
         )
     }
 }
@@ -25,7 +25,7 @@ data class PhotoCacheEntry(
     val savedAt: Long?,
     val lastUsed: Long,
     val bytes: Int,
-    val isPermanent: Boolean,
+    val isPermanent: Boolean
 ) {
     val hasFile: Boolean get() = savedAt != null
 

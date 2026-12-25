@@ -12,7 +12,7 @@ internal class LineQueries(private val database: StationConnection, private val 
                 line = line(row),
                 stops = emptyList(),
                 symbol = row.optionalText(11),
-                isPopularName = row.text(12) == "popular",
+                isPopularName = row.text(12) == "popular"
             )
         } ?: return null
         val stops = stops(id)
@@ -21,7 +21,7 @@ internal class LineQueries(private val database: StationConnection, private val 
             sections = sections(id),
             covering = lines(coveringIds(stops)),
             branchNames = branchNames(stops),
-            shape = shape(id),
+            shape = shape(id)
         )
         val trace = trace(profile)
         return profile.copy(trace = trace.copy(nearby = network(trace, besides = id)))
@@ -42,7 +42,7 @@ internal class LineQueries(private val database: StationConnection, private val 
                 branch = row.optionalText(10),
                 coveredBy = row.optionalText(11),
                 junction = row.optionalText(12),
-                rejoins = row.optionalText(13),
+                rejoins = row.optionalText(13)
             )
         }
     }
@@ -66,7 +66,7 @@ internal class LineQueries(private val database: StationConnection, private val 
                 sequence = row.integer(0),
                 line = line(row, first = 5),
                 start = LocalizedText.of(row.text(1), row.optionalText(2)),
-                end = LocalizedText.of(row.text(3), row.optionalText(4)),
+                end = LocalizedText.of(row.text(3), row.optionalText(4))
             )
         }
     }
@@ -153,7 +153,7 @@ internal class LineQueries(private val database: StationConnection, private val 
             kind = LineKind.of(row.text(first + 4)),
             operatorName = LocalizedText.of(row.text(first + 5), row.optionalText(first + 6)),
             towardStart = LocalizedText.either(row.optionalText(first + 7), row.optionalText(first + 8)),
-            towardEnd = LocalizedText.either(row.optionalText(first + 9), row.optionalText(first + 10)),
+            towardEnd = LocalizedText.either(row.optionalText(first + 9), row.optionalText(first + 10))
         )
 
         fun coveringIds(stops: List<LineStop>): List<String> = stops.mapNotNull { it.coveredBy }.distinct()

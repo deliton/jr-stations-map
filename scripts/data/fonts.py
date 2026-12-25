@@ -6,10 +6,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "fonts"
-TARGET = ROOT / "JRStationsMap" / "Resources" / "Fonts"
-DATABASE = ROOT / "JRStationsMap" / "Stations" / "jr-stations.sqlite"
-CATALOGS = sorted((ROOT / "JRStationsMap" / "Localization").glob("*.xcstrings"))
-SWIFT = ROOT / "JRStationsMap"
+TARGET = ROOT / "apps" / "ios" / "JRStationsMap" / "Resources" / "Fonts"
+DATABASE = ROOT / "database" / "jr-stations.sqlite"
+CATALOGS = sorted((ROOT / "apps" / "ios" / "JRStationsMap" / "Localization").glob("*.xcstrings"))
+SWIFT = ROOT / "apps" / "ios" / "JRStationsMap"
 SUBSET_FONTS = ("NotoSansJP-Bold.ttf", "NotoSansJP-Medium.ttf")
 COVERAGE = SOURCE / "NotoSansJP-coverage.txt"
 

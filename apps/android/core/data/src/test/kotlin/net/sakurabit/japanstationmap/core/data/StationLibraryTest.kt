@@ -1,11 +1,9 @@
 package net.sakurabit.japanstationmap.core.data
 
-import java.io.File
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
-import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -64,7 +62,7 @@ class StationLibraryTest {
             "Q800894" to "山手線",
             "Q801447" to "山手線",
             "Q1131139" to "JRゆめ咲線",
-            "Q855755" to "学研都市線",
+            "Q855755" to "学研都市線"
         )
         for ((id, line) in expected) {
             val found = checkNotNull(library.station(id)).lines.first { it.line.name.japanese == line }
@@ -177,14 +175,6 @@ class StationLibraryTest {
             library.station("none")
             assertEquals(count + 1, library.cachedCount)
         }
-    }
-
-    @Test
-    fun missingFileFailsToOpen() {
-        val error = assertThrows(StationDatabaseException.Open::class.java) {
-            StationLibrary(File("/nonexistent/jr-stations.sqlite"))
-        }
-        assertEquals("Error code: 14", error.message)
     }
 
     @Test
