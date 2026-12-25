@@ -3,7 +3,7 @@ package net.sakurabit.japanstationmap.core.data
 internal class SearchQueries(
     private val database: StationConnection,
     private val lines: LineQueries,
-    private val places: PlaceQueries,
+    private val places: PlaceQueries
 ) {
     fun search(query: String): SearchResults {
         val search = SearchQuery(query)
@@ -14,7 +14,7 @@ internal class SearchQueries(
             stations = stations,
             lines = lines(values),
             places = places(values),
-            stationLines = lines.serving(stations.map { it.id }),
+            stationLines = lines.serving(stations.map { it.id })
         )
     }
 
@@ -63,7 +63,7 @@ internal class SearchQueries(
                 category = row.text(1),
                 name = LocalizedText.of(row.text(2), row.optionalText(3)),
                 city = LocalizedText.either(row.optionalText(4), row.optionalText(5)),
-                coordinate = Coordinate(row.real(6), row.real(7)),
+                coordinate = Coordinate(row.real(6), row.real(7))
             )
         }
     }

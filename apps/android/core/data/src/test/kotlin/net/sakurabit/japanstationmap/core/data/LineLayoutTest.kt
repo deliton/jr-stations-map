@@ -54,7 +54,7 @@ class LineLayoutTest {
             stop(1, "A").copy(coveredBy = LineSampleStops.KYOTO_ID),
             stop(2, "B"),
             stop(3, "C").copy(coveredBy = LineSampleStops.KYOTO_ID),
-            stop(4, "D").copy(coveredBy = "unknown"),
+            stop(4, "D").copy(coveredBy = "unknown")
         )
         val profile = LineProfile(LineSample.tokaidoLine, stops, covering = listOf(LineSample.kyotoLine))
         val stretches = LineLayout.stretches(profile)

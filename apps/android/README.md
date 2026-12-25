@@ -34,7 +34,9 @@ Except for `:app`, the modules are empty for now. `build-logic/` holds the setti
 
 ## The database
 
-The app bundles the same station database as the iPhone app, and git keeps a single copy. `jr.database` in `gradle.properties` says where it is. The build copies it into the assets of `:core:data`.
+The app bundles the same station database as the iPhone app, and git keeps a single copy. `jr.database` in `gradle.properties` says where it is. The build copies it into the assets of `:core:data`. SQLite cannot read inside an app package, so the phone copies the file once to its private storage on the first start, and again only when an update brings another database: a short version, made from the file's contents, names the copy. The app carries its own SQLite, because Android's has no FTS5, which the search needs.
+
+`:core:data` answers in the same words as the iPhone app: `StationDatabase`, `StationLibrary`, `LineTrace` and `LineLayout` follow the Swift files of the same names, with the same SQL. A change to a query belongs in both.
 
 ## Checks
 

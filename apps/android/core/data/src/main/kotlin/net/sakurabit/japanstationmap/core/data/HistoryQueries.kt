@@ -6,7 +6,7 @@ internal class HistoryQueries(private val database: StationConnection) {
         glossary = glossary(stationId),
         sources = sources("station", stationId),
         town = town(stationId),
-        story = story(stationId),
+        story = story(stationId)
     )
 
     private fun events(owner: String, id: String): List<HistoryEvent> {
@@ -25,7 +25,7 @@ internal class HistoryQueries(private val database: StationConnection) {
             GlossaryEntry(
                 term = LocalizedText.of(row.text(0), row.optionalText(1)),
                 reading = row.optionalText(2),
-                explanation = LocalizedText.of(row.text(3), row.optionalText(4)),
+                explanation = LocalizedText.of(row.text(3), row.optionalText(4))
             )
         }
     }
@@ -39,7 +39,7 @@ internal class HistoryQueries(private val database: StationConnection) {
             StationStory.of(
                 title = LocalizedText.either(row.optionalText(0), row.optionalText(1)),
                 intro = LocalizedText.either(row.optionalText(2), row.optionalText(3)),
-                today = LocalizedText.either(row.optionalText(4), row.optionalText(5)),
+                today = LocalizedText.either(row.optionalText(4), row.optionalText(5))
             )
         }
     }
@@ -51,7 +51,7 @@ internal class HistoryQueries(private val database: StationConnection) {
             TownHighlight(
                 title = LocalizedText.either(row.optionalText(3), row.optionalText(4)),
                 text = LocalizedText.of(row.text(0), row.optionalText(1)),
-                sourceId = row.text(2),
+                sourceId = row.text(2)
             )
         }
     }
@@ -81,7 +81,7 @@ internal class HistoryQueries(private val database: StationConnection) {
                 historyUrl = WebAddress.of(row.text(3)),
                 license = row.text(4),
                 licenseUrl = WebAddress.of(row.text(5)),
-                notice = LocalizedText.of(row.text(6), row.optionalText(7)),
+                notice = LocalizedText.of(row.text(6), row.optionalText(7))
             )
         }
     }

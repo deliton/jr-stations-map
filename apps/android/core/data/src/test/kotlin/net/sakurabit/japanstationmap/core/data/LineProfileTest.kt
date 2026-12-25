@@ -122,7 +122,9 @@ class LineProfileTest {
     @Test
     fun bothBranchesOfTheNaritaLineLeaveFromNarita() {
         val profile = profile("Q1070027-jr-east")
-        val groups = TracePlanner.stationRuns(profile).map { group -> group.map { run -> run.map { it.name.japanese } } }
+        val groups = TracePlanner.stationRuns(profile).map { group ->
+            group.map { run -> run.map { it.name.japanese } }
+        }
         assertEquals(3, groups.size)
         assertEquals(listOf(listOf("成田駅", "空港第2ビル駅", "成田空港駅")), groups[1])
         assertEquals("成田駅", groups[2].first().first())
@@ -141,7 +143,12 @@ class LineProfileTest {
 
     @Test
     fun linesAskedByIdComeBackInTheSameOrder() {
-        assertEquals(listOf(SUIGUN, KYOTO_LINE), library.lines.lines(listOf(SUIGUN, "missing", KYOTO_LINE)).map { it.id })
+        assertEquals(
+            listOf(SUIGUN, KYOTO_LINE),
+            library.lines.lines(listOf(SUIGUN, "missing", KYOTO_LINE)).map {
+                it.id
+            }
+        )
         assertTrue(library.lines.lines(emptyList()).isEmpty())
         assertTrue(library.lines.branchNames(emptyList()).isEmpty())
     }

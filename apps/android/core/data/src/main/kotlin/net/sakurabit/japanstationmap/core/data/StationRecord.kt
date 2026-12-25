@@ -9,5 +9,5 @@ data class StationRecord(
     val link: List<Coordinate> = emptyList(),
     val clearance: Double = Double.POSITIVE_INFINITY,
     val isShinkansenStop: Boolean = false,
-    val tagClearance: Double = 0.0,
+    val tagClearance: Double = 0.0
 )

@@ -98,7 +98,7 @@ class TracePlannerTest {
             junction,
             Grid.station("A", 1_000.0),
             Grid.station("B", 2_000.0),
-            Grid.station("C", 2_500.0),
+            Grid.station("C", 2_500.0)
         )
         assertEquals(listOf(listOf("J", "A", "B", "C")), ids(line, 1.0))
         assertTrue(ids(emptyList(), 1.0).isEmpty())
@@ -111,7 +111,7 @@ class TracePlannerTest {
             junction,
             Grid.station("A", -3_000.0),
             Grid.station("B", 2_000.0),
-            Grid.station("C", 3_000.0),
+            Grid.station("C", 3_000.0)
         )
         assertEquals(listOf(listOf("J", "A"), listOf("J", "B", "C")), ids(spurs, 1.0))
     }
@@ -192,7 +192,7 @@ class TraceLinkerTest {
         val far = run(
             Grid.station("K", 20_000.0),
             Grid.station("D", 59_000.0, 3_000.0),
-            Grid.station("C", 60_000.0, 3_000.0),
+            Grid.station("C", 60_000.0, 3_000.0)
         )
         val apart = TraceLinker.linked(listOf(listOf(main), listOf(first), listOf(far)), track(TraceLegKind.Own))
         assertEquals(listOf(main, first, far), apart)
@@ -203,7 +203,7 @@ class TraceLinkerTest {
         val round = run(
             Grid.station("J", 5_000.0),
             Grid.station("B", 8_000.0, 3_000.0),
-            Grid.station("K", 20_000.0),
+            Grid.station("K", 20_000.0)
         )
         val other = run(Grid.station("A", 0.0), Grid.station("D", 21_000.0, 3_000.0))
         val runs = TraceLinker.linked(listOf(listOf(main), listOf(round), listOf(other)), track(TraceLegKind.Own))

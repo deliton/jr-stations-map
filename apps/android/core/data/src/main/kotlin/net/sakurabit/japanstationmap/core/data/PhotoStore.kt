@@ -21,7 +21,7 @@ class PhotoStore(
     private val directory: File,
     private val policy: PhotoCachePolicy = PhotoCachePolicy.standard,
     private val now: () -> Long = System::currentTimeMillis,
-    private val fetch: PhotoFetch,
+    private val fetch: PhotoFetch
 ) {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val mutex = Mutex()
@@ -88,7 +88,7 @@ class PhotoStore(
             savedAt = date,
             lastUsed = date,
             bytes = data.size,
-            isPermanent = entries[name]?.isPermanent == true || downloads >= policy.downloadsToKeep,
+            isPermanent = entries[name]?.isPermanent == true || downloads >= policy.downloadsToKeep
         )
         limitPermanentFiles()
         saveIndex()
@@ -109,25 +109,23 @@ class PhotoStore(
         entries.computeIfPresent(name) { _, entry -> entry.copy(savedAt = null, bytes = 0) }
     }
 
-    private fun saved(name: String): ByteArray? =
-        try {
-            file(name).readBytes()
-        } catch (_: IOException) {
-            null
-        }
+    private fun saved(name: String): ByteArray? = try {
+        file(name).readBytes()
+    } catch (_: IOException) {
+        null
+    }
 
     private fun saveIndex() {
         write(PhotoIndex.text(entries).encodeToByteArray(), PhotoIndex.NAME)
     }
 
-    private fun write(data: ByteArray, name: String): Boolean =
-        try {
-            val draft = file("$name.part")
-            draft.writeBytes(data)
-            draft.renameTo(file(name))
-        } catch (_: IOException) {
-            false
-        }
+    private fun write(data: ByteArray, name: String): Boolean = try {
+        val draft = file("$name.part")
+        draft.writeBytes(data)
+        draft.renameTo(file(name))
+    } catch (_: IOException) {
+        false
+    }
 
     private fun file(name: String): File = File(directory, name)
 }

@@ -2,7 +2,7 @@ package net.sakurabit.japanstationmap.core.data
 
 enum class LineKind {
     Conventional,
-    Shinkansen,
+    Shinkansen
     ;
 
     companion object {
@@ -17,7 +17,7 @@ data class LineSummary(
     val kind: LineKind,
     val operatorName: LocalizedText,
     val towardStart: LocalizedText?,
-    val towardEnd: LocalizedText?,
+    val towardEnd: LocalizedText?
 ) {
     val direction: LocalizedText
         get() {
@@ -38,7 +38,7 @@ data class LineStop(
     val branch: String? = null,
     val coveredBy: String? = null,
     val junction: String? = null,
-    val rejoins: String? = null,
+    val rejoins: String? = null
 ) {
     val id: String get() = "$sequence ${station.id}"
     val leaves: String? get() = junction ?: branch
@@ -57,5 +57,5 @@ data class LineProfile(
     val covering: List<LineSummary> = emptyList(),
     val branchNames: Map<String, LocalizedText> = emptyMap(),
     val shape: List<String> = emptyList(),
-    val trace: LineTrace = LineTrace(),
+    val trace: LineTrace = LineTrace()
 )
