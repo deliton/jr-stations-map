@@ -58,36 +58,3 @@ jobs:
           git commit -m "Lab pictures"
           git pull --no-edit --no-rebase origin ${{ github.ref_name }}
           git push origin HEAD:${{ github.ref_name }}
-  checks:
-    if: "!startsWith(github.event.head_commit.message, 'Lab pictures')"
-    runs-on: ubuntu-24.04
-    timeout-minutes: 40
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-java@v5
-        with:
-          distribution: temurin
-          java-version: "21"
-          cache: gradle
-      - name: Verify
-        env:
-          BASE: origin/feature/android-design-0u6xkj
-        run: scripts/verify-android.sh > "$RUNNER_TEMP/verify.txt" 2>&1
-      - name: Keep
-        if: always()
-        run: |
-          mkdir -p lab/checks
-          grep -E "^e: |^w: |FAILED|rror|arning|What went wrong|Test.*>|coverage|%|\.kt" -A3 "$RUNNER_TEMP/verify.txt" | head -400 > lab/checks/verify.txt || true
-          tail -60 "$RUNNER_TEMP/verify.txt" >> lab/checks/verify.txt
-          cp build/android/coverage.json lab/checks/ || true
-          cp apps/android/feature/map/build/reports/lint-results-debug.txt lab/checks/lint-map.txt || true
-          cp apps/android/core/location/build/reports/lint-results-debug.txt lab/checks/lint-location.txt || true
-          (cd apps/android/feature/map/build/reports/snapshots && ls -la) > lab/checks/snapshots.txt || true
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f lab
-          git commit -m "Lab pictures"
-          git pull --no-edit --no-rebase origin ${{ github.ref_name }}
-          git push origin HEAD:${{ github.ref_name }}
