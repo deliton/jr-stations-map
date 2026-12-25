@@ -1,57 +1,54 @@
-Problem found: Kotlin compiler error (id: compiler-error, in kotlin > compiler:error)
+> Task :feature:map:compileDebugAndroidTestKotlin FAILED
+Problem found: Kotlin compiler: ACCIDENTAL_OVERRIDE (id: ACCIDENTAL_OVERRIDE, in kotlin > compiler:error)
   Kotlin compiler error
-    warnings found and -Werror specified
+    Accidental override: The following declarations have the same JVM signature (wait(J)V):
+        fun wait(millis: Long): Unit defined in net.sakurabit.japanstationmap.feature.map.MapPicturesTest
+    Location: /home/runner/work/jr-stations-map/jr-stations-map/apps/android/feature/map/src/androidTest/kotlin/net/sakurabit/japanstationmap/feature/map/MapPicturesTest.kt:128
 
-> Task :feature:map:compileDebugKotlin FAILED
-
-[Incubating] Problems report is available at: file:///home/runner/work/jr-stations-map/jr-stations-map/apps/android/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
 --
 * What went wrong:
-Execution failed for task ':feature:map:compileDebugKotlin' (registered by plugin 'com.android.internal.library').
+Execution failed for task ':feature:map:compileDebugAndroidTestKotlin' (registered by plugin 'com.android.internal.library').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler error
+   > Kotlin compiler: ACCIDENTAL_OVERRIDE
        Kotlin compiler error
-         warnings found and -Werror specified
+         Accidental override: The following declarations have the same JVM signature (wait(J)V):
+             fun wait(millis: Long): Unit defined in net.sakurabit.japanstationmap.feature.map.MapPicturesTest
+         Location: /home/runner/work/jr-stations-map/jr-stations-map/apps/android/feature/map/src/androidTest/kotlin/net/sakurabit/japanstationmap/feature/map/MapPicturesTest.kt:128
 
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
 --
-BUILD FAILED in 3m 26s
-107 actionable tasks: 95 executed, 12 from cache
-> Task :feature:map:mergeDebugAndroidTestJniLibFolders
-> Task :feature:map:mergeDebugAndroidTestNativeLibs
-
-> Task :feature:map:stripDebugAndroidTestDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libmaplibre.so, libsqliteJni.so. Run with --info option to learn more.
-
-> Task :feature:map:processDebugAndroidTestResources
-> Task :feature:map:validateSigningDebugAndroidTest
-> Task :feature:map:writeDebugAndroidTestSigningConfigVersions
+BUILD FAILED in 2m 39s
+112 actionable tasks: 100 executed, 12 from cache
 > Task :core:design:compileDebugJavaWithJavac NO-SOURCE
 > Task :core:design:compressDebugJavaRes
 > Task :core:design:bundleLibCompileToJarDebug
 > Task :core:design:bundleLibRuntimeToDirDebug
-
 > Task :feature:map:compileDebugKotlin
-Problem found: Kotlin compiler error (id: compiler-error, in kotlin > compiler:error)
-  Kotlin compiler error
-    warnings found and -Werror specified
+> Task :feature:map:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:map:compressDebugJavaRes
+> Task :feature:map:bundleLibCompileToJarDebug
+> Task :feature:map:bundleLibRuntimeToDirDebug
 
-> Task :feature:map:compileDebugKotlin FAILED
+> Task :feature:map:compileDebugAndroidTestKotlin FAILED
+Problem found: Kotlin compiler: ACCIDENTAL_OVERRIDE (id: ACCIDENTAL_OVERRIDE, in kotlin > compiler:error)
+  Kotlin compiler error
+    Accidental override: The following declarations have the same JVM signature (wait(J)V):
+        fun wait(millis: Long): Unit defined in net.sakurabit.japanstationmap.feature.map.MapPicturesTest
+    Location: /home/runner/work/jr-stations-map/jr-stations-map/apps/android/feature/map/src/androidTest/kotlin/net/sakurabit/japanstationmap/feature/map/MapPicturesTest.kt:128
+
+> Task :feature:map:mergeLibDexDebugAndroidTest
 
 [Incubating] Problems report is available at: file:///home/runner/work/jr-stations-map/jr-stations-map/apps/android/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
 
 * What went wrong:
-Execution failed for task ':feature:map:compileDebugKotlin' (registered by plugin 'com.android.internal.library').
+Execution failed for task ':feature:map:compileDebugAndroidTestKotlin' (registered by plugin 'com.android.internal.library').
 > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler error
+   > Kotlin compiler: ACCIDENTAL_OVERRIDE
        Kotlin compiler error
-         warnings found and -Werror specified
+         Accidental override: The following declarations have the same JVM signature (wait(J)V):
+             fun wait(millis: Long): Unit defined in net.sakurabit.japanstationmap.feature.map.MapPicturesTest
+         Location: /home/runner/work/jr-stations-map/jr-stations-map/apps/android/feature/map/src/androidTest/kotlin/net/sakurabit/japanstationmap/feature/map/MapPicturesTest.kt:128
 
 * Try:
 > Run with --stacktrace option to get the stack trace.
@@ -59,5 +56,5 @@ Execution failed for task ':feature:map:compileDebugKotlin' (registered by plugi
 > Run with --scan to get full insights from a Build Scan (powered by Develocity).
 > Get more help at https://help.gradle.org.
 
-BUILD FAILED in 3m 26s
-107 actionable tasks: 95 executed, 12 from cache
+BUILD FAILED in 2m 39s
+112 actionable tasks: 100 executed, 12 from cache
