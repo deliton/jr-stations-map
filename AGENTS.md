@@ -22,7 +22,7 @@ These rules apply to every agent and person who changes this repository. The ful
 
 - No code comments, in Swift, Kotlin, scripts or workflows. Explanations go in the PR description or in `docs/`.
 - Put logic where a unit test can reach it. A function stays at or under cyclomatic complexity 10, 40 lines and 5 parameters.
-- Every screen or user flow of the iPhone app has an XCUITest, and every file it ships is listed in `quality/e2e-map.json`: under a feature (with its UI tests), under `fullSuite` or under `noUiImpact`. A new UI test class lives in `JRStationsMapUITests/<ClassName>.swift` and belongs to exactly one feature.
+- Every screen or user flow of the iPhone app has an XCUITest, and every file it ships is listed in `quality/e2e-map.json`: under a feature (with its UI tests), under `fullSuite` or under `noUiImpact`. A new UI test class lives in `apps/ios/JRStationsMapUITests/<ClassName>.swift` and belongs to exactly one feature.
 - Use accessibility identifiers (`screen.element`) for anything a UI test touches.
 
 ## Before you open or update a PR

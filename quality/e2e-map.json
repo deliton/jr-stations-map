@@ -1,22 +1,22 @@
 {
   "uiTestTarget": "JRStationsMapUITests",
-  "uiTestDir": "JRStationsMapUITests",
+  "uiTestDir": "apps/ios/JRStationsMapUITests",
   "uiTestSupport": [
-    "JRStationsMapUITests/Support/**"
+    "apps/ios/JRStationsMapUITests/Support/**"
   ],
   "fullSuite": [
-    "JRStationsMap.xcodeproj/**",
-    "JRStationsMap/JRStationsMapApp.swift",
-    "JRStationsMap/AppRoot.swift",
-    "JRStationsMap/Assets.xcassets/**",
-    "JRStationsMap/Data/**",
-    "JRStationsMap/Screens/Home/**",
-    "JRStationsMap/Screens/Shared/**",
-    "JRStationsMap/Loading/**",
-    "JRStationsMap/Animation/**",
-    "JRStationsMap/Navigation/**",
-    "JRStationsMap/App/**",
-    "JRStationsMapUITests/Support/**",
+    "apps/ios/JRStationsMap.xcodeproj/**",
+    "apps/ios/JRStationsMap/JRStationsMapApp.swift",
+    "apps/ios/JRStationsMap/AppRoot.swift",
+    "apps/ios/JRStationsMap/Assets.xcassets/**",
+    "apps/ios/JRStationsMap/Data/**",
+    "apps/ios/JRStationsMap/Screens/Home/**",
+    "apps/ios/JRStationsMap/Screens/Shared/**",
+    "apps/ios/JRStationsMap/Loading/**",
+    "apps/ios/JRStationsMap/Animation/**",
+    "apps/ios/JRStationsMap/Navigation/**",
+    "apps/ios/JRStationsMap/App/**",
+    "apps/ios/JRStationsMapUITests/Support/**",
     "quality/e2e-map.json",
     ".github/workflows/quality.yml",
     ".github/workflows/nightly.yml",
@@ -29,8 +29,9 @@
     "home": {
       "description": "Launch, the home station map and its station and area sheets",
       "sources": [
-        "JRStationsMap/ContentView.swift",
-        "JRStationsMap/Stations/**"
+        "apps/ios/JRStationsMap/ContentView.swift",
+        "apps/ios/JRStationsMap/Stations/**",
+        "database/**"
       ],
       "uiTests": [
         "HomeScreenUITests",
@@ -46,10 +47,10 @@
     "playbook": {
       "description": "Design system components and the Prefire playbook catalog",
       "sources": [
-        "JRStationsMap/DesignSystem/**",
-        "JRStationsMap/Resources/**",
-        "JRStationsMap/Info.plist",
-        ".prefire.yml"
+        "apps/ios/JRStationsMap/DesignSystem/**",
+        "apps/ios/JRStationsMap/Resources/**",
+        "apps/ios/JRStationsMap/Info.plist",
+        "apps/ios/.prefire.yml"
       ],
       "uiTests": [
         "PlaybookUITests"
@@ -58,9 +59,10 @@
     "localization": {
       "description": "Japanese as the base language with English translations",
       "sources": [
-        "JRStationsMap/Localization/**",
-        "JRStationsMap/ContentView.swift",
-        "JRStationsMap/Stations/**"
+        "apps/ios/JRStationsMap/Localization/**",
+        "apps/ios/JRStationsMap/ContentView.swift",
+        "apps/ios/JRStationsMap/Stations/**",
+        "database/**"
       ],
       "uiTests": [
         "LocalizationUITests"
@@ -69,11 +71,12 @@
     "location": {
       "description": "The person's position: opening on the nearest station, the marker, going back to it, distances",
       "sources": [
-        "JRStationsMap/Location/**",
-        "JRStationsMap/Stations/**",
-        "JRStationsMap/Screens/Onboarding/**",
-        "JRStationsMap/DesignSystem/Components/UserLocation.swift",
-        "JRStationsMap/DesignSystem/Foundations/Motion.swift"
+        "apps/ios/JRStationsMap/Location/**",
+        "apps/ios/JRStationsMap/Stations/**",
+        "database/**",
+        "apps/ios/JRStationsMap/Screens/Onboarding/**",
+        "apps/ios/JRStationsMap/DesignSystem/Components/UserLocation.swift",
+        "apps/ios/JRStationsMap/DesignSystem/Foundations/Motion.swift"
       ],
       "uiTests": [
         "LocationUITests",
@@ -83,7 +86,7 @@
     "onboarding": {
       "description": "Splash, the location permission screen and remembering the choice",
       "sources": [
-        "JRStationsMap/Screens/Onboarding/**"
+        "apps/ios/JRStationsMap/Screens/Onboarding/**"
       ],
       "uiTests": [
         "OnboardingUITests"
@@ -92,7 +95,7 @@
     "search": {
       "description": "Search for stations, lines and places, with recent searches",
       "sources": [
-        "JRStationsMap/Screens/Search/**"
+        "apps/ios/JRStationsMap/Screens/Search/**"
       ],
       "uiTests": [
         "SearchUITests"
@@ -101,7 +104,7 @@
     "history": {
       "description": "The History tab of a station: header, timeline, glossary and curiosities",
       "sources": [
-        "JRStationsMap/Screens/History/**"
+        "apps/ios/JRStationsMap/Screens/History/**"
       ],
       "uiTests": [
         "HistoryScreenUITests"
@@ -110,7 +113,7 @@
     "station": {
       "description": "The station screen and its tabs",
       "sources": [
-        "JRStationsMap/Screens/Station/**"
+        "apps/ios/JRStationsMap/Screens/Station/**"
       ],
       "uiTests": [
         "StationScreenUITests",
@@ -120,7 +123,7 @@
     "explore": {
       "description": "Things to do near a station, by category, with walking time or stops",
       "sources": [
-        "JRStationsMap/Screens/Explore/**"
+        "apps/ios/JRStationsMap/Screens/Explore/**"
       ],
       "uiTests": [
         "ExploreUITests"
@@ -129,7 +132,7 @@
     "place": {
       "description": "The place screen",
       "sources": [
-        "JRStationsMap/Screens/Place/**"
+        "apps/ios/JRStationsMap/Screens/Place/**"
       ],
       "uiTests": [
         "PlaceScreenUITests",
@@ -139,7 +142,7 @@
     "line": {
       "description": "A line and its stations in order",
       "sources": [
-        "JRStationsMap/Screens/Line/**"
+        "apps/ios/JRStationsMap/Screens/Line/**"
       ],
       "uiTests": [
         "LineScreenUITests"
@@ -148,7 +151,7 @@
     "credits": {
       "description": "The data sources and credits screen",
       "sources": [
-        "JRStationsMap/Screens/Credits/**"
+        "apps/ios/JRStationsMap/Screens/Credits/**"
       ],
       "uiTests": [
         "CreditsUITests"
@@ -160,22 +163,22 @@
     "apps/android/**",
     "LICENSE",
     ".gitignore",
-    ".swift-format",
-    ".swiftlint.yml",
+    "apps/ios/.swift-format",
+    "apps/ios/.swiftlint.yml",
     ".jscpd.json",
     "docs/**",
     ".claude/**",
     ".github/workflows/**",
-    "JRStationsMapTests/**",
+    "apps/ios/JRStationsMapTests/**",
     "quality/config.json",
     "scripts/quality/**",
     "scripts/verify-android.sh",
     "ruff.toml",
-    ".periphery.yml",
+    "apps/ios/.periphery.yml",
     ".shellcheckrc",
     "data/**",
     "scripts/data/**",
     "fonts/**",
-    "JRStationsMap/PrivacyInfo.xcprivacy"
+    "apps/ios/JRStationsMap/PrivacyInfo.xcprivacy"
   ]
 }
