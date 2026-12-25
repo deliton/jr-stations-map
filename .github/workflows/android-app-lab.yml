@@ -12,6 +12,21 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  copies:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: npx --yes "jscpd@5.4.4" --config .jscpd.json
+      - run: pip install -r scripts/quality/requirements.txt
+        if: "!cancelled()"
+      - run: shellcheck scripts/*.sh scripts/quality/*.sh
+        if: "!cancelled()"
+      - run: actionlint
+        if: "!cancelled()"
   checks:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
