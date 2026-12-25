@@ -6,7 +6,7 @@ The Android version of the iPhone app, written in Kotlin and Jetpack Compose. It
 
 - JDK 21
 - Android SDK with platform 37.2. Android Studio installs it, and the Gradle build downloads it when the SDK licenses are accepted
-- Android 8.0 (API 26) or later to run the app
+- Android 8.0 (API 26) or later to run the app. The map needs Vulkan 1.0. On a phone without it the app says that it can't draw the map and keeps the search and the pages.
 
 ## Build and run
 
