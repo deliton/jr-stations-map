@@ -109,11 +109,17 @@ jobs:
         run: |
           tail -20 build/android/phone/emulator.txt
           grep -E "AndroidRuntime|FATAL|ANR in" build/android/phone/logcat.txt | tail -80 || true
-          for p in build/android/phone/pictures/*.png; do
-            [ -f "$p" ] || continue
-            convert "$p" -resize 36% -quality 70 "${p%.png}.jpg"
-            echo "JPG $(basename "${p%.png}") $(base64 -w0 "${p%.png}.jpg")"
-          done
+          pip install -q pillow
+          python3 - <<'P'
+          import base64, glob, io, os
+          from PIL import Image
+          for path in sorted(glob.glob("build/android/phone/pictures/*.png")):
+              image = Image.open(path).convert("RGB")
+              image = image.resize((432, image.height * 432 // image.width), Image.LANCZOS)
+              out = io.BytesIO()
+              image.save(out, "JPEG", quality=78)
+              print("JPG", os.path.basename(path)[:-4], base64.b64encode(out.getvalue()).decode())
+          P
       - uses: actions/cache/save@v6
         if: "!cancelled()"
         with:
