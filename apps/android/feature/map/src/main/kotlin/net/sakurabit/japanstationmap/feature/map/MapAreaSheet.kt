@@ -1,10 +1,10 @@
 package net.sakurabit.japanstationmap.feature.map
 
-import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -49,30 +49,40 @@ private fun AreaHeader(
     town: LocalizedText,
     onClose: () -> Unit,
 ) {
-    val fit = TextFit(maxLines = if (isAccessibilitySize()) 2 else 1, minScale = SheetFrame.SMALLEST_NAME)
-    Row(horizontalArrangement = Arrangement.spacedBy(Space.pt10), verticalAlignment = Alignment.CenterVertically) {
-        LineOrStack(Space.pt10, Modifier.weight(1f)) {
-            JRText(
-                text = town.resolved(),
-                style = JRTextStyle.TitleSheet,
-                color = JRColor.Ink.color,
-                modifier = Modifier.semantics { heading() },
-                fit = fit,
-            )
-            JRText(
-                text = town.counterpart(),
-                style = JRTextStyle.JpSheet,
-                color = JRColor.Ink.color,
-                modifier = Modifier.semantics { hideFromAccessibility() },
-                fit = fit,
-            )
-        }
+    Row {
+        TownNames(town, Modifier.weight(1f).padding(end = Space.pt20).alignByBaseline())
         JRIconButton(
             icon = JRIcons.Close,
             label = stringResource(R.string.map_close),
             kind = JRIconButtonKind.plain,
             onClick = onClose,
-            modifier = Modifier.testTag("map.area.close"),
+            modifier = Modifier.testTag("map.area.close").alignBy { it.measuredHeight },
         )
     }
+}
+
+@Composable
+private fun TownNames(
+    town: LocalizedText,
+    modifier: Modifier,
+) {
+    val isLarge = isAccessibilitySize()
+    val fit = TextFit(maxLines = if (isLarge) 2 else 1, minScale = SheetFrame.SMALLEST_NAME)
+    val names: @Composable () -> Unit = {
+        JRText(
+            text = town.resolved(),
+            style = JRTextStyle.TitleSheet,
+            color = JRColor.Ink.color,
+            modifier = Modifier.semantics { heading() },
+            fit = fit,
+        )
+        JRText(
+            text = town.counterpart(),
+            style = JRTextStyle.JpSheet,
+            color = JRColor.Ink.color,
+            modifier = Modifier.semantics { hideFromAccessibility() },
+            fit = fit,
+        )
+    }
+    if (isLarge) Column(modifier) { names() } else SqueezedPair(Space.pt10, modifier) { names() }
 }

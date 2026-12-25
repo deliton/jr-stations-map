@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -135,11 +136,11 @@ fun StationHub(
         if (hub.station.isShinkansenStop && hub.tag != null) {
             PlacedTag(TagLayout.box(isHub = true, dot = 0.0, side = hub.tag))
         }
-        StationHubLabel(hub.station.name, Modifier.offset(y = label.middle.y.dp))
+        StationHubLabel(hub.station.name, Modifier.offset(y = label.middle.y.dp).wrapContentSize(unbounded = true))
     }
 }
 
 @Composable
 private fun PlacedTag(box: PlaneBox) {
-    ShinkansenTag(Modifier.offset(box.middle.x.dp, box.middle.y.dp))
+    ShinkansenTag(Modifier.offset(box.middle.x.dp, box.middle.y.dp).wrapContentSize(unbounded = true))
 }

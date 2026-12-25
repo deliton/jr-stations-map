@@ -99,7 +99,7 @@ class TagLayoutTest {
     private suspend fun checkSights(span: Double) {
         val area = StationArea(MapFixtures.region(span))
         val project = projection(area)
-        val shinkansen = RailLine(LocalizedText("東海道新幹線", "Tōkaidō Shinkansen"), true)
+        val shinkansen = RailLine.of(LocalizedText("東海道新幹線", "Tōkaidō Shinkansen"), hex = null, isShinkansen = true)
         val kyoto = MapFixtures.hub(lines = listOf(shinkansen))
         val map = MapFixtures.model()
         map.show(MapFixtures.region(span))

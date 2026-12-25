@@ -96,24 +96,24 @@ fun AreaChip(
         onClick = onClick,
         modifier =
             modifier
-                .heightIn(min = Size.hit)
                 .testTag("map.area.chip")
                 .semantics {
                     contentDescription = label
                     selected = state.isOn
                 },
     ) {
-        JRText(
-            text = town.uppercase(Locale.ROOT),
-            style = JRTextStyle.Badge,
-            color = (if (state.isOn) JRColor.OnFloating else JRColor.OnDarkSecondary).color,
-            modifier =
-                Modifier
-                    .align(Alignment.Center)
-                    .background(fill, shape)
-                    .innerBorder(1.dp, edge, shape)
-                    .padding(vertical = Space.pt5, horizontal = Space.pt10),
-        )
+        Box(Modifier.heightIn(min = Size.hit), contentAlignment = Alignment.Center) {
+            JRText(
+                text = town.uppercase(Locale.ROOT),
+                style = JRTextStyle.Badge,
+                color = (if (state.isOn) JRColor.OnFloating else JRColor.OnDarkSecondary).color,
+                modifier =
+                    Modifier
+                        .background(fill, shape)
+                        .innerBorder(1.dp, edge, shape)
+                        .padding(vertical = Space.pt5, horizontal = Space.pt10),
+            )
+        }
     }
 }
 

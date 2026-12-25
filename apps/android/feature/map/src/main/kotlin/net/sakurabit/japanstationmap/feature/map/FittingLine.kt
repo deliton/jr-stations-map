@@ -12,6 +12,7 @@ import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.constrainWidth
 
 @Composable
 fun LineOrStack(
@@ -42,7 +43,40 @@ fun LineOrStack(
     }
 }
 
+@Composable
+fun SqueezedPair(
+    gap: Dp,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit,
+) {
+    Layout(content, modifier) { measurables, constraints ->
+        val space = gap.roundToPx()
+        val wishes = measurables.map { it.maxIntrinsicWidth(Constraints.Infinity) }
+        val widths = LineRows.squeezed(wishes, constraints.maxWidth - space)
+        val items = measurables.zip(widths) { item, width -> item.measure(Constraints(maxWidth = width)) }
+        val ascent = items.maxOf { it[FirstBaseline] }
+        val height = ascent + items.maxOf { it.height - it[FirstBaseline] }
+        layout(constraints.constrainWidth(items.sumOf { it.width } + space), height, mapOf(FirstBaseline to ascent)) {
+            items.fold(0) { left, item ->
+                item.placeRelative(left, ascent - item[FirstBaseline])
+                left + item.width + space
+            }
+        }
+    }
+}
+
 object LineRows {
+    fun squeezed(
+        wishes: List<Int>,
+        room: Int,
+    ): List<Int> {
+        if (wishes.sum() <= room) return wishes
+        val shorter = wishes.indices.minBy { wishes[it] }
+        val first = minOf(wishes[shorter], room / 2)
+        return wishes.indices.map { if (it == shorter) first else maxOf(room - first, 0) }
+    }
+
+
     fun halves(count: Int): List<IntRange> {
         val first = (count + 1) / 2
         return listOf(0 until first, first until count).filterNot { it.isEmpty() }
