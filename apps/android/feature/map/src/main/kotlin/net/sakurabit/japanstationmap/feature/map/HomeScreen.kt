@@ -5,8 +5,10 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import net.sakurabit.japanstationmap.core.design.JRButton
@@ -18,8 +20,11 @@ class HomeActions(val onOpen: (MapRoute) -> Unit, val onSearch: () -> Unit, val 
 
 @Composable
 fun HomeScreen(scene: MapScene, actions: HomeActions, modifier: Modifier = Modifier, isCovered: Boolean = false) {
-    MapHomeView(scene, actions.onOpen, modifier, isCovered) {
-        HomeBar(actions)
+    val context = LocalContext.current
+    if (remember(context) { MapSupport.isThere(context) }) {
+        MapHomeView(scene, actions.onOpen, modifier, isCovered) { HomeBar(actions) }
+    } else {
+        NoMapHome(scene, actions, modifier, isCovered)
     }
 }
 

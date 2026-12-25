@@ -305,6 +305,13 @@ class HomeScreenTest {
         rule.onNodeWithText("This phone can't draw the map").assertIsDisplayed()
         rule.onNodeWithTag("map").assertDoesNotExist()
         assertEquals(MapFixtures.KYOTO, selectedId)
+        rule.onNodeWithTag("home.search").assertIsDisplayed()
+        val message = rule.onNodeWithTag("status.message").getUnclippedBoundsInRoot()
+        val sheet = rule.onNodeWithTag("map.sheet").getUnclippedBoundsInRoot()
+        assertTrue(
+            "the message ends at ${message.bottom}, the sheet starts at ${sheet.top}",
+            message.bottom <= sheet.top
+        )
         rule.onNodeWithTag("map.sheet.open").performClick()
         assertEquals(listOf<MapRoute>(MapRoute.Station(MapFixtures.KYOTO)), opened)
     }

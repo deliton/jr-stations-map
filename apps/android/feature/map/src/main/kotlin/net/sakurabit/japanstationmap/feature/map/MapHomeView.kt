@@ -23,7 +23,6 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onSizeChanged
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.flow.collectLatest
@@ -51,7 +50,9 @@ fun MapHomeView(
         val size = PlaneSize(maxWidth.value.toDouble(), maxHeight.value.toDouble())
         val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
         SideEffect { scene.window = MapWindow(size, top = top, bottom = bottom) }
-        MapGround(scene, engine, reach)
+        MapCanvas(scene, engine, { spot -> MapTouch.target(scene, spot)?.let(reach) }, Modifier.fillMaxSize())
+        MapPaint(scene, engine.painter)
+        MapOverlay(scene, reach)
         Box(Modifier.padding(top = top.dp).fillMaxSize()) {
             MapCalloutLayer(scene.places, top, onOpen = { onOpen(MapRoute.Place(it)) })
         }
@@ -68,18 +69,6 @@ fun MapHomeView(
     LocationAlert(scene.locator.notice) { scene.locator.notice = null }
 }
 
-@Composable
-private fun MapGround(scene: MapScene, engine: MapEngine, reach: (MapTarget) -> Unit) {
-    val context = LocalContext.current
-    if (remember(context) { MapSupport.isThere(context) }) {
-        MapCanvas(scene, engine, { spot -> MapTouch.target(scene, spot)?.let(reach) }, Modifier.fillMaxSize())
-        MapPaint(scene, engine.painter)
-        MapOverlay(scene, reach)
-    } else {
-        NoMap(scene, Modifier.fillMaxSize())
-    }
-}
-
 suspend fun MapScene.reach(target: MapTarget) {
     when (target) {
         is MapTarget.Station -> picker.select(target.id)
@@ -93,7 +82,7 @@ suspend fun MapScene.locate() {
 }
 
 @Composable
-private fun MapHomeEffects(scene: MapScene, isCovered: Boolean) {
+internal fun MapHomeEffects(scene: MapScene, isCovered: Boolean) {
     val location = scene.location
     DisposableEffect(location, isCovered) {
         if (!isCovered) location?.start()

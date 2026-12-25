@@ -41,7 +41,7 @@ fun MapPanel(
     scene: MapScene,
     room: SheetRoom,
     onOpen: (MapRoute) -> Unit,
-    onLocate: () -> Unit,
+    onLocate: (() -> Unit)?,
     modifier: Modifier = Modifier
 ) {
     val picker = scene.picker
@@ -54,7 +54,7 @@ fun MapPanel(
         }
     val isStill = reduceMotion()
     Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.End) {
-        scene.location?.let { LocateButton(it.access, onLocate) }
+        if (onLocate != null) scene.location?.let { LocateButton(it.access, onLocate) }
         AnimatedContent(
             targetState = page to picker.dismissals,
             contentAlignment = Alignment.BottomCenter,
