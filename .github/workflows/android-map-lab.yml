@@ -43,13 +43,14 @@ jobs:
           timeout 30 $A root; sleep 4; timeout 60 $A wait-for-device
           timeout 90 $A install -t "$(find apps/android/feature/map -name '*androidTest.apk')"
           P=net.sakurabit.japanstationmap.feature.map.test
-          for T in dark kyoto tokyo; do
+          for T in tokyo kyoto dark; do
             timeout 130 $A shell am instrument -w -e class net.sakurabit.japanstationmap.feature.map.MapPicturesTest#$T $P/androidx.test.runner.AndroidJUnitRunner >> lab/run.txt 2>&1 || {
               echo "stuck $T" >> lab/run.txt
               timeout 20 $A shell "debuggerd -j \$(pidof $P)" > lab/threads-$T.txt 2>&1 || true
               timeout 10 $A shell top -b -n 1 -m 12 > lab/top-$T.txt || true
               timeout 10 $A shell am force-stop $P || true
             }
+            timeout 60 $A pull /sdcard/Android/data/$P/files/pictures/. lab/ || true
           done
           timeout 60 $A pull /sdcard/Android/data/$P/files/pictures/. lab/ || true
           timeout 20 $A logcat -d > "$RUNNER_TEMP/log.txt" || true
