@@ -30,7 +30,6 @@ This builds the app and installs it on the connected phone or the running emulat
 | `:feature:station` | The station, history and line screens |
 | `:feature:places` | The place, explore, search, onboarding and credits screens |
 
-<<<<<<< HEAD
 Every module stands alone: a `:feature` module knows the `:core` ones and no other feature, and `:app` joins them. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
 
 ## How :app joins them
@@ -50,9 +49,6 @@ adb shell am start -n net.sakurabit.japanstationmap/.MainActivity --es route pla
 | `--ef splashSeconds 6` | Holds the splash for that long |
 | `--ez drawnPhotos true` | Draws pictures instead of downloading photos |
 | `--ez playbook true` | Opens the component catalog |
-=======
-The other `:feature` modules are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
->>>>>>> origin/feature/android-map-j2xly9
 
 ## The database
 
