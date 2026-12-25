@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        api: [26, 29, 33, 35]
+        api: [26, 29, 31, 33, 34, 35]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -75,6 +75,12 @@ jobs:
             "$adb" shell am start -n "$app/.MainActivity" --es route "$page" --ez skipSplash true
             sleep 15; shot "2-${page%%/*}"
           done
+          "$adb" shell am force-stop "$app"
+          "$adb" shell am start -n "$app/.MainActivity" --es route station/Q801046 --ez skipSplash true
+          sleep 12; shot "4-bars"
+          "$adb" shell dumpsys window windows | grep -A40 "$app/" | grep -iE "appearance|fl=|pfl=|vsysui" | head -12 || true
+          "$adb" shell dumpsys window policy | grep -iE "appearance|navBarColor|OpacityMode|LightNavi" | head -12 || true
+          "$adb" shell dumpsys activity service com.android.systemui/.SystemUIService | grep -iE -A14 "LightBarController" | head -40 || true
           "$adb" shell pm list features | grep -i vulkan || echo "NO VULKAN FEATURE"
           "$adb" shell pidof "$app" || echo "NOT RUNNING"
           "$adb" logcat -d -b crash | tail -60

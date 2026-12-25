@@ -41,8 +41,6 @@ fun MapHomeView(
     topBar: @Composable () -> Unit = {}
 ) {
     val density = LocalDensity.current.density
-    val context = LocalContext.current
-    val isDrawn = remember(context) { MapSupport.isThere(context) }
     val scope = rememberCoroutineScope()
     val engine = remember(scene, density) { MapEngine(scene, density.toDouble()) }
     val reach: (MapTarget) -> Unit = { target -> scope.launch { scene.reach(target) } }
@@ -53,13 +51,7 @@ fun MapHomeView(
         val size = PlaneSize(maxWidth.value.toDouble(), maxHeight.value.toDouble())
         val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
         SideEffect { scene.window = MapWindow(size, top = top, bottom = bottom) }
-        if (isDrawn) {
-            MapCanvas(scene, engine, { spot -> MapTouch.target(scene, spot)?.let(reach) }, Modifier.fillMaxSize())
-            MapPaint(scene, engine.painter)
-            MapOverlay(scene, reach)
-        } else {
-            NoMap(scene, Modifier.fillMaxSize())
-        }
+        MapGround(scene, engine, reach)
         Box(Modifier.padding(top = top.dp).fillMaxSize()) {
             MapCalloutLayer(scene.places, top, onOpen = { onOpen(MapRoute.Place(it)) })
         }
@@ -74,6 +66,18 @@ fun MapHomeView(
         )
     }
     LocationAlert(scene.locator.notice) { scene.locator.notice = null }
+}
+
+@Composable
+private fun MapGround(scene: MapScene, engine: MapEngine, reach: (MapTarget) -> Unit) {
+    val context = LocalContext.current
+    if (remember(context) { MapSupport.isThere(context) }) {
+        MapCanvas(scene, engine, { spot -> MapTouch.target(scene, spot)?.let(reach) }, Modifier.fillMaxSize())
+        MapPaint(scene, engine.painter)
+        MapOverlay(scene, reach)
+    } else {
+        NoMap(scene, Modifier.fillMaxSize())
+    }
 }
 
 suspend fun MapScene.reach(target: MapTarget) {
