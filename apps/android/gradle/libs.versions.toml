@@ -21,7 +21,6 @@ coroutines = "1.11.0"
 serialization = "1.9.0"
 sqlite = "2.7.1"
 icu4j = "77.1"
-khronosOpengl = "gl1.1-android-2.1_r1"
 maplibre = "13.8.1"
 junit = "4.13.2"
 androidxTestJunit = "1.3.0"
@@ -48,12 +47,11 @@ compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
 compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 androidx-sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "sqlite" }
 androidx-sqlite-bundled-jvm = { module = "androidx.sqlite:sqlite-bundled-jvm", version.ref = "sqlite" }
-khronos-opengl = { module = "org.khronos:opengl-api", version.ref = "khronosOpengl" }
 icu4j = { module = "com.ibm.icu:icu4j", version.ref = "icu4j" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
-maplibre-android = { module = "org.maplibre.gl:android-sdk-opengl", version.ref = "maplibre" }
+maplibre-android = { module = "org.maplibre.gl:android-sdk", version.ref = "maplibre" }
 
 androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTest" }
 androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTest" }

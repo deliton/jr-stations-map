@@ -32,7 +32,6 @@ dependencies {
     testImplementation(testFixtures(project(":core:data")))
     testImplementation(testFixtures(project(":feature:places")))
     testImplementation(libs.maplibre.android)
-    testRuntimeOnly(libs.khronos.opengl)
     androidTestImplementation(platform(libs.compose.bom))
     androidTestImplementation(libs.androidx.test.core)
     androidTestImplementation(libs.androidx.test.junit)

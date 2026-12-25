@@ -85,12 +85,45 @@ class MapFlowTest {
         assertTrue(count(picture, 0x00, 0x72, 0xBC) > 300)
     }
 
+    @Test
+    fun theChosenStationThePinsAndTheNamesAreDrawn() {
+        open()
+        val pins = phone.rest { inView("map.place.").filterValues { it.center.y in free } }
+        val hub = phone.frame(KYOTO).center
+        val dot = phone.frame(NISHIOJI).center
+        val picture = phone.picture()
+        val ink = share(picture, around(hub, 14)) { it.isNear(0x0B, 0x12, 0x20) }
+        val name = share(picture, around(dot + Offset(0f, 30 * phone.density), 20, 8)) { it.isNear(0, 0, 0, 70) }
+        assertTrue("ink of Kyoto $ink", ink > 0.3f)
+        assertTrue("letters under Nishioji $name", name > 0.04f)
+        assertTrue("no pin in view", pins.isNotEmpty())
+        val warm = pins.mapValues { (_, frame) ->
+            share(picture, around(frame.center, 16)) { Color.red(it) > 200 && Color.blue(it) < 100 }
+        }
+        assertTrue("colour of the pins $warm", warm.values.all { it > 0.1f })
+    }
+
+    private fun around(center: Offset, wide: Int, tall: Int = wide): Rect {
+        val reach = Offset(wide * phone.density, tall * phone.density)
+        return Rect(center - reach, center + reach)
+    }
+
+    private fun share(picture: Bitmap, frame: Rect, isWanted: (Int) -> Boolean): Float {
+        val inside = frame.intersect(phone.glass)
+        val pixels = IntArray(inside.width.toInt() * inside.height.toInt())
+        val width = inside.width.toInt()
+        picture.getPixels(pixels, 0, width, inside.left.toInt(), inside.top.toInt(), width, inside.height.toInt())
+        return pixels.count(isWanted).toFloat() / pixels.size
+    }
+
+    private fun Int.isNear(red: Int, green: Int, blue: Int, reach: Int = 16) =
+        abs(Color.red(this) - red) <= reach && abs(Color.green(this) - green) <= reach &&
+            abs(Color.blue(this) - blue) <= reach
+
     private fun count(picture: Bitmap, red: Int, green: Int, blue: Int): Int {
         val pixels = IntArray(picture.width * picture.height)
         picture.getPixels(pixels, 0, picture.width, 0, 0, picture.width, picture.height)
-        return pixels.count {
-            abs(Color.red(it) - red) <= 12 && abs(Color.green(it) - green) <= 12 && abs(Color.blue(it) - blue) <= 12
-        }
+        return pixels.count { it.isNear(red, green, blue, 12) }
     }
 
     @Test
