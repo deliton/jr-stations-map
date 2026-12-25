@@ -1,6 +1,6 @@
 # Android components, previews and screenshot tests
 
-The design system of the Android app lives in `apps/android/core/design`. It holds the same tokens and components as `JRStationsMap/DesignSystem`, written in Jetpack Compose without Material, and it is held to the iPhone app's own snapshots.
+The design system of the Android app lives in `apps/android/core/design`. It holds the same tokens and components as `apps/ios/JRStationsMap/DesignSystem`, written in Jetpack Compose without Material, and it is held to the iPhone app's own snapshots.
 
 ## Where things come from
 
@@ -9,13 +9,13 @@ The design system of the Android app lives in `apps/android/core/design`. It hol
 | `JRColor`, `JRIcons` | the color sets and SVG icons in `Assets.xcassets` |
 | `JRTextStyle`, `Space`, `Radius`, `Size`, `JRShadow`, `Motion` | the files with those names in `DesignSystem/Foundations` and `Animation` |
 | `res/values`, `res/values-ja` | `Localizable.xcstrings`, word for word |
-| the eight fonts | `Resources/Fonts`, copied by the build from the folder that `jr.fonts` in `gradle.properties` names, so git keeps one copy |
+| the eight fonts | `apps/ios/JRStationsMap/Resources/Fonts`, copied by the build from the folder that `jr.fonts` in `gradle.properties` names, so git keeps one copy |
 
 Unit tests read the iPhone files and fail when a color or a text differs.
 
 ## Previews
 
-`DesignPreviews.all` lists the previews. A preview has the name of the iPhone's `#Preview`, so its picture in `src/test/snapshots` has the file name of the iPhone's reference in `JRStationsMapTests/__Snapshots__/PreviewTests.generated`, at the same 375 by 3x size. Put the two side by side when a component changes on either side. `PreviewTests` draws and compares them all, and `ComponentCatalog` shows them inside the app with a search by name.
+`DesignPreviews.all` lists the previews. A preview has the name of the iPhone's `#Preview`, so its picture in `src/test/snapshots` has the file name of the iPhone's reference in `apps/ios/JRStationsMapTests/__Snapshots__/PreviewTests.generated`, at the same 375 by 3x size. Put the two side by side when a component changes on either side. `PreviewTests` draws and compares them all, and `ComponentCatalog` shows them inside the app with a search by name.
 
 To add one, add it to a list in `DesignPreviews`, record its picture as the Android README says, and compare it with the iPhone's.
 
