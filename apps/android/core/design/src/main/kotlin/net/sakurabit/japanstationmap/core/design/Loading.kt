@@ -22,28 +22,20 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import net.sakurabit.japanstationmap.core.data.Loadable
 
-data class StatusText(
-    val icon: JRIcons,
-    val title: String,
-    val message: String,
-)
+data class StatusText(val icon: JRIcons, val title: String, val message: String)
 
 @Composable
-fun StatusMessage(
-    text: StatusText,
-    modifier: Modifier = Modifier,
-    onRetry: (() -> Unit)? = null,
-) {
+fun StatusMessage(text: StatusText, modifier: Modifier = Modifier, onRetry: (() -> Unit)? = null) {
     Column(
         modifier = modifier.fillMaxWidth().testTag("status.message").padding(Space.pt24),
         verticalArrangement = Arrangement.spacedBy(Space.pt12),
-        horizontalAlignment = Alignment.CenterHorizontally,
+        horizontalAlignment = Alignment.CenterHorizontally
     ) {
         IconTile(
             look =
                 IconTileLook(text.icon, Size.iconLG, JRColor.TextSecondary.color, JRColor.SurfaceSunken.color),
             size = Size.tileLarge,
-            shape = CircleShape,
+            shape = CircleShape
         )
         SectionTitle(text.title)
         JRText(text.message, JRTextStyle.Body, JRColor.TextSecondary.color, fit = TextFit.centered)
@@ -52,7 +44,7 @@ fun StatusMessage(
                 title = stringResource(R.string.design_retry),
                 onClick = onRetry,
                 modifier = Modifier.testTag("status.retry"),
-                kind = JRButtonKind.small,
+                kind = JRButtonKind.small
             )
         }
     }
@@ -66,12 +58,11 @@ object StatusTexts {
     fun unreadable(): StatusText = closed(stringResource(R.string.design_load_failed))
 
     @Composable
-    fun missing(): StatusText =
-        StatusText(
-            icon = JRIcons.Search,
-            title = stringResource(R.string.design_missing_title),
-            message = stringResource(R.string.design_missing),
-        )
+    fun missing(): StatusText = StatusText(
+        icon = JRIcons.Search,
+        title = stringResource(R.string.design_missing_title),
+        message = stringResource(R.string.design_missing)
+    )
 
     @Composable
     private fun closed(message: String): StatusText =
@@ -88,20 +79,20 @@ fun <T : Any> rememberLoaded(load: suspend () -> T?): Loadable<T> {
 @Composable
 fun <T : Any> LoadingView(
     state: Loadable<T>,
+    placeholder: @Composable () -> Unit,
     modifier: Modifier = Modifier,
     isAnimated: Boolean = true,
-    placeholder: @Composable () -> Unit,
-    content: @Composable (T) -> Unit,
+    content: @Composable (T) -> Unit
 ) {
     AnimatedContent(
         targetState = state,
         modifier = modifier,
         transitionSpec = { loadingTransition(targetState) },
         contentAlignment = Alignment.Center,
-        label = "loading",
+        label = "loading"
     ) { shown ->
         when (shown) {
-            is Loadable.Loading -> Shimmering(isAnimated, content = placeholder)
+            is Loadable.Loading -> Shimmering(isAnimated = isAnimated, content = placeholder)
             is Loadable.Loaded -> content(shown.value)
             is Loadable.Missing -> StatusMessage(StatusTexts.missing())
             is Loadable.Failed -> StatusMessage(StatusTexts.unreadable())

@@ -1,20 +1,16 @@
 package net.sakurabit.japanstationmap.core.design
 
 import androidx.compose.ui.graphics.Color
-import net.sakurabit.japanstationmap.core.data.LineSummary
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow
+import net.sakurabit.japanstationmap.core.data.LineSummary
 
-data class SRGB(
-    val red: Double,
-    val green: Double,
-    val blue: Double,
-) {
+data class SRGB(val red: Double, val green: Double, val blue: Double) {
     constructor(hex: Int) : this(
         red = ((hex shr 16) and 0xFF) / 255.0,
         green = ((hex shr 8) and 0xFF) / 255.0,
-        blue = (hex and 0xFF) / 255.0,
+        blue = (hex and 0xFF) / 255.0
     )
 
     val color: Color get() = Color(red.toFloat(), green.toFloat(), blue.toFloat())
@@ -27,15 +23,11 @@ data class SRGB(
         return (lighter + 0.05) / (darker + 0.05)
     }
 
-    fun mixed(
-        other: SRGB,
-        amount: Double,
-    ): SRGB =
-        SRGB(
-            red = red + (other.red - red) * amount,
-            green = green + (other.green - green) * amount,
-            blue = blue + (other.blue - blue) * amount,
-        )
+    fun mixed(other: SRGB, amount: Double): SRGB = SRGB(
+        red = red + (other.red - red) * amount,
+        green = green + (other.green - green) * amount,
+        blue = blue + (other.blue - blue) * amount
+    )
 
     companion object {
         private const val HEX_DIGITS = 6
@@ -56,22 +48,17 @@ object Contrast {
     const val TEXT = 4.5
 }
 
-data class LineSwatch(
-    val fill: SRGB,
-    val label: SRGB,
-) {
+data class LineSwatch(val fill: SRGB, val label: SRGB) {
     companion object {
         const val MIX_STEPS = 20
         const val CLOSE_MIX = 6
 
-        fun of(color: SRGB): LineSwatch =
-            darkened(color)?.let { LineSwatch(fill = it, label = SRGB.white) }
-                ?: LineSwatch(fill = color, label = SRGB.ink)
+        fun of(color: SRGB): LineSwatch = darkened(color)?.let { LineSwatch(fill = it, label = SRGB.white) }
+            ?: LineSwatch(fill = color, label = SRGB.ink)
 
-        fun darkened(color: SRGB): SRGB? =
-            (0..CLOSE_MIX)
-                .map { color.mixed(SRGB.ink, it.toDouble() / MIX_STEPS) }
-                .firstOrNull { SRGB.white.contrast(it) >= Contrast.TEXT }
+        fun darkened(color: SRGB): SRGB? = (0..CLOSE_MIX)
+            .map { color.mixed(SRGB.ink, it.toDouble() / MIX_STEPS) }
+            .firstOrNull { SRGB.white.contrast(it) >= Contrast.TEXT }
     }
 }
 

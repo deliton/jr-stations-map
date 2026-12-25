@@ -20,18 +20,10 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
-data class HaloMotion(
-    val fromScale: Float,
-    val toScale: Float,
-    val fromOpacity: Float,
-)
+data class HaloMotion(val fromScale: Float, val toScale: Float, val fromOpacity: Float)
 
 @Composable
-fun PulseHalo(
-    color: Color,
-    motion: HaloMotion,
-    modifier: Modifier = Modifier,
-) {
+fun PulseHalo(color: Color, motion: HaloMotion, modifier: Modifier = Modifier) {
     val progress = LocalLoopProgress.current
     Box(
         modifier
@@ -41,20 +33,16 @@ fun PulseHalo(
                 scaleX = size
                 scaleY = size
                 alpha = if (share == null) Motion.RESTING_OPACITY else motion.fromOpacity * (1 - share)
-            }.background(color, CircleShape),
+            }.background(color, CircleShape)
     )
 }
 
 @Composable
-fun UserLocationMarker(
-    modifier: Modifier = Modifier,
-    heading: Float? = null,
-    isAnimated: Boolean = true,
-) {
+fun UserLocationMarker(modifier: Modifier = Modifier, heading: Float? = null, isAnimated: Boolean = true) {
     val label = stringResource(R.string.design_your_location)
     Box(
         modifier = modifier.size(120.dp).clearAndSetSemantics { contentDescription = label },
-        contentAlignment = Alignment.Center,
+        contentAlignment = Alignment.Center
     ) {
         Pulsing(isAnimated) {
             PulseHalo(JRColor.LocationHalo.color, HaloMotion(0.55f, 1.9f, 0.55f), Modifier.size(52.dp))
@@ -67,10 +55,7 @@ fun UserLocationMarker(
 }
 
 @Composable
-private fun BoxScope.Disc(
-    color: Color,
-    diameter: Dp,
-) {
+private fun BoxScope.Disc(color: Color, diameter: Dp) {
     Box(Modifier.align(Alignment.Center).size(diameter).background(color, CircleShape))
 }
 
@@ -82,7 +67,7 @@ object HeadingConeFrame {
 }
 
 @Composable
-private fun HeadingCone(modifier: Modifier) {
+private fun HeadingCone(modifier: Modifier = Modifier) {
     val accent = JRColor.Accent.color
     Canvas(modifier) {
         val radius = size.minDimension / 2
@@ -92,11 +77,11 @@ private fun HeadingCone(modifier: Modifier) {
                     HeadingConeFrame.SOLID_UNTIL to accent.copy(alpha = HeadingConeFrame.OPACITY),
                     1f to accent.copy(alpha = 0f),
                     center = Offset(size.width / 2, size.height / 2),
-                    radius = radius,
+                    radius = radius
                 ),
             startAngle = HeadingConeFrame.UP - HeadingConeFrame.HALF_WIDTH,
             sweepAngle = 2 * HeadingConeFrame.HALF_WIDTH,
-            useCenter = true,
+            useCenter = true
         )
     }
 }

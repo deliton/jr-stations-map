@@ -14,16 +14,10 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 
-data class KeyValue(
-    val key: LocalizedText,
-    val value: LocalizedText,
-)
+data class KeyValue(val key: LocalizedText, val value: LocalizedText)
 
 @Composable
-fun KeyValueList(
-    rows: List<KeyValue>,
-    modifier: Modifier = Modifier,
-) {
+fun KeyValueList(rows: List<KeyValue>, modifier: Modifier = Modifier) {
     Column(modifier.cardSurface()) {
         for (row in rows) {
             KeyValueRow(row, Modifier.dividedFrom(row != rows.last()))
@@ -32,10 +26,7 @@ fun KeyValueList(
 }
 
 @Composable
-private fun KeyValueRow(
-    row: KeyValue,
-    modifier: Modifier,
-) {
+private fun KeyValueRow(row: KeyValue, modifier: Modifier = Modifier) {
     val frame =
         modifier
             .fillMaxWidth()
@@ -55,18 +46,12 @@ private fun KeyValueRow(
 }
 
 @Composable
-private fun KeyText(
-    row: KeyValue,
-    modifier: Modifier,
-) {
+private fun KeyText(row: KeyValue, modifier: Modifier = Modifier) {
     JRText(row.key.resolved(), JRTextStyle.CaptionStrong, JRColor.TextSecondary.color, modifier)
 }
 
 @Composable
-private fun ValueText(
-    row: KeyValue,
-    modifier: Modifier,
-) {
+private fun ValueText(row: KeyValue, modifier: Modifier = Modifier) {
     JRText(row.value.resolved(), JRTextStyle.BodyCompact, JRColor.Ink.color, modifier)
 }
 
@@ -75,5 +60,4 @@ fun Modifier.cardSurface(): Modifier =
     fillMaxWidth().clip(ContinuousShape(Radius.pt18)).background(JRColor.Surface.color)
 
 @Composable
-fun Modifier.dividedFrom(isDivided: Boolean): Modifier =
-    if (isDivided) bottomDivider(JRColor.Divider.color) else this
+fun Modifier.dividedFrom(isDivided: Boolean): Modifier = if (isDivided) bottomDivider(JRColor.Divider.color) else this

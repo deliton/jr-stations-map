@@ -20,7 +20,7 @@ fun PlainButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     role: Role? = Role.Button,
-    content: @Composable BoxScope.() -> Unit,
+    content: @Composable BoxScope.() -> Unit
 ) {
     val interaction = remember { MutableInteractionSource() }
     val isPressed by interaction.collectIsPressedAsState()
@@ -31,16 +31,12 @@ fun PlainButton(
                 .graphicsLayer { alpha = if (isPressed) Motion.PRESSED_OPACITY else 1f },
         contentAlignment = Alignment.CenterStart,
         propagateMinConstraints = true,
-        content = content,
+        content = content
     )
 }
 
 @Composable
-fun SearchRowButton(
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-    content: @Composable BoxScope.() -> Unit,
-) {
+fun SearchRowButton(onClick: () -> Unit, modifier: Modifier = Modifier, content: @Composable BoxScope.() -> Unit) {
     val interaction = remember { MutableInteractionSource() }
     val isPressed by interaction.collectIsPressedAsState()
     val page = JRColor.BgPage.color
@@ -49,6 +45,6 @@ fun SearchRowButton(
             modifier
                 .background(if (isPressed) page else Color.Transparent)
                 .clickable(interaction, indication = null, role = Role.Button, onClick = onClick),
-        content = content,
+        content = content
     )
 }

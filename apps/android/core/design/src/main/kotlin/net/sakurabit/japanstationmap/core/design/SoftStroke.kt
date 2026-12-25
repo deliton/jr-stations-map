@@ -4,19 +4,11 @@ import kotlin.math.abs
 import kotlin.math.exp
 import kotlin.math.sqrt
 
-data class SoftStroke(
-    val width: Double,
-    val opacity: Double,
-) {
+data class SoftStroke(val width: Double, val opacity: Double) {
     companion object {
         fun normal(value: Double): Double = 0.5 * erfc(-value / sqrt(2.0))
 
-        fun blurred(
-            width: Double,
-            blur: Double,
-            opacity: Double,
-            steps: Int,
-        ): List<SoftStroke> {
+        fun blurred(width: Double, blur: Double, opacity: Double, steps: Int): List<SoftStroke> {
             val reach = width / 2 + 2 * blur
             var covered = 0.0
             return List(steps) { step ->
@@ -39,7 +31,7 @@ data class SoftStroke(
                 -1.13520398,
                 1.48851587,
                 -0.82215223,
-                0.17087277,
+                0.17087277
             )
 
         fun erfc(value: Double): Double {

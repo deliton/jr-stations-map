@@ -12,11 +12,7 @@ val LocalDarkMode = compositionLocalOf<Boolean?> { null }
 @ReadOnlyComposable
 fun isDarkMode(): Boolean = LocalDarkMode.current ?: isSystemInDarkTheme()
 
-enum class JRColor(
-    val token: String,
-    val light: Long,
-    val dark: Long = light,
-) {
+enum class JRColor(val token: String, val light: Long, val dark: Long = light) {
     BgPage("bg-page", 0xFFF4F6FB, 0xFF0B1220),
     Surface("surface", 0xFFFFFFFF, 0xFF121C30),
     SurfaceSunken("surface-sunken", 0xFFE3E8F1, 0xFF1C2842),
@@ -50,7 +46,7 @@ enum class JRColor(
     OnDarkSecondary("on-dark-secondary", 0xFFC2CADA),
     OnDarkMuted("on-dark-muted", 0xFFAEB8CB),
     OnDarkBody("on-dark-body", 0xFFD5DBE7),
-    ChromeOverlay("chrome-overlay", 0xB20B1220),
+    ChromeOverlay("chrome-overlay", 0xB30B1220),
     ChromeOverlayStrong("chrome-overlay-strong", 0xCC0B1220),
     ChromeScrim("chrome-scrim", 0xD10B1220),
     Floating("floating", 0xFFFFFFFF),

@@ -7,10 +7,10 @@ import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import java.util.Locale
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.TravelDistance
 import net.sakurabit.japanstationmap.core.data.YearSpan
-import java.util.Locale
 
 @Composable
 @ReadOnlyComposable
@@ -18,12 +18,11 @@ fun isJapanese(): Boolean = stringResource(R.string.design_language) == Locale.J
 
 @Composable
 @ReadOnlyComposable
-fun appLocale(): Locale =
-    Locale
-        .Builder()
-        .setLanguage(stringResource(R.string.design_language))
-        .setRegion(LocalConfiguration.current.locales[0].country)
-        .build()
+fun appLocale(): Locale = Locale
+    .Builder()
+    .setLanguage(stringResource(R.string.design_language))
+    .setRegion(LocalConfiguration.current.locales[0].country)
+    .build()
 
 @Composable
 @ReadOnlyComposable
@@ -42,15 +41,14 @@ fun YearSpan.text(): String {
 
 @Composable
 @ReadOnlyComposable
-fun TravelDistance.text(): String =
-    when (this) {
-        is TravelDistance.Meters -> length(value, "m")
-        is TravelDistance.RoughKilometers -> stringResource(R.string.design_distance_rough, length(value, "km"))
-        is TravelDistance.Walk -> stringResource(R.string.design_distance_minutes, minutes)
-        is TravelDistance.InStation -> stringResource(R.string.design_distance_in_station)
-        is TravelDistance.Stops -> pluralStringResource(R.plurals.design_distance_stops, count, count)
-        is TravelDistance.Ferry -> stringResource(R.string.design_distance_ferry, minutes)
-    }
+fun TravelDistance.text(): String = when (this) {
+    is TravelDistance.Meters -> length(value, "m")
+    is TravelDistance.RoughKilometers -> stringResource(R.string.design_distance_rough, length(value, "km"))
+    is TravelDistance.Walk -> stringResource(R.string.design_distance_minutes, minutes)
+    is TravelDistance.InStation -> stringResource(R.string.design_distance_in_station)
+    is TravelDistance.Stops -> pluralStringResource(R.plurals.design_distance_stops, count, count)
+    is TravelDistance.Ferry -> stringResource(R.string.design_distance_ferry, minutes)
+}
 
 @Composable
 @ReadOnlyComposable
@@ -68,7 +66,5 @@ fun joinedNames(names: List<String>): String = ListFormatter.getInstance(appLoca
 
 @Composable
 @ReadOnlyComposable
-private fun length(
-    value: Double,
-    unit: String,
-): String = "${NumberFormat.getNumberInstance(appLocale()).format(value)} $unit"
+private fun length(value: Double, unit: String): String =
+    "${NumberFormat.getNumberInstance(appLocale()).format(value)} $unit"

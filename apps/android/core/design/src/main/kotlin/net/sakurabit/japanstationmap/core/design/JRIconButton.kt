@@ -16,7 +16,7 @@ data class JRIconButtonKind(
     val radius: Dp,
     val iconSize: Dp,
     val background: JRColor?,
-    val foreground: JRColor,
+    val foreground: JRColor
 ) {
     companion object {
         val floating =
@@ -34,14 +34,14 @@ fun JRIconButton(
     label: String,
     kind: JRIconButtonKind,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     PlainButton(onClick, modifier.semantics { contentDescription = label }) {
         Box(
             Modifier
                 .size(kind.size)
                 .background(kind.background?.color ?: Color.Transparent, ContinuousShape(kind.radius)),
-            contentAlignment = Alignment.Center,
+            contentAlignment = Alignment.Center
         ) {
             JRIcon(icon, kind.iconSize, kind.foreground.color)
         }

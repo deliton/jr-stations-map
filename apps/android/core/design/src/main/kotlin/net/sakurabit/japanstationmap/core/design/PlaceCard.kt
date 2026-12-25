@@ -33,7 +33,7 @@ data class Place(
     val category: PlaceCategory,
     val distances: List<TravelDistance>,
     val note: LocalizedText? = null,
-    val photo: Photo? = null,
+    val photo: Photo? = null
 ) {
     val icon: JRIcons
         get() =
@@ -45,10 +45,7 @@ data class Place(
 }
 
 @Composable
-fun CategoryTag(
-    category: PlaceCategory,
-    modifier: Modifier = Modifier,
-) {
+fun CategoryTag(category: PlaceCategory, modifier: Modifier = Modifier) {
     Row(
         modifier =
             modifier
@@ -56,7 +53,7 @@ fun CategoryTag(
                 .height(24.dp)
                 .padding(horizontal = Space.pt9),
         horizontalArrangement = Arrangement.spacedBy(Space.pt6),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         Box(Modifier.size(7.dp).background(category.tint.color, CircleShape))
         JRText(stringResource(category.title), JRTextStyle.SmallLabel, JRColor.OnDark.color)
@@ -64,17 +61,13 @@ fun CategoryTag(
 }
 
 @Composable
-fun PlaceCard(
-    place: Place,
-    onSelect: (Place) -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun PlaceCard(place: Place, onSelect: (Place) -> Unit, modifier: Modifier = Modifier) {
     PlainButton({ onSelect(place) }, modifier.testTag("placeCard.${place.id}")) {
         Column(
             Modifier
                 .fillMaxWidth()
                 .clip(ContinuousShape(Radius.pt18))
-                .background(JRColor.Surface.color),
+                .background(JRColor.Surface.color)
         ) {
             Box(Modifier.fillMaxWidth().aspectRatio(1f).clipToBounds()) {
                 PlacePicture(place, Modifier.matchParentSize())
@@ -86,10 +79,7 @@ fun PlaceCard(
 }
 
 @Composable
-private fun PlacePicture(
-    place: Place,
-    modifier: Modifier,
-) {
+private fun PlacePicture(place: Place, modifier: Modifier = Modifier) {
     if (place.photo == null) {
         EmptyPhoto(place.category.icon, Size.hub, modifier)
     } else {
@@ -104,7 +94,7 @@ private fun PlaceDetails(place: Place) {
             Modifier
                 .fillMaxWidth()
                 .padding(start = Space.pt12, top = Space.pt10, end = Space.pt12, bottom = Space.pt12),
-        verticalArrangement = Arrangement.spacedBy(Space.pt2),
+        verticalArrangement = Arrangement.spacedBy(Space.pt2)
     ) {
         JRText(place.name.resolved(), JRTextStyle.CardTitle, JRColor.Ink.color, fit = TextFit(maxLines = 2))
         if (place.name.japanese != place.name.english) {
@@ -113,7 +103,7 @@ private fun PlaceDetails(place: Place) {
         Row(
             modifier = Modifier.padding(top = Space.pt6),
             horizontalArrangement = Arrangement.spacedBy(Space.pt5),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             JRIcon(place.icon, Size.iconXS, JRColor.TextLabel.color)
             JRText(joined(place.distances), JRTextStyle.Label, JRColor.TextLabel.color)
@@ -123,16 +113,12 @@ private fun PlaceDetails(place: Place) {
 }
 
 @Composable
-fun PlaceGrid(
-    places: List<Place>,
-    onSelect: (Place) -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun PlaceGrid(places: List<Place>, onSelect: (Place) -> Unit, modifier: Modifier = Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt12)) {
         for (row in places.chunked(2)) {
             Row(
                 modifier = Modifier.height(IntrinsicSize.Max),
-                horizontalArrangement = Arrangement.spacedBy(Space.pt12),
+                horizontalArrangement = Arrangement.spacedBy(Space.pt12)
             ) {
                 for (place in row) PlaceCard(place, onSelect, Modifier.weight(1f).fillMaxHeight())
                 if (row.size == 1) Spacer(Modifier.weight(1f))

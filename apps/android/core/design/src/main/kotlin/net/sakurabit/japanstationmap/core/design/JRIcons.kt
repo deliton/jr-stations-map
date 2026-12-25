@@ -2,10 +2,7 @@ package net.sakurabit.japanstationmap.core.design
 
 import androidx.annotation.DrawableRes
 
-enum class JRIcons(
-    val token: String,
-    @param:DrawableRes val resource: Int,
-) {
+enum class JRIcons(val token: String, @param:DrawableRes val resource: Int) {
     ArrowRight("arrow-right", R.drawable.design_icon_arrow_right),
     Atrium("atrium", R.drawable.design_icon_atrium),
     Back("back", R.drawable.design_icon_back),

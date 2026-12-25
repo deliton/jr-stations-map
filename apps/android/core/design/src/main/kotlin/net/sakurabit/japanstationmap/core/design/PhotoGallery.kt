@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -44,19 +45,15 @@ fun PhotoPlaceholder(modifier: Modifier = Modifier) {
                     0.55f to middle,
                     1f to end,
                     start = Offset(size.width * 0.32f, 0f),
-                    end = Offset(size.width * 0.68f, size.height),
+                    end = Offset(size.width * 0.68f, size.height)
                 )
             onDrawBehind { drawRect(brush) }
-        },
+        }
     )
 }
 
 @Composable
-fun EmptyPhoto(
-    icon: JRIcons,
-    size: Dp,
-    modifier: Modifier = Modifier,
-) {
+fun EmptyPhoto(icon: JRIcons, size: Dp, modifier: Modifier = Modifier) {
     Box(modifier, contentAlignment = Alignment.Center) {
         PhotoPlaceholder(Modifier.matchParentSize())
         JRIcon(icon, size, JRColor.OnDarkSecondary.color)
@@ -64,11 +61,7 @@ fun EmptyPhoto(
 }
 
 @Composable
-fun PhotoCounter(
-    index: Int,
-    total: Int,
-    modifier: Modifier = Modifier,
-) {
+fun PhotoCounter(index: Int, total: Int, modifier: Modifier = Modifier) {
     val label = stringResource(R.string.design_photo_position, index, total)
     JRText(
         text = "$index / $total",
@@ -78,20 +71,16 @@ fun PhotoCounter(
             modifier
                 .clearAndSetSemantics { contentDescription = label }
                 .background(JRColor.ChromeOverlayStrong.color, ContinuousShape(Radius.pt10))
-                .padding(vertical = Space.pt6, horizontal = Space.pt10),
+                .padding(vertical = Space.pt6, horizontal = Space.pt10)
     )
 }
 
 @Composable
-fun PagerDots(
-    count: Int,
-    current: Int,
-    modifier: Modifier = Modifier,
-) {
+fun PagerDots(count: Int, current: Int, modifier: Modifier = Modifier) {
     val label = stringResource(R.string.design_page_position, current + 1, count)
     Row(
         modifier = modifier.clearAndSetSemantics { contentDescription = label },
-        horizontalArrangement = Arrangement.spacedBy(Space.pt6),
+        horizontalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
         repeat(count) { index ->
             val isCurrent = index == current
@@ -103,34 +92,26 @@ fun PagerDots(
 
 enum class PhotoHeroStyle {
     Station,
-    Place,
+    Place
 }
 
-data class PhotoThumb(
-    val caption: LocalizedText,
-    val icon: JRIcons,
-)
+data class PhotoThumb(val caption: LocalizedText, val icon: JRIcons)
 
 @Composable
-fun PhotoHero(
-    style: PhotoHeroStyle,
-    current: Int,
-    count: Int,
-    onBack: () -> Unit,
-) {
+fun PhotoHero(style: PhotoHeroStyle, current: Int, count: Int, onBack: () -> Unit, modifier: Modifier = Modifier) {
     val frame =
         when (style) {
             PhotoHeroStyle.Station -> Modifier.height(260.dp)
             PhotoHeroStyle.Place -> Modifier.aspectRatio(4f / 3f)
         }
-    Box(Modifier.fillMaxWidth().then(frame).clipToBounds()) {
+    Box(modifier.fillMaxWidth().then(frame).clipToBounds()) {
         PhotoPlaceholder(Modifier.matchParentSize())
         JRIconButton(
             icon = JRIcons.Back,
             label = stringResource(R.string.design_back),
             kind = JRIconButtonKind.floating,
             onClick = onBack,
-            modifier = Modifier.align(Alignment.TopStart).padding(Space.pt16),
+            modifier = Modifier.align(Alignment.TopStart).padding(Space.pt16)
         )
         PhotoCounter(current + 1, count, Modifier.align(Alignment.TopEnd).padding(Space.pt16))
         PagerDots(count, current, Modifier.align(Alignment.BottomCenter).padding(bottom = Space.pt14))
@@ -150,12 +131,7 @@ fun Modifier.selectionRing(isSelected: Boolean): Modifier {
 }
 
 @Composable
-fun PhotoThumbnail(
-    thumb: PhotoThumb,
-    isSelected: Boolean,
-    onSelect: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun PhotoThumbnail(thumb: PhotoThumb, isSelected: Boolean, onSelect: () -> Unit, modifier: Modifier = Modifier) {
     val color = JRColor.TextLabel.color
     PlainButton(onSelect, modifier.width(82.dp).semantics { selected = isSelected }) {
         Column(verticalArrangement = Arrangement.spacedBy(Space.pt5)) {
@@ -164,11 +140,11 @@ fun PhotoThumbnail(
                     .fillMaxWidth()
                     .aspectRatio(4f / 3f)
                     .selectionRing(isSelected)
-                    .clip(ContinuousShape(Radius.pt10)),
+                    .clip(ContinuousShape(Radius.pt10))
             )
             Row(
                 horizontalArrangement = Arrangement.spacedBy(Space.pt5),
-                verticalAlignment = Alignment.CenterVertically,
+                verticalAlignment = Alignment.CenterVertically
             ) {
                 JRIcon(thumb.icon, Size.iconXS, color)
                 JRText(thumb.caption.resolved(), JRTextStyle.SmallLabel, color, fit = TextFit.oneLine)
@@ -177,25 +153,30 @@ fun PhotoThumbnail(
     }
 }
 
+data class GalleryPhotos(val thumbs: List<PhotoThumb>, val current: Int)
+
 @Composable
 fun PhotoGallery(
     style: PhotoHeroStyle,
-    thumbs: List<PhotoThumb>,
-    current: Int,
+    photos: GalleryPhotos,
     onSelect: (Int) -> Unit,
     onBack: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     Column(
-        modifier = Modifier.padding(bottom = Space.pt16),
-        verticalArrangement = Arrangement.spacedBy(Space.pt12),
+        modifier = modifier.padding(bottom = Space.pt16),
+        verticalArrangement = Arrangement.spacedBy(Space.pt12)
     ) {
-        PhotoHero(style, current, thumbs.size, onBack)
+        PhotoHero(style, photos.current, photos.thumbs.size, onBack)
         Row(
-            modifier = Modifier.padding(horizontal = Space.pt16),
-            horizontalArrangement = Arrangement.spacedBy(Space.pt8),
+            modifier =
+                Modifier
+                    .wrapContentWidth(Alignment.CenterHorizontally, unbounded = true)
+                    .padding(horizontal = Space.pt16),
+            horizontalArrangement = Arrangement.spacedBy(Space.pt8)
         ) {
-            thumbs.forEachIndexed { index, thumb ->
-                PhotoThumbnail(thumb, index == current, { onSelect(index) })
+            photos.thumbs.forEachIndexed { index, thumb ->
+                PhotoThumbnail(thumb, index == photos.current, { onSelect(index) })
             }
         }
     }
