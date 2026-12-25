@@ -30,7 +30,8 @@ object LastLine {
 
     fun rebalanced(layout: TextLayoutResult): TextLayoutResult? {
         val text = layout.layoutInput.text
-        if (layout.lineCount != 2 || layout.hasVisualOverflow || !canMove(text)) return null
+        val isLimited = layout.layoutInput.maxLines != Int.MAX_VALUE
+        if (isLimited || layout.lineCount != 2 || layout.hasVisualOverflow || !canMove(text)) return null
         val end = layout.getLineStart(1)
         val start = start(text.text, end)
         if (start == end) return null

@@ -17,6 +17,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assert
@@ -36,7 +37,9 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertEquals
@@ -230,5 +233,23 @@ class ComponentTest {
         val japanese = DesignPreviews.all.filter { it.isJapanese }
         rule.setContent { ComponentCatalog(previews = japanese.take(1)) }
         rule.onNodeWithTag("playbook.${japanese[0].name}").assertDoesNotExist()
+    }
+
+    @Test
+    fun aWebAddressStartsItsNewLinesAfterASlash() {
+        val address = "https://www.openstreetmap.org/copyright"
+        rule.setContent {
+            JRText(address, JRTextStyle.Caption, Color.Black, Modifier.width(190.dp).testTag("address"))
+        }
+        val layouts = mutableListOf<TextLayoutResult>()
+        rule.onNodeWithTag("address").performSemanticsAction(SemanticsActions.GetTextLayoutResult) { read ->
+            assertTrue(read(layouts))
+        }
+        val layout = layouts.single()
+        val lines = (0 until layout.lineCount).map { line ->
+            layout.layoutInput.text.text.substring(layout.getLineStart(line), layout.getLineEnd(line)).trim('\u200B')
+        }
+        assertEquals(listOf("https://", "www.openstreetmap.org/", "copyright"), lines)
+        rule.onNodeWithText(address).assertExists()
     }
 }

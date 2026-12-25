@@ -23,7 +23,7 @@ To add one, add it to a list in `DesignPreviews`, record its picture as the Andr
 
 - **Line height**: `LineFrame` gives a text the height SwiftUI gives it: the font's own ascent and descent for each line, the design's spacing only between lines, rounded up once.
 - **Large text**: a style grows by the line height of the system style it follows, rounded to whole points, as `UIFontMetrics` does. `JRTextScale` has the table.
-- **Line breaks**: a name may break after a hyphen between letters, and a text that may shrink does so before a word is cut. A text of two lines keeps two words, or four Japanese characters, on the last one (`LastLine`).
+- **Line breaks**: a name may break after a hyphen between letters, a web address after a slash, and a text that may shrink does so before a word is cut. A text of two lines keeps two words, or four Japanese characters, on the last one unless it has a limit of lines (`LastLine`).
 - **Rows with a spacer**: an empty `Spacer` in an iPhone row adds the row's gap twice, so the text before it keeps that much more room.
 - **Shadows**: SwiftUI draws the shadow of each part of a view, also onto the parts below it. `jrShadow`, `ringShadow` and `castShadow` do the same part by part.
 - **Corners**: `ContinuousShape` draws the iPhone's continuous corners.
