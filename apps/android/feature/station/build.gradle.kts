@@ -9,5 +9,6 @@ android {
 
 dependencies {
     api(project(":core:design"))
+    implementation(libs.androidx.core.ktx)
     testImplementation(testFixtures(project(":core:data")))
 }
