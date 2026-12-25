@@ -66,7 +66,7 @@ object FixtureDatabase {
 
     fun make(latest: Boolean = true): File {
         val file = empty()
-        val schema = File(checkNotNull(System.getProperty("stations.schema"))).readText()
+        val schema = File(checkNotNull(System.getProperty("jr.repository")), "scripts/data/schema.sql").readText()
         BundledSQLiteDriver().open(file.path).use { connection ->
             val scripts = listOf(schema, OPERATOR_AND_STATIONS, PLACE, HISTORY)
             (if (latest) scripts else scripts + withoutChecks(OLDER)).forEach { run(it, connection) }

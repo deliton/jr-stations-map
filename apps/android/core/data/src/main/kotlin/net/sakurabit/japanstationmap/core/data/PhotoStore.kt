@@ -33,12 +33,13 @@ class PhotoStore(
 
     suspend fun data(url: String): ByteArray {
         val name = PhotoCacheKey.fileName(url)
-        val (saved, isFresh) = guarded {
-            entries[name]?.let { saved(name) to it.isFresh(now(), policy) } ?: (null to false)
+        val (saved, download) = guarded {
+            val entry = entries[name]
+            val saved = entry?.let { saved(name) }
+            saved to if (saved != null && entry.isFresh(now(), policy)) null else download(url, name)
         }
-        if (saved != null && isFresh) return used(saved, name)
         return try {
-            download(url, name).await()
+            download?.await() ?: used(checkNotNull(saved), name)
         } catch (cancellation: CancellationException) {
             throw cancellation
         } catch (error: Exception) {
@@ -67,15 +68,14 @@ class PhotoStore(
         data
     }
 
-    private suspend fun download(url: String, name: String): Deferred<ByteArray> = guarded {
-        inFlight.getOrPut(url) {
-            scope.async {
-                try {
-                    fetch(url).also { data -> guarded { store(data, name) } }
-                } finally {
-                    guarded { inFlight.remove(url) }
-                }
+    private fun download(url: String, name: String): Deferred<ByteArray> = inFlight.getOrPut(url) {
+        scope.async {
+            val result = runCatching { fetch(url) }
+            guarded {
+                result.onSuccess { store(it, name) }
+                inFlight.remove(url)
             }
+            result.getOrThrow()
         }
     }
 
