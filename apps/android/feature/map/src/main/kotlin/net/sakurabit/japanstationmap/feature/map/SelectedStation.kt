@@ -4,8 +4,7 @@ import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.StationDetail
 import net.sakurabit.japanstationmap.core.design.RailLine
-import net.sakurabit.japanstationmap.core.design.SearchMeta
-import net.sakurabit.japanstationmap.core.design.StationHubLabel
+import net.sakurabit.japanstationmap.core.design.StationHubLabelFrame
 import net.sakurabit.japanstationmap.core.design.TagSide
 
 data class SelectedStation(
@@ -24,7 +23,7 @@ data class SelectedStation(
                 id = detail.id,
                 name = detail.summary.name.withoutStation,
                 coordinate = detail.summary.coordinate,
-                lines = SearchMeta.chips(detail.lines.map { it.line }),
+                lines = RailLine.chips(detail.lines.map { it.line }),
             )
     }
 }
@@ -43,7 +42,7 @@ object HubBox {
         station: SelectedStation,
         above: Boolean,
     ): PlaneBox {
-        val box = label(StationHubLabel.width(station.name), above)
+        val box = label(StationHubLabelFrame.width(station.name), above)
         return if (above && station.isShinkansenStop) box.copy(top = box.top - tagRise) else box
     }
 

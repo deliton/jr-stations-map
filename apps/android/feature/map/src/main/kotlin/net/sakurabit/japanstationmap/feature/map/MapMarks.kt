@@ -5,7 +5,7 @@ import net.sakurabit.japanstationmap.core.data.MapPlaceRecord
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import net.sakurabit.japanstationmap.core.data.StationDensity
 import net.sakurabit.japanstationmap.core.data.StationRecord
-import net.sakurabit.japanstationmap.core.design.ShinkansenTag
+import net.sakurabit.japanstationmap.core.design.ShinkansenTagFrame
 import net.sakurabit.japanstationmap.core.design.TagSide
 
 data class HubSpace(
@@ -100,9 +100,8 @@ data class TagLayout(
         ): PlaneBox {
             val radius = if (isHub) MapSize.HUB / 2 else dot / 2
             val lift = if (isHub) HubBox.LIFT else 0.0
-            val corner = ShinkansenTag.corner(radius)
-            val left = if (side == TagSide.Right) corner.x else -corner.x - ShinkansenTag.WIDTH
-            return PlaneBox(left, corner.y - ShinkansenTag.HEIGHT - lift, ShinkansenTag.WIDTH, ShinkansenTag.HEIGHT)
+            val tag = ShinkansenTagFrame.box(radius, side)
+            return PlaneBox(tag.x, tag.y - lift, tag.width, tag.height)
         }
     }
 }

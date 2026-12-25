@@ -17,7 +17,7 @@ import net.sakurabit.japanstationmap.core.data.StationDensity
 import net.sakurabit.japanstationmap.core.data.StationLanguage
 import net.sakurabit.japanstationmap.core.data.StationMapStore
 import net.sakurabit.japanstationmap.core.data.StationRecord
-import net.sakurabit.japanstationmap.core.design.StationHubLabel
+import net.sakurabit.japanstationmap.core.design.StationHubLabelFrame
 import kotlin.math.abs
 import kotlin.math.max
 
@@ -171,7 +171,7 @@ class StationMapModel(
     ): Boolean {
         if (hub == null) return false
         val middle = spot(hub.coordinate)
-        val label = HubBox.label(StationHubLabel.width(hub.name), above = false)
+        val label = HubBox.label(StationHubLabelFrame.width(hub.name), above = false)
         val covers = { place: Coordinate, reach: Double -> label.inset(-reach).holds(screenOffset(place, middle)) }
         return (user != null && covers(user, MapMarks.USER_RADIUS)) ||
             pins(kept).any { it.id != hub.id && covers(it.place, weight.dot / 2 - 2) }
