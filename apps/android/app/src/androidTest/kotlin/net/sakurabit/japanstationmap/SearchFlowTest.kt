@@ -5,6 +5,7 @@ import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertTrue
@@ -28,6 +29,10 @@ class SearchFlowTest {
 
     private fun result(text: String) = hasText(text, substring = true).and(hasClickAction())
 
+    private fun open(text: String) {
+        phone.see(result(text)).performScrollTo().performClick()
+    }
+
     @Test
     fun searchFindsKyotoWithItsLinesAndOpensTheStation() {
         phone.start()
@@ -35,7 +40,7 @@ class SearchFlowTest {
         val kyoto = phone.words(phone.see(result("JR Kyoto Line ·")))
         assertTrue(kyoto, "Kyōto Station" in kyoto && "JR Kyoto Line ·" in kyoto)
         phone.shoot("search-results")
-        phone.see(result("JR Kyoto Line ·")).performClick()
+        open("JR Kyoto Line ·")
         phone.see("station.Q801046")
         phone.tap("screen.back")
         phone.see("home.search")
@@ -48,7 +53,7 @@ class SearchFlowTest {
         phone.see("search.empty")
         phone.shoot("search-empty")
         search("nara")
-        phone.see(result("Kyōto → Nara")).performClick()
+        open("Kyōto → Nara")
         phone.see("line.Q1157044-jr-west")
         phone.tap("screen.back")
         phone.tap("home.search")
@@ -64,7 +69,7 @@ class SearchFlowTest {
         search("toji")
         val temple = phone.words(phone.see(result("Tō-ji Temple")))
         assertTrue(temple, "Tō-ji Temple" in temple && "Temple · " in temple)
-        phone.see(result("Tō-ji Temple")).performClick()
+        open("Tō-ji Temple")
         phone.see("place.Q1046403")
     }
 }

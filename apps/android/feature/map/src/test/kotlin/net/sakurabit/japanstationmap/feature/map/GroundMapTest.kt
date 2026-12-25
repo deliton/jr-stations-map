@@ -17,7 +17,6 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.LocalDarkMode
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -66,7 +65,7 @@ class GroundMapTest {
     }
 
     @Test
-    fun withoutAnAnswerTheBackgroundStays() {
+    fun withoutAnAnswerTheLandStaysEmpty() {
         var isDark by mutableStateOf(false)
         ClosedCamera.starts = 0
         rule.setContent {
@@ -75,10 +74,10 @@ class GroundMapTest {
             }
         }
         until { ClosedCamera.starts == 1 }
-        assertEquals(JRColor.MapBg.argb(isDark = false), color())
+        assertEquals(0xFFFAFAF2.toInt(), color())
         isDark = true
         until { ClosedCamera.starts == 2 }
-        assertEquals(JRColor.MapBg.argb(isDark = true), color())
+        assertEquals(0xFF2B2D31.toInt(), color())
     }
 
     private fun until(isDone: () -> Boolean) {

@@ -13,6 +13,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
@@ -25,7 +26,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
 import net.sakurabit.japanstationmap.core.data.Coordinate
-import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.Motion
 import net.sakurabit.japanstationmap.core.design.isDarkMode
 import net.sakurabit.japanstationmap.core.design.isJapanese
@@ -53,7 +53,7 @@ fun GroundMap(center: Coordinate, zoom: Double, modifier: Modifier = Modifier) {
     val density = LocalDensity.current.density
     val isDark = isDarkMode()
     val isJapanese = isJapanese()
-    BoxWithConstraints(modifier.background(JRColor.MapBg.color).clearAndSetSemantics {}) {
+    BoxWithConstraints(modifier.background(Color(MapPalette.land(isDark))).clearAndSetSemantics {}) {
         val shot =
             GroundShot(
                 center = center,

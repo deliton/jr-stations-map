@@ -3,6 +3,7 @@ package net.sakurabit.japanstationmap.core.design
 import android.graphics.Bitmap
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -13,7 +14,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toPixelMap
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onRoot
@@ -25,6 +28,7 @@ import androidx.core.view.WindowCompat
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import java.io.ByteArrayOutputStream
 import java.io.IOException
+import net.sakurabit.japanstationmap.core.data.Loadable
 import net.sakurabit.japanstationmap.core.data.PhotoRetry
 import net.sakurabit.japanstationmap.core.data.PhotoStore
 import org.junit.Assert.assertEquals
@@ -128,5 +132,38 @@ class ScreenTest {
         rule.runOnIdle { assertTrue(bars.isAppearanceLightStatusBars) }
         rule.onNodeWithTag("screen.back").performClick()
         assertEquals(1, wentBack)
+    }
+
+    @Test
+    fun theClockStaysLightWhenOneDarkScreenFollowsAnother() {
+        var hasFirst by mutableStateOf(true)
+        var hasSecond by mutableStateOf(false)
+        rule.setContent {
+            CompositionLocalProvider(LocalDarkMode provides false) {
+                if (hasFirst) LightStatusBar()
+                if (hasSecond) LightStatusBar()
+            }
+        }
+        val window = rule.activity.window
+        val bars = WindowCompat.getInsetsController(window, window.decorView)
+        hasSecond = true
+        rule.waitForIdle()
+        hasFirst = false
+        rule.runOnIdle { assertFalse(bars.isAppearanceLightStatusBars) }
+        hasSecond = false
+        rule.runOnIdle { assertTrue(bars.isAppearanceLightStatusBars) }
+    }
+
+    @Test
+    fun aMessageStandsInTheMiddleOfItsPage() {
+        rule.setContent {
+            Box(Modifier.size(300.dp, 600.dp).testTag("page")) {
+                LoadingView(Loadable.Missing, placeholder = {}, modifier = Modifier.fillMaxSize()) { _: String -> }
+            }
+        }
+        val page = rule.onNodeWithTag("page").getUnclippedBoundsInRoot()
+        val message = rule.onNodeWithTag("status.message").getUnclippedBoundsInRoot()
+        assertEquals(page.bottom - message.bottom, message.top - page.top)
+        assertTrue(message.top > 100.dp)
     }
 }

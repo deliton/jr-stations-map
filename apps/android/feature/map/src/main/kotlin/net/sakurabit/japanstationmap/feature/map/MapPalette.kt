@@ -1,6 +1,7 @@
 package net.sakurabit.japanstationmap.feature.map
 
 import android.content.Context
+import androidx.core.graphics.toColorInt
 import com.google.gson.JsonArray
 import com.google.gson.JsonParser
 import net.sakurabit.japanstationmap.core.design.JRColor
@@ -55,6 +56,8 @@ object MapPalette {
 
     fun colors(isDark: Boolean): Map<String, String> =
         (if (isDark) dark else light) + shared.mapValues { (_, color) -> css(color.argb(isDark)) }
+
+    fun land(isDark: Boolean): Int = colors(isDark).getValue("land").toColorInt()
 
     fun css(argb: Int): String = "#%06X".format(argb and 0xFFFFFF)
 }

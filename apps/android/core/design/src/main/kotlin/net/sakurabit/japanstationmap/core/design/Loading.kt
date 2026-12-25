@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -94,8 +95,8 @@ fun <T : Any> LoadingView(
         when (shown) {
             is Loadable.Loading -> Shimmering(isAnimated = isAnimated, content = placeholder)
             is Loadable.Loaded -> content(shown.value)
-            is Loadable.Missing -> StatusMessage(StatusTexts.missing())
-            is Loadable.Failed -> StatusMessage(StatusTexts.unreadable())
+            is Loadable.Missing -> StatusMessage(StatusTexts.missing(), Modifier.wrapContentHeight())
+            is Loadable.Failed -> StatusMessage(StatusTexts.unreadable(), Modifier.wrapContentHeight())
         }
     }
 }

@@ -3,6 +3,7 @@ package net.sakurabit.japanstationmap.core.design
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
+import android.view.Window
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.padding
@@ -20,6 +21,7 @@ import androidx.compose.ui.semantics.isTraversalGroup
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.traversalIndex
 import androidx.core.view.WindowCompat
+import java.util.WeakHashMap
 
 val LocalScreenIsFront = compositionLocalOf { true }
 
@@ -57,8 +59,23 @@ fun LightStatusBar() {
     val isDark = isDarkMode()
     DisposableEffect(activity, view, isDark) {
         val bars = WindowCompat.getInsetsController(activity.window, view)
+        LightClocks.hold(activity.window)
         bars.isAppearanceLightStatusBars = false
-        onDispose { bars.isAppearanceLightStatusBars = !isDark }
+        onDispose { bars.isAppearanceLightStatusBars = LightClocks.release(activity.window) && !isDark }
+    }
+}
+
+private object LightClocks {
+    private val holders = WeakHashMap<Window, Int>()
+
+    fun hold(window: Window) {
+        holders[window] = (holders[window] ?: 0) + 1
+    }
+
+    fun release(window: Window): Boolean {
+        val left = (holders[window] ?: 1) - 1
+        holders[window] = left
+        return left == 0
     }
 }
 
