@@ -41,7 +41,6 @@ val fillGlyphRanges = tasks.register<FillGlyphRanges>("fillGlyphRanges") {
 
 android {
     namespace = "net.sakurabit.japanstationmap.feature.map"
-    defaultConfig.testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 }
 
 extensions.getByType<LibraryAndroidComponentsExtension>().onVariants { variant ->
@@ -63,7 +62,4 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.maplibre.android)
     testImplementation(testFixtures(project(":core:data")))
-    androidTestImplementation(libs.androidx.test.junit)
-    androidTestImplementation("androidx.test:core:1.7.0")
-    androidTestImplementation("androidx.test:runner:1.7.0")
 }
