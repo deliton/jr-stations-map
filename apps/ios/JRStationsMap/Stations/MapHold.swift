@@ -7,8 +7,11 @@ final class MapHold {
 
     func letGo() {
         guard let window = anchor?.window else { return }
-        for press in Self.maps(in: window).flatMap({ Self.presses(on: $0) }) {
-            press.isEnabled = false
+        for map in Self.maps(in: window) {
+            for press in Self.presses(on: map) {
+                press.isEnabled = false
+            }
+            MapCatchUp.on(map).settle()
         }
     }
 

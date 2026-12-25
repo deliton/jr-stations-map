@@ -237,6 +237,7 @@ final class FakePan: UIPanGestureRecognizer {
     var now = UIGestureRecognizer.State.possible
     var offset = CGPoint.zero
     var speed = CGPoint.zero
+    var panned = CGPoint.zero
     var touches = 0
 
     override var numberOfTouches: Int { touches }
@@ -247,6 +248,8 @@ final class FakePan: UIPanGestureRecognizer {
     }
 
     override func location(in view: UIView?) -> CGPoint { offset }
+
+    override func translation(in view: UIView?) -> CGPoint { panned }
 
     override func velocity(in view: UIView?) -> CGPoint { speed }
 }

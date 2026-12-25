@@ -15,6 +15,10 @@ struct MapHoldTests {
         }
         #expect(!Self.presses(in: window).isEmpty)
         #expect(!Self.isHeld(in: window))
+        for map in MapHold.maps(in: window) {
+            let watchers = (map.gestureRecognizers ?? []).filter { $0 is MapCatchUp }
+            #expect(watchers.count == 1)
+        }
         window.isHidden = true
     }
 
