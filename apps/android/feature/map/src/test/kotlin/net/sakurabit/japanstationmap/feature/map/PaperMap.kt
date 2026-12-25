@@ -3,6 +3,7 @@ package net.sakurabit.japanstationmap.feature.map
 import android.graphics.PointF
 import android.os.Handler
 import android.os.Looper
+import android.view.TextureView
 import android.view.View
 import android.view.ViewGroup
 import androidx.core.view.children
@@ -13,6 +14,7 @@ import org.maplibre.android.geometry.LatLng
 import org.maplibre.android.maps.MapLibreMap
 import org.maplibre.android.maps.MapView
 import org.maplibre.android.snapshotter.MapSnapshotter
+import org.robolectric.annotation.ClassName
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
 import org.robolectric.annotation.RealObject
@@ -37,6 +39,34 @@ class ClosedCamera {
     companion object {
         var starts = 0
     }
+}
+
+@Implements(
+    className = "org.maplibre.android.maps.renderer.textureview.GLTextureViewRenderThread",
+    isInAndroidSdk = false
+)
+class PaperInk : PaperPress() {
+    @Implementation
+    @Suppress("FunctionName", "UNUSED_PARAMETER", "ktlint:standard:function-naming")
+    fun __constructor__(
+        view: TextureView,
+        @ClassName("org.maplibre.android.maps.renderer.textureview.TextureViewMapRenderer") renderer: Any
+    ) = Unit
+
+    @Implementation
+    fun run() = Unit
+}
+
+@Implements(
+    className = "org.maplibre.android.maps.renderer.textureview.TextureViewRenderThread",
+    isInAndroidSdk = false
+)
+open class PaperPress {
+    @Implementation
+    fun waitForEmpty() = Unit
+
+    @Implementation
+    fun onDestroy() = Unit
 }
 
 @Implements(className = "org.maplibre.android.maps.Transform", isInAndroidSdk = false)
