@@ -10,12 +10,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        test: [testTheLocationButtonComesBackEveryTime, testOnlyATapSelectsAnotherStation]
+        what: [stall, suite, suite2]
     runs-on: macos-15
     timeout-minutes: 75
     env:
       SOURCE_PACKAGES: build/SourcePackages
-      TEST: JRStationsMapUITests/LocationUITests/${{ matrix.test }}
+      WHAT: ${{ matrix.what }}
     steps:
       - uses: actions/checkout@v7
       - run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
@@ -28,11 +28,3 @@ jobs:
           udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "iPhone 16")"
           echo "UDID=$udid" >> "$GITHUB_ENV"
       - run: bash docs/probe/run.sh
-  frames:
-    runs-on: macos-15-intel
-    timeout-minutes: 45
-    env:
-      GH_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/checkout@v7
-      - run: bash docs/probe/frames.sh

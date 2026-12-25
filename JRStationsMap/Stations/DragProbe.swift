@@ -112,7 +112,14 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
         let names = taken.map { "\(type(of: $0))".prefix(26) }
         Self.log("TOUCH has \(names.prefix(14))")
         Self.log("TOUCH has \(names.dropFirst(14))")
+        for map in MapHold.maps(in: window) {
+            let presses = MapHold.presses(on: map).map { "\($0.isEnabled)" }
+            Self.log("TOUCH presses \(presses)")
+        }
         say("began")
+        let environment = ProcessInfo.processInfo.environment
+        guard let stall = Double(environment["STALL"] ?? ""), stall > 0 else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) { Thread.sleep(forTimeInterval: stall / 1000) }
     }
 
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent) {
