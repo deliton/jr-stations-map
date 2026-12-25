@@ -149,7 +149,7 @@ flowchart LR
 
 - `fullSuite` holds what every screen depends on: the Xcode project, the app entry point, assets, shared UI test support, the map itself and the scripts and workflows that run UI tests.
 - A feature lists its source globs and its UI test classes. When the app grows, each screen or flow becomes a feature, for example `map` with `apps/ios/JRStationsMap/Map/**` and `MapUITests`.
-- `noUiImpact` holds what cannot change what the app shows: docs, lint configs, unit tests, the other quality scripts and workflows. Deleted files are classified too, so removing a file also needs a matching entry.
+- `noUiImpact` holds what cannot change what the app shows: docs, lint configs, unit tests, the other quality scripts and workflows. Deleted files are classified too, so removing a file also needs a matching entry. A moved file counts in both places, and its old path may be missing from the map.
 - Add the label `e2e:full` to a PR to force the whole suite. The label is read when the run starts, so it applies from the next push; to apply it to the current commit, re-run the Quality run.
 - `validate` runs on every PR over the whole tree, so the map cannot drift: a new Swift file without a mapping, a UI test class that no feature owns, or a mapping that points at nothing fails the `changes` job.
 
