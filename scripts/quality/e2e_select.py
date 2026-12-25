@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MAP = ROOT / "quality" / "e2e-map.json"
+MOVED_AWAY = "R"
 
 
 def glob_to_regex(pattern: str) -> re.Pattern:
@@ -82,7 +83,7 @@ def classify(change: Change, mapping: dict) -> tuple[str, list[str]]:
         return "full", []
     test_class = ui_test_class(path, mapping)
     if test_class is not None:
-        return ("deleted-test", []) if change.status == "D" else ("test", [test_class])
+        return ("deleted-test", []) if change.status in ("D", MOVED_AWAY) else ("test", [test_class])
     feature_names = features_for(path, mapping)
     if feature_names:
         return "feature", feature_names
@@ -103,6 +104,8 @@ def record(selection: Selection, change: Change, mapping: dict) -> bool:
         for name in values:
             selection.tests.update(mapping["features"][name]["uiTests"])
         selection.reasons.append(f"{change.path}: feature {', '.join(values)}")
+    elif kind == "unmapped" and change.status == MOVED_AWAY:
+        selection.reasons.append(f"{change.path}: moved, its new path decides")
     elif kind == "unmapped":
         selection.unmapped.append(change.path)
     return False
@@ -182,13 +185,19 @@ def git(*args: str) -> str:
     return subprocess.run(["git", *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout
 
 
-def changed_files(base: str, head: str) -> list[Change]:
-    out = git("diff", "--name-status", "--no-renames", f"{base}...{head}")
+def parse_changes(listing: str) -> list[Change]:
     changes = []
-    for line in out.splitlines():
-        status, path = line.split("\t", 1)
-        changes.append(Change(status[0], path))
+    for line in listing.splitlines():
+        status, *paths = line.split("\t")
+        if status[0] == MOVED_AWAY:
+            changes += [Change(MOVED_AWAY, paths[0]), Change("A", paths[1])]
+        else:
+            changes.append(Change(status[0], paths[0]))
     return changes
+
+
+def changed_files(base: str, head: str) -> list[Change]:
+    return parse_changes(git("diff", "--name-status", "--find-renames", "-l0", f"{base}...{head}"))
 
 
 def tracked_files() -> list[str]:
