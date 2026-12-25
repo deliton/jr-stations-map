@@ -1,5 +1,5 @@
-> Task :feature:map:mergeDebugAndroidTestManifest
-> Task :feature:map:processDebugAndroidTestManifest
+> Task :core:location:compressDebugJavaRes
+> Task :core:location:bundleLibRuntimeToDirDebug
 > Task :feature:map:mergeDebugJniLibFolders
 > Task :feature:map:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:map:copyDebugJniLibsProjectOnly
@@ -26,15 +26,15 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :feature:map:compileDebugAndroidTestJavaWithJavac NO-SOURCE
 > Task :feature:map:compressDebugAndroidTestJavaRes
 > Task :feature:map:mergeDebugAndroidTestJavaResource
+> Task :feature:map:mergeLibDexDebugAndroidTest
 > Task :feature:map:dexBuilderDebugAndroidTest
 > Task :feature:map:mergeProjectDexDebugAndroidTest
-> Task :feature:map:mergeLibDexDebugAndroidTest
 > Task :feature:map:packageDebugAndroidTest
 > Task :feature:map:createDebugAndroidTestApkListingFileRedirect
 > Task :feature:map:assembleDebugAndroidTest
 
 [Incubating] Problems report is available at: file:///home/runner/work/jr-stations-map/jr-stations-map/apps/android/build/reports/problems/problems-report.html
 
-BUILD SUCCESSFUL in 2m 43s
-118 actionable tasks: 106 executed, 12 from cache
+BUILD SUCCESSFUL in 3m 48s
+118 actionable tasks: 107 executed, 11 from cache
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
