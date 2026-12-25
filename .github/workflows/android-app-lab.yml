@@ -43,27 +43,27 @@ jobs:
           G
       - run: pip install -r scripts/quality/requirements.txt
       - run: python3 scripts/quality/kotlin_comments.py
-        if: always()
+        if: "!cancelled()"
       - run: python3 scripts/quality/complexity.py
-        if: always()
+        if: "!cancelled()"
       - run: python3 scripts/quality/e2e_select.py validate
-        if: always()
+        if: "!cancelled()"
       - name: Format
-        if: always()
+        if: "!cancelled()"
         working-directory: apps/android
         run: |
           ./gradlew --console=plain -q spotlessApply || true
           git diff | head -400
       - name: Tests
-        if: always()
+        if: "!cancelled()"
         working-directory: apps/android
         run: ./gradlew --console=plain --continue lintDebug testDebugUnitTest
       - name: Lint findings
-        if: always()
+        if: "!cancelled()"
         working-directory: apps/android
         run: cat $(find . -name 'lint-results-debug.txt') || true
       - uses: actions/cache/save@v6
-        if: always()
+        if: "!cancelled()"
         with:
           path: |
             ~/.gradle/caches/modules-2
@@ -114,7 +114,7 @@ jobs:
           timeout 400 $A wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
           bash .github/app-lab.sh
       - name: Pictures
-        if: always()
+        if: "!cancelled()"
         run: |
           for p in lab/*.png; do
             [ -f "$p" ] || continue
@@ -122,7 +122,7 @@ jobs:
             echo "JPG $(basename "${p%.png}") $(base64 -w0 "${p%.png}.jpg")"
           done
       - uses: actions/cache/save@v6
-        if: always()
+        if: "!cancelled()"
         with:
           path: |
             ~/.gradle/caches/modules-2
