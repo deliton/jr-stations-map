@@ -2,20 +2,14 @@ package net.sakurabit.japanstationmap.feature.map
 
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 
-data class ShinkansenPiece(
-    val lineId: String,
-    val points: List<PlanePoint>,
-)
+data class ShinkansenPiece(val lineId: String, val points: List<PlanePoint>)
 
 object ShinkansenRoute {
     const val JOIN = 8.0
     const val STEP = 1.5
     const val SHORTEST = 24.0
 
-    fun routes(
-        pieces: List<ShinkansenPiece>,
-        area: PlaneBox,
-    ): List<List<PlanePoint>> =
+    fun routes(pieces: List<ShinkansenPiece>, area: PlaneBox): List<List<PlanePoint>> =
         joined(pieces).flatMap { visible(thinned(it), area) }.filter { length(it) >= SHORTEST }
 
     fun joined(pieces: List<ShinkansenPiece>): List<List<PlanePoint>> {
@@ -31,10 +25,8 @@ object ShinkansenRoute {
         return found.map { it.points }
     }
 
-    private fun continues(
-        last: ShinkansenPiece,
-        next: ShinkansenPiece,
-    ): Boolean = last.lineId == next.lineId && distance(last.points.last(), next.points.first()) <= JOIN
+    private fun continues(last: ShinkansenPiece, next: ShinkansenPiece): Boolean =
+        last.lineId == next.lineId && distance(last.points.last(), next.points.first()) <= JOIN
 
     fun thinned(path: List<PlanePoint>): List<PlanePoint> {
         if (path.size <= 2) return path
@@ -45,10 +37,7 @@ object ShinkansenRoute {
         return kept + path.last()
     }
 
-    fun visible(
-        path: List<PlanePoint>,
-        area: PlaneBox,
-    ): List<List<PlanePoint>> {
+    fun visible(path: List<PlanePoint>, area: PlaneBox): List<List<PlanePoint>> {
         val runs = mutableListOf<MutableList<PlanePoint>>()
         var isOpen = false
         for ((start, end) in path.zipWithNext()) {
@@ -60,50 +49,29 @@ object ShinkansenRoute {
         return runs
     }
 
-    fun touches(
-        start: PlanePoint,
-        end: PlanePoint,
-        area: PlaneBox,
-    ): Boolean = meets(start.x, end.x, area.left, area.right) && meets(start.y, end.y, area.top, area.bottom)
+    fun touches(start: PlanePoint, end: PlanePoint, area: PlaneBox): Boolean =
+        meets(start.x, end.x, area.left, area.right) && meets(start.y, end.y, area.top, area.bottom)
 
-    private fun meets(
-        start: Double,
-        end: Double,
-        low: Double,
-        high: Double,
-    ): Boolean = (start >= low || end >= low) && (start <= high || end <= high)
+    private fun meets(start: Double, end: Double, low: Double, high: Double): Boolean =
+        (start >= low || end >= low) && (start <= high || end <= high)
 
-    fun beside(
-        path: List<PlanePoint>,
-        offset: Double,
-    ): List<PlanePoint> {
+    fun beside(path: List<PlanePoint>, offset: Double): List<PlanePoint> {
         if (path.size < 2) return path
         return path.zip(LaneSpread.sides(path)) { point, side -> point - side * offset }
     }
 
     fun length(path: List<PlanePoint>): Double = path.zipWithNext(::distance).sum()
 
-    fun distance(
-        start: PlanePoint,
-        end: PlanePoint,
-    ): Double = (end - start).length
+    fun distance(start: PlanePoint, end: PlanePoint): Double = (end - start).length
 
-    fun passes(
-        path: List<PlanePoint>,
-        reach: Double,
-        point: PlanePoint,
-    ): Boolean {
+    fun passes(path: List<PlanePoint>, reach: Double, point: PlanePoint): Boolean {
         val around = PlaneBox(point.x - reach, point.y - reach, 2 * reach, 2 * reach)
         return path.zipWithNext().any { (start, end) ->
             touches(start, end, around) && distance(point, start, end) < reach
         }
     }
 
-    private fun distance(
-        point: PlanePoint,
-        start: PlanePoint,
-        end: PlanePoint,
-    ): Double {
+    private fun distance(point: PlanePoint, start: PlanePoint, end: PlanePoint): Double {
         val along = end - start
         val squared = along.x * along.x + along.y * along.y
         if (squared <= 0) return distance(point, start)

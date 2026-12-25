@@ -36,4 +36,6 @@ extensions.getByType<LibraryAndroidComponentsExtension>().onVariants { variant -
 
 dependencies {
     api(project(":core:data"))
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.core.ktx)
 }

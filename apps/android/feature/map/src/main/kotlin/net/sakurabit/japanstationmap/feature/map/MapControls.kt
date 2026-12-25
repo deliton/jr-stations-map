@@ -26,6 +26,7 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import java.util.Locale
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.design.ContinuousShape
 import net.sakurabit.japanstationmap.core.design.JRColor
@@ -41,12 +42,8 @@ import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.innerBorder
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 import net.sakurabit.japanstationmap.core.design.resolved
-import java.util.Locale
 
-data class AreaChipState(
-    val town: LocalizedText,
-    val isOn: Boolean,
-)
+data class AreaChipState(val town: LocalizedText, val isOn: Boolean)
 
 @Composable
 fun MapControls(
@@ -54,7 +51,7 @@ fun MapControls(
     onLayer: (MapLayer, Boolean) -> Unit,
     area: AreaChipState?,
     onArea: () -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     Column(modifier.fillMaxWidth().padding(top = Space.pt8), horizontalAlignment = Alignment.End) {
         Row(
@@ -63,14 +60,14 @@ fun MapControls(
                     .fillMaxWidth()
                     .horizontalScroll(rememberScrollState())
                     .padding(horizontal = Space.pt16),
-            horizontalArrangement = Arrangement.spacedBy(Space.pt8),
+            horizontalArrangement = Arrangement.spacedBy(Space.pt8)
         ) {
             for (layer in MapLayer.entries) {
                 LayerChip(
                     layer = layer,
                     isOn = layer in layers,
                     onChange = { onLayer(layer, it) },
-                    modifier = Modifier.testTag("map.layer.${layer.id}"),
+                    modifier = Modifier.testTag("map.layer.${layer.id}")
                 )
             }
         }
@@ -81,11 +78,7 @@ fun MapControls(
 }
 
 @Composable
-fun AreaChip(
-    state: AreaChipState,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun AreaChip(state: AreaChipState, onClick: () -> Unit, modifier: Modifier = Modifier) {
     val shape = ContinuousShape(Radius.pt8)
     val town = state.town.resolved()
     val label = stringResource(R.string.map_town_fact, town)
@@ -100,7 +93,7 @@ fun AreaChip(
                 .semantics {
                     contentDescription = label
                     selected = state.isOn
-                },
+                }
     ) {
         Box(Modifier.heightIn(min = Size.hit), contentAlignment = Alignment.Center) {
             JRText(
@@ -111,17 +104,14 @@ fun AreaChip(
                     Modifier
                         .background(fill, shape)
                         .innerBorder(1.dp, edge, shape)
-                        .padding(vertical = Space.pt5, horizontal = Space.pt10),
+                        .padding(vertical = Space.pt5, horizontal = Space.pt10)
             )
         }
     }
 }
 
 @Composable
-fun MapStatusLabel(
-    status: MapStatus,
-    modifier: Modifier = Modifier,
-) {
+fun MapStatusLabel(status: MapStatus, modifier: Modifier = Modifier) {
     JRText(
         text = status.text(),
         style = JRTextStyle.Status,
@@ -131,17 +121,16 @@ fun MapStatusLabel(
                 .testTag("map.status")
                 .semantics { liveRegion = LiveRegionMode.Polite }
                 .background(JRColor.Floating.color, CircleShape)
-                .padding(vertical = Space.pt8, horizontal = Space.pt14),
+                .padding(vertical = Space.pt8, horizontal = Space.pt14)
     )
 }
 
 @Composable
-private fun MapStatus.text(): String =
-    when (this) {
-        MapStatus.Missing -> stringResource(R.string.map_status_missing)
-        MapStatus.Loading -> stringResource(R.string.map_status_loading)
-        MapStatus.Unreadable -> stringResource(R.string.map_status_unreadable)
-        MapStatus.Empty -> stringResource(R.string.map_status_empty)
-        is MapStatus.Stations -> pluralStringResource(R.plurals.map_status_stations, total, total)
-        is MapStatus.Part -> stringResource(R.string.map_status_part, total, shown)
-    }
+private fun MapStatus.text(): String = when (this) {
+    MapStatus.Missing -> stringResource(R.string.map_status_missing)
+    MapStatus.Loading -> stringResource(R.string.map_status_loading)
+    MapStatus.Unreadable -> stringResource(R.string.map_status_unreadable)
+    MapStatus.Empty -> stringResource(R.string.map_status_empty)
+    is MapStatus.Stations -> pluralStringResource(R.plurals.map_status_stations, total, total)
+    is MapStatus.Part -> stringResource(R.string.map_status_part, total, shown)
+}

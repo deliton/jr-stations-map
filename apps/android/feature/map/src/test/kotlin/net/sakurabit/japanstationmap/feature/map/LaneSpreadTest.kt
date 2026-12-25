@@ -1,5 +1,9 @@
 package net.sakurabit.japanstationmap.feature.map
 
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
+import kotlin.math.round
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LaneMark
 import net.sakurabit.japanstationmap.core.data.LinePath
@@ -7,10 +11,6 @@ import net.sakurabit.japanstationmap.core.data.PlanePoint
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import kotlin.math.PI
-import kotlin.math.abs
-import kotlin.math.cos
-import kotlin.math.round
 
 class LaneSpreadTest {
     private fun track(vararg metres: Pair<Int, Int>) =
@@ -19,11 +19,8 @@ class LaneSpreadTest {
     private fun metres(track: List<Coordinate>) =
         track.map { PlanePoint(it.longitude, it.latitude) * METERS_PER_DEGREE }
 
-    private fun moved(
-        spacing: Double,
-        track: List<Coordinate>,
-        vararg lanes: LaneMark,
-    ) = metres(LaneSpread(spacing).apply(track, lanes.toList()))
+    private fun moved(spacing: Double, track: List<Coordinate>, vararg lanes: LaneMark) =
+        metres(LaneSpread(spacing).apply(track, lanes.toList()))
 
     @Test
     fun aPositiveLaneRunsOnTheRightOfTheTrack() {
@@ -55,7 +52,7 @@ class LaneSpreadTest {
                 track(0 to 0, 1000 to 0, 1100 to 0, 2000 to 0),
                 LaneMark(0, 0.0),
                 LaneMark(1, 1.0),
-                LaneMark(2, 0.0),
+                LaneMark(2, 0.0)
             )
         assertTrue(moved.any { abs(it.x - 1050) < 1 && abs(it.y + 10) < 0.1 })
     }

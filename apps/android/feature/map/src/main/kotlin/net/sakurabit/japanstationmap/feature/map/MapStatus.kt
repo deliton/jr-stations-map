@@ -20,14 +20,9 @@ sealed interface MapStatus {
 
     data object Empty : MapStatus
 
-    data class Stations(
-        val total: Int,
-    ) : MapStatus
+    data class Stations(val total: Int) : MapStatus
 
-    data class Part(
-        val shown: Int,
-        val total: Int,
-    ) : MapStatus
+    data class Part(val shown: Int, val total: Int) : MapStatus
 
     val showsPlaces: Boolean
         get() =
@@ -38,14 +33,10 @@ sealed interface MapStatus {
             }
 
     companion object {
-        fun describe(
-            shown: Int,
-            total: Int,
-        ): MapStatus =
-            when (total) {
-                0 -> Empty
-                shown -> Stations(total)
-                else -> Part(shown, total)
-            }
+        fun describe(shown: Int, total: Int): MapStatus = when (total) {
+            0 -> Empty
+            shown -> Stations(total)
+            else -> Part(shown, total)
+        }
     }
 }

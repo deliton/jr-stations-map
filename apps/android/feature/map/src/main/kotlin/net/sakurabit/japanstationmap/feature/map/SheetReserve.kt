@@ -24,29 +24,28 @@ object TallestSheet {
         StationSheetState(
             selection = MapSelection(station(), fact = null, hasPlaces = true),
             trip = StationTrip(TravelDistance.Meters(420.0), walkMinutes = 7),
-            isNearest = true,
+            isNearest = true
         )
 
-    private fun station() =
-        StationDetail(
-            summary =
-                StationSummary(
-                    id = "tallest",
-                    name = LocalizedText("京都鉄道博物館", "Railway Museum"),
-                    reading = null,
-                    coordinate = Coordinate(0.0, 0.0),
-                    city = null,
-                ),
-            prefecture = null,
-            opened = null,
-            buildingYear = null,
-            about = null,
-            codes = emptyList(),
-            operators = emptyList(),
-            lines = lines.map { StationLine(line(it), code = null) },
-            otherLines = emptyList(),
-            photos = emptyList(),
-        )
+    private fun station() = StationDetail(
+        summary =
+            StationSummary(
+                id = "tallest",
+                name = LocalizedText("京都鉄道博物館", "Railway Museum"),
+                reading = null,
+                coordinate = Coordinate(0.0, 0.0),
+                city = null
+            ),
+        prefecture = null,
+        opened = null,
+        buildingYear = null,
+        about = null,
+        codes = emptyList(),
+        operators = emptyList(),
+        lines = lines.map { StationLine(line(it), code = null) },
+        otherLines = emptyList(),
+        photos = emptyList()
+    )
 
     private fun line(title: String): LineSummary {
         val name = LocalizedText(title, title)
@@ -60,7 +59,7 @@ fun StationSheetReserve(modifier: Modifier = Modifier) {
         MapStationSheet(
             state = TallestSheet.state,
             onOpen = {},
-            modifier = modifier.clearAndSetSemantics {}.drawWithContent {},
+            modifier = modifier.clearAndSetSemantics {}.drawWithContent {}
         )
     }
 }

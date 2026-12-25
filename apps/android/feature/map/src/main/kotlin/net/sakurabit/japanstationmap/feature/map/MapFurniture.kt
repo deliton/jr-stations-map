@@ -32,6 +32,8 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import java.text.NumberFormat
+import kotlin.math.abs
 import kotlinx.coroutines.delay
 import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRShadow
@@ -42,8 +44,6 @@ import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.TextFit
 import net.sakurabit.japanstationmap.core.design.isDarkMode
 import net.sakurabit.japanstationmap.core.design.jrShadow
-import java.text.NumberFormat
-import kotlin.math.abs
 
 object MapInk {
     val light = Color(0xFF6B6B70)
@@ -54,15 +54,11 @@ object MapInk {
     val color: Color
         @Composable get() = if (isDarkMode()) dark else light
 
-    fun distance(meters: Double): Pair<Double, String> =
-        if (meters >= 1000) meters / 1000 to "km" else meters to "m"
+    fun distance(meters: Double): Pair<Double, String> = if (meters >= 1000) meters / 1000 to "km" else meters to "m"
 }
 
 @Composable
-fun MapScaleBar(
-    ruler: MapRuler,
-    modifier: Modifier = Modifier,
-) {
+fun MapScaleBar(ruler: MapRuler, modifier: Modifier = Modifier) {
     LaunchedEffect(ruler.changes) {
         delay(MapInk.STILL_MILLIS)
         ruler.hide()
@@ -75,10 +71,7 @@ fun MapScaleBar(
 }
 
 @Composable
-fun RulerBar(
-    mark: RulerMark,
-    modifier: Modifier = Modifier,
-) {
+fun RulerBar(mark: RulerMark, modifier: Modifier = Modifier) {
     val (size, unit) = MapInk.distance(mark.meters)
     val number = NumberFormat.getNumberInstance()
     val color = MapInk.color
@@ -95,11 +88,7 @@ fun RulerBar(
 }
 
 @Composable
-fun MapCompass(
-    heading: Double,
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun MapCompass(heading: Double, onClick: () -> Unit, modifier: Modifier = Modifier) {
     val label = stringResource(R.string.map_reset_north)
     AnimatedVisibility(abs(heading) > 0.5 && abs(heading) < 359.5, modifier, enter = fadeIn(), exit = fadeOut()) {
         PlainButton(onClick, Modifier.testTag("map.compass").semantics { contentDescription = label }) {
@@ -109,7 +98,7 @@ fun MapCompass(
                     .jrShadow(JRShadow.pin, CircleShape)
                     .background(JRColor.Floating.color, CircleShape)
                     .rotate(-heading.toFloat()),
-                contentAlignment = Alignment.Center,
+                contentAlignment = Alignment.Center
             ) {
                 CompassNeedle(Modifier.align(Alignment.TopCenter).padding(top = Space.pt4).size(8.dp, 6.dp))
                 JRText(stringResource(R.string.map_north), JRTextStyle.SmallLabel, JRColor.OnFloating.color)
@@ -119,7 +108,7 @@ fun MapCompass(
 }
 
 @Composable
-private fun CompassNeedle(modifier: Modifier) {
+private fun CompassNeedle(modifier: Modifier = Modifier) {
     val red = JRColor.History.color
     Canvas(modifier) {
         val needle =
@@ -142,7 +131,7 @@ fun MapCredit(modifier: Modifier = Modifier) {
             style = JRTextStyle.Badge,
             color = MapInk.color,
             modifier = Modifier.padding(horizontal = Space.pt16, vertical = Space.pt6),
-            fit = TextFit.oneLine,
+            fit = TextFit.oneLine
         )
     }
 }

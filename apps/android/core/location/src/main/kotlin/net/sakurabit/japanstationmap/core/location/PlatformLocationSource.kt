@@ -17,7 +17,7 @@ import net.sakurabit.japanstationmap.core.data.Coordinate
 
 class PlatformLocationSource(
     private val context: Context,
-    private val memory: PermissionMemory = StoredPermissionMemory(context),
+    private val memory: PermissionMemory = StoredPermissionMemory(context)
 ) : LocationSource {
     private val manager = context.getSystemService(Context.LOCATION_SERVICE) as LocationManager
     private val filter = FixFilter(SystemClock::elapsedRealtime)
@@ -80,7 +80,7 @@ class PlatformLocationSource(
             LocationReading(
                 coordinate = Coordinate(location.latitude, location.longitude),
                 accuracyMeters = location.accuracy.toDouble().takeIf { location.hasAccuracy() },
-                ageSeconds = age(location),
+                ageSeconds = age(location)
             )
         val fix = UserFix.from(reading)?.takeIf(filter::admits) ?: return
         onEvent?.invoke(LocationEvent.Fix(fix))

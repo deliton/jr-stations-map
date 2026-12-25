@@ -9,15 +9,9 @@ import net.sakurabit.japanstationmap.core.data.StationDetail
 import net.sakurabit.japanstationmap.core.data.StationStore
 import net.sakurabit.japanstationmap.core.data.TownFact
 
-data class MapSelection(
-    val detail: StationDetail,
-    val fact: TownFact?,
-    val hasPlaces: Boolean = false,
-)
+data class MapSelection(val detail: StationDetail, val fact: TownFact?, val hasPlaces: Boolean = false)
 
-class MapSelectionModel(
-    private var store: StationStore?,
-) {
+class MapSelectionModel(private var store: StationStore?) {
     val places = MapPlacesModel(store)
     var selection by mutableStateOf<MapSelection?>(null)
         private set
@@ -39,10 +33,7 @@ class MapSelectionModel(
         if (this.store == null) this.store = store
     }
 
-    fun togglePlace(
-        id: String,
-        project: Projection,
-    ) {
+    fun togglePlace(id: String, project: Projection) {
         places.toggle(id, project)
         closeArea()
     }
@@ -104,10 +95,7 @@ class MapSelectionModel(
         if (found.fact == null) showsArea = false
     }
 
-    private suspend fun read(
-        store: StationStore,
-        id: String,
-    ): MapSelection? {
+    private suspend fun read(store: StationStore, id: String): MapSelection? {
         val detail = reading { store.station(id) } ?: return null
         val history = reading { store.history(id) }
         val nearby = reading { store.places(id) }

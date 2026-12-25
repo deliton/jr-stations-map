@@ -10,7 +10,10 @@ class ShinkansenLookTest {
     fun stackedStrokesFadeLikeTheBlurInTheDesign() {
         val strokes = SoftStroke.blurred(width = 16.0, blur = 5.0, opacity = 0.55, steps = 12)
         for (distance in listOf(0.5, 3.0, 5.5, 8.0, 10.5, 13.0, 15.5)) {
-            val seen = strokes.filter { it.width / 2 > distance }.fold(1.0) { left, stroke -> left * (1 - stroke.opacity) }
+            val seen = strokes.filter { it.width / 2 > distance }.fold(1.0) { left, stroke ->
+                left *
+                    (1 - stroke.opacity)
+            }
             val edge = SoftStroke.normal((distance + 8) / 5) - SoftStroke.normal((distance - 8) / 5)
             assertEquals("$distance points from the line", 0.55 * edge, 1 - seen, 0.06)
         }

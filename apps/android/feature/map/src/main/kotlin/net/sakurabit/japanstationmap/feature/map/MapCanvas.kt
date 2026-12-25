@@ -32,12 +32,7 @@ import org.maplibre.android.maps.MapLibreMapOptions
 import org.maplibre.android.maps.MapView
 
 @Composable
-fun MapCanvas(
-    scene: MapScene,
-    engine: MapEngine,
-    onTap: (PlanePoint) -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun MapCanvas(scene: MapScene, engine: MapEngine, onTap: (PlanePoint) -> Unit, modifier: Modifier = Modifier) {
     val view = rememberMapView(engine)
     val density = LocalDensity.current.density
     val tap by rememberUpdatedState(onTap)
@@ -48,7 +43,7 @@ fun MapCanvas(
                 awaitEachGesture {
                     awaitTap()?.let { tap(PlanePoint((it.x / density).toDouble(), (it.y / density).toDouble())) }
                 }
-            },
+            }
     )
     DressMap(engine)
     LaunchedEffect(engine, scene) {
@@ -96,15 +91,10 @@ private fun mapView(context: Context): MapView {
     return MapView(context, options).apply { onCreate(null) }
 }
 
-private class MapViewSteps(
-    private val view: MapView,
-) : LifecycleEventObserver {
+private class MapViewSteps(private val view: MapView) : LifecycleEventObserver {
     private var reached = Lifecycle.State.CREATED
 
-    override fun onStateChanged(
-        source: LifecycleOwner,
-        event: Lifecycle.Event,
-    ) {
+    override fun onStateChanged(source: LifecycleOwner, event: Lifecycle.Event) {
         reached = event.targetState
         when (event) {
             Lifecycle.Event.ON_START -> view.onStart()

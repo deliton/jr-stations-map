@@ -1,5 +1,8 @@
 package net.sakurabit.japanstationmap.feature.map
 
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.cos
 import kotlinx.coroutines.test.runTest
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LineDetail
@@ -13,19 +16,14 @@ import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import kotlin.math.PI
-import kotlin.math.abs
-import kotlin.math.cos
 
 class LineLookTest {
     private val near = checkNotNull(LineWave.fitting(LineDetail.Near))
 
     private fun tint(hex: String?): Tint = LineColor.rgb(hex).let { Tint(it.red, it.green, it.blue) }
 
-    private fun distance(
-        color: Tint,
-        hex: String,
-    ): Double = color.channels.zip(tint(hex).channels) { first, second -> abs(first - second) }.max()
+    private fun distance(color: Tint, hex: String): Double =
+        color.channels.zip(tint(hex).channels) { first, second -> abs(first - second) }.max()
 
     @Test
     fun linesGetThinnerAsTheMapZoomsOut() {
@@ -65,7 +63,7 @@ class LineLookTest {
             listOf(
                 Triple("1E88FF", "3AA8FF", "1457E0"),
                 Triple("B04ADB", "C964F0", "7B2CC9"),
-                Triple("E8452C", "FF7A3D", "D3222E"),
+                Triple("E8452C", "FF7A3D", "D3222E")
             )
         for ((base, light, dark) in tints) {
             val tint = LineTint.of(tint(base))
@@ -141,19 +139,18 @@ class LineLookTest {
     }
 
     @Test
-    fun everyLineIsShadedAndOnlyUpClose() =
-        runTest {
-            val japan = StationArea(MapFixtures.japan)
-            for (detail in listOf(LineDetail.Near, LineDetail.Close)) {
-                val lines = MapFixtures.database.linePaths(detail, japan).map { LinePaint.shaded(it, detail) }
-                assertTrue(lines.any { it.isExpress })
-                assertTrue(lines.all { it.shades.isNotEmpty() })
-            }
-            val far =
-                MapFixtures.database
-                    .linePaths(LineDetail.Overview, japan)
-                    .map { LinePaint.shaded(it, LineDetail.Overview) }
-            assertTrue(far.all { it.shades.isEmpty() && it.pieces.size == 1 })
-            assertTrue(far.filter { it.path.kind == LineKind.Conventional }.isNotEmpty())
+    fun everyLineIsShadedAndOnlyUpClose() = runTest {
+        val japan = StationArea(MapFixtures.japan)
+        for (detail in listOf(LineDetail.Near, LineDetail.Close)) {
+            val lines = MapFixtures.database.linePaths(detail, japan).map { LinePaint.shaded(it, detail) }
+            assertTrue(lines.any { it.isExpress })
+            assertTrue(lines.all { it.shades.isNotEmpty() })
         }
+        val far =
+            MapFixtures.database
+                .linePaths(LineDetail.Overview, japan)
+                .map { LinePaint.shaded(it, LineDetail.Overview) }
+        assertTrue(far.all { it.shades.isEmpty() && it.pieces.size == 1 })
+        assertTrue(far.filter { it.path.kind == LineKind.Conventional }.isNotEmpty())
+    }
 }

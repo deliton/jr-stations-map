@@ -14,40 +14,28 @@ import net.sakurabit.japanstationmap.core.design.JRButtonKind
 import net.sakurabit.japanstationmap.core.design.SearchBar
 import net.sakurabit.japanstationmap.core.design.Space
 
-class HomeActions(
-    val onOpen: (MapRoute) -> Unit,
-    val onSearch: () -> Unit,
-    val onCredits: () -> Unit,
-)
+class HomeActions(val onOpen: (MapRoute) -> Unit, val onSearch: () -> Unit, val onCredits: () -> Unit)
 
 @Composable
-fun HomeScreen(
-    scene: MapScene,
-    actions: HomeActions,
-    modifier: Modifier = Modifier,
-    isCovered: Boolean = false,
-) {
+fun HomeScreen(scene: MapScene, actions: HomeActions, modifier: Modifier = Modifier, isCovered: Boolean = false) {
     MapHomeView(scene, actions.onOpen, modifier, isCovered) {
         HomeBar(actions)
     }
 }
 
 @Composable
-fun HomeBar(
-    actions: HomeActions,
-    modifier: Modifier = Modifier,
-) {
+fun HomeBar(actions: HomeActions, modifier: Modifier = Modifier) {
     Row(
         modifier = modifier.fillMaxWidth().padding(start = Space.pt16, top = Space.pt8, end = Space.pt16),
         horizontalArrangement = Arrangement.spacedBy(Space.pt8),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         SearchBar(actions.onSearch, Modifier.weight(1f).testTag("home.search"))
         JRButton(
             title = stringResource(R.string.map_about),
             onClick = actions.onCredits,
             modifier = Modifier.testTag("home.credits"),
-            kind = JRButtonKind.small,
+            kind = JRButtonKind.small
         )
     }
 }

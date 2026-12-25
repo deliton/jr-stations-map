@@ -1,9 +1,9 @@
 package net.sakurabit.japanstationmap.feature.map
 
-import net.sakurabit.japanstationmap.core.data.MapRegion
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import net.sakurabit.japanstationmap.core.data.MapRegion
 import net.sakurabit.japanstationmap.core.data.NearbyStation
 import net.sakurabit.japanstationmap.core.data.StationStore
 import net.sakurabit.japanstationmap.core.location.LocationAccess
@@ -13,14 +13,10 @@ import net.sakurabit.japanstationmap.core.location.UserFix
 enum class LocationNotice {
     Off,
     Far,
-    Unknown,
+    Unknown
 }
 
-data class MapMove(
-    val region: MapRegion,
-    val glides: Boolean = false,
-    val number: Int = 0,
-)
+data class MapMove(val region: MapRegion, val glides: Boolean = false, val number: Int = 0)
 
 class MapLocator {
     var move by mutableStateOf(MapMove(StationMapDefaults.start))
@@ -33,11 +29,7 @@ class MapLocator {
     private var isOpening = true
     private var isWaiting = false
 
-    suspend fun update(
-        fix: UserFix?,
-        store: StationStore?,
-        picker: MapSelectionModel,
-    ) {
+    suspend fun update(fix: UserFix?, store: StationStore?, picker: MapSelectionModel) {
         if (fix == null || store == null) {
             nearestId = null
             return
@@ -52,11 +44,7 @@ class MapLocator {
         }
     }
 
-    suspend fun locate(
-        location: LocationModel,
-        store: StationStore?,
-        picker: MapSelectionModel,
-    ) {
+    suspend fun locate(location: LocationModel, store: StationStore?, picker: MapSelectionModel) {
         if (location.access == LocationAccess.Denied) {
             notice = LocationNotice.Off
             return
@@ -72,11 +60,7 @@ class MapLocator {
         notice = LocationNotice.Unknown
     }
 
-    private suspend fun recenter(
-        fix: UserFix,
-        station: NearbyStation?,
-        picker: MapSelectionModel,
-    ) {
+    private suspend fun recenter(fix: UserFix, station: NearbyStation?, picker: MapSelectionModel) {
         isWaiting = false
         isOpening = false
         if (station == null) {
@@ -87,11 +71,7 @@ class MapLocator {
         picker.arrive(station.id)
     }
 
-    private suspend fun open(
-        fix: UserFix,
-        station: NearbyStation?,
-        picker: MapSelectionModel,
-    ) {
+    private suspend fun open(fix: UserFix, station: NearbyStation?, picker: MapSelectionModel) {
         if (isMovedByHand || picker.isTapped) {
             isOpening = false
             return
@@ -104,10 +84,7 @@ class MapLocator {
         picker.arrive(station.id)
     }
 
-    private fun go(
-        region: MapRegion,
-        glides: Boolean,
-    ) {
+    private fun go(region: MapRegion, glides: Boolean) {
         move = MapMove(region, glides, move.number + 1)
     }
 

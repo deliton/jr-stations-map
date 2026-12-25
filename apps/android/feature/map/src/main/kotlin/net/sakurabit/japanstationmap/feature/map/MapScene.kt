@@ -4,26 +4,26 @@ import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import kotlin.math.abs
+import kotlin.math.max
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LineDetail
 import net.sakurabit.japanstationmap.core.data.MapRegion
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import net.sakurabit.japanstationmap.core.data.PlaneSize
 import net.sakurabit.japanstationmap.core.data.StationArea
-import net.sakurabit.japanstationmap.core.data.StationMapStore
 import net.sakurabit.japanstationmap.core.data.StationLanguage
+import net.sakurabit.japanstationmap.core.data.StationMapStore
 import net.sakurabit.japanstationmap.core.data.StationStore
 import net.sakurabit.japanstationmap.core.design.MapLayer
 import net.sakurabit.japanstationmap.core.location.LocationModel
-import kotlin.math.abs
-import kotlin.math.max
 
 data class MapWindow(
     val size: PlaneSize,
     val left: Double = 0.0,
     val top: Double = 0.0,
     val right: Double = 0.0,
-    val bottom: Double = 0.0,
+    val bottom: Double = 0.0
 ) {
     val open: PlaneSize
         get() = PlaneSize(max(size.width - left - right, 1.0), max(size.height - top - bottom, 1.0))
@@ -33,16 +33,9 @@ data class MapWindow(
         get() = size.width > 0 && size.height > 0 && top > 0 && bottom > 0
 }
 
-class MapStores(
-    val map: StationMapStore?,
-    val stations: StationStore?,
-)
+class MapStores(val map: StationMapStore?, val stations: StationStore?)
 
-class MapScene(
-    stores: MapStores,
-    language: StationLanguage,
-    val location: LocationModel?,
-) {
+class MapScene(stores: MapStores, language: StationLanguage, val location: LocationModel?) {
     val store = stores.stations
     val map = StationMapModel(stores.map, language)
     val picker = MapSelectionModel(stores.stations)
@@ -77,13 +70,10 @@ class MapScene(
             setOfNotNull(
                 MapLayer.Stations.takeIf { showsStations },
                 MapLayer.History.takeIf { places.showsHistory },
-                MapLayer.Sights.takeIf { places.showsSights },
+                MapLayer.Sights.takeIf { places.showsSights }
             )
 
-    fun show(
-        layer: MapLayer,
-        isOn: Boolean,
-    ) {
+    fun show(layer: MapLayer, isOn: Boolean) {
         when (layer) {
             MapLayer.Stations -> showsStations = isOn
             MapLayer.History -> places.showsHistory = isOn
@@ -91,18 +81,12 @@ class MapScene(
         }
     }
 
-    fun project(
-        place: Coordinate,
-        sight: MapSight? = this.sight,
-    ): PlanePoint? {
+    fun project(place: Coordinate, sight: MapSight? = this.sight): PlanePoint? {
         if (sight == null) return null
         return tilted?.invoke(place) ?: (FlatMap(sight).place(place) + window.focus)
     }
 
-    fun follow(
-        next: MapSight,
-        tilted: Projection?,
-    ) {
+    fun follow(next: MapSight, tilted: Projection?) {
         ruler.follow(sight, next)
         this.tilted = tilted
         sight = next
@@ -141,8 +125,8 @@ class MapScene(
                 stations = marks.stations.map { it.place },
                 hub = if (showsStations) picker.marked?.coordinate else null,
                 labelIsAbove = marks.labelIsAbove,
-                space = if (showsStations) marks.hubSpace else HubSpace(),
-            ),
+                space = if (showsStations) marks.hubSpace else HubSpace()
+            )
         ) { FlatMap(sight).place(it).takeIf { spot -> isNear(spot) } }
     }
 

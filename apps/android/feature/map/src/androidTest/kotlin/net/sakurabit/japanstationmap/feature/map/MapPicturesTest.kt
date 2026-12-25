@@ -102,11 +102,7 @@ class MapPicturesTest {
         shoot("dark-1-osaka")
     }
 
-    private fun open(
-        name: String,
-        fix: UserFix?,
-        isDark: Boolean = false,
-    ) {
+    private fun open(name: String, fix: UserFix?, isDark: Boolean = false) {
         note("== $name")
         val context = phone.targetContext
         density = context.resources.displayMetrics.density
@@ -141,30 +137,19 @@ class MapPicturesTest {
 
     private fun tap(point: PlanePoint) = move(listOf(listOf(point)), millis = 60)
 
-    private fun swipe(
-        from: PlanePoint,
-        to: PlanePoint,
-    ) = move(listOf(between(from, to)), millis = 400)
+    private fun swipe(from: PlanePoint, to: PlanePoint) = move(listOf(between(from, to)), millis = 400)
 
-    private fun pinch(
-        from: Double,
-        to: Double,
-    ) {
+    private fun pinch(from: Double, to: Double) {
         val middle = scene.window.focus
         val left = between(PlanePoint(middle.x - from / 2, middle.y), PlanePoint(middle.x - to / 2, middle.y))
         val right = between(PlanePoint(middle.x + from / 2, middle.y), PlanePoint(middle.x + to / 2, middle.y))
         move(listOf(left, right), millis = 500)
     }
 
-    private fun between(
-        from: PlanePoint,
-        to: PlanePoint,
-    ): List<PlanePoint> = (0..24).map { from + (to - from) * (it / 24.0) }
+    private fun between(from: PlanePoint, to: PlanePoint): List<PlanePoint> =
+        (0..24).map { from + (to - from) * (it / 24.0) }
 
-    private fun move(
-        fingers: List<List<PlanePoint>>,
-        millis: Long,
-    ) {
+    private fun move(fingers: List<List<PlanePoint>>, millis: Long) {
         val start = SystemClock.uptimeMillis()
         send(start, MotionEvent.ACTION_DOWN, fingers.take(1).map { it.first() })
         if (fingers.size > 1) {
@@ -182,11 +167,7 @@ class MapPicturesTest {
         send(start, MotionEvent.ACTION_UP, fingers.take(1).map { it.last() })
     }
 
-    private fun send(
-        start: Long,
-        action: Int,
-        points: List<PlanePoint>,
-    ) {
+    private fun send(start: Long, action: Int, points: List<PlanePoint>) {
         val hands =
             points.mapIndexed { index, _ ->
                 PointerProperties().apply {
@@ -206,16 +187,14 @@ class MapPicturesTest {
         val event =
             MotionEvent.obtain(
                 start, SystemClock.uptimeMillis(), action, points.size, hands.toTypedArray(), spots.toTypedArray(),
-                0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0,
+                0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0
             )
         phone.sendPointerSync(event)
         event.recycle()
     }
 }
 
-private class FixedSource(
-    private val fix: UserFix?,
-) : LocationSource {
+private class FixedSource(private val fix: UserFix?) : LocationSource {
     override val access = if (fix == null) LocationAccess.Denied else LocationAccess.Allowed
     override var onEvent: ((LocationEvent) -> Unit)? = null
 

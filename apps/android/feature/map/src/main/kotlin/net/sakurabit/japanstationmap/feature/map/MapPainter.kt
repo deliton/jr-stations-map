@@ -11,63 +11,35 @@ import org.maplibre.android.style.sources.GeoJsonSource
 import org.maplibre.geojson.FeatureCollection
 
 interface MapPaper {
-    fun draw(
-        source: String,
-        features: FeatureCollection,
-    )
+    fun draw(source: String, features: FeatureCollection)
 
-    fun look(
-        layer: String,
-        vararg values: PropertyValue<*>,
-    )
+    fun look(layer: String, vararg values: PropertyValue<*>)
 
-    fun stamp(
-        name: String,
-        picture: Bitmap,
-    )
+    fun stamp(name: String, picture: Bitmap)
 }
 
-class StylePaper(
-    private val style: Style,
-) : MapPaper {
-    override fun draw(
-        source: String,
-        features: FeatureCollection,
-    ) {
+class StylePaper(private val style: Style) : MapPaper {
+    override fun draw(source: String, features: FeatureCollection) {
         if (style.isFullyLoaded) style.getSourceAs<GeoJsonSource>(source)?.setGeoJson(features)
     }
 
-    override fun look(
-        layer: String,
-        vararg values: PropertyValue<*>,
-    ) {
+    override fun look(layer: String, vararg values: PropertyValue<*>) {
         if (style.isFullyLoaded) style.getLayer(layer)?.setProperties(*values)
     }
 
-    override fun stamp(
-        name: String,
-        picture: Bitmap,
-    ) {
+    override fun stamp(name: String, picture: Bitmap) {
         if (style.isFullyLoaded) style.addImage(name, picture)
     }
 }
 
-data class LineFeatures(
-    val tracks: FeatureCollection,
-    val shades: FeatureCollection,
-    val glow: FeatureCollection,
-) {
+data class LineFeatures(val tracks: FeatureCollection, val shades: FeatureCollection, val glow: FeatureCollection) {
     companion object {
-        fun of(
-            lines: List<ShadedLine>,
-            express: List<ExpressPath>,
-        ) = LineFeatures(MapFeatures.tracks(lines), MapFeatures.shades(lines), MapFeatures.glow(express))
+        fun of(lines: List<ShadedLine>, express: List<ExpressPath>) =
+            LineFeatures(MapFeatures.tracks(lines), MapFeatures.shades(lines), MapFeatures.glow(express))
     }
 }
 
-class MapPainter(
-    private val paper: MapPaper,
-) {
+class MapPainter(private val paper: MapPaper) {
     fun lines(lines: LineFeatures) {
         paper.draw("glow", lines.glow)
         paper.draw("tracks", lines.tracks)
@@ -88,7 +60,7 @@ class MapPainter(
         paper.look(
             "station",
             PropertyFactory.circleRadius((weight.dot / 2 - ring).toFloat()),
-            PropertyFactory.circleStrokeWidth(ring.toFloat()),
+            PropertyFactory.circleStrokeWidth(ring.toFloat())
         )
     }
 
@@ -99,10 +71,8 @@ class MapPainter(
         paper.draw("tags", MapFeatures.tags(marks))
     }
 
-    fun places(
-        marks: MapMarks,
-        selectedId: String?,
-    ) = paper.draw("places", MapFeatures.places(marks.places, selectedId))
+    fun places(marks: MapMarks, selectedId: String?) =
+        paper.draw("places", MapFeatures.places(marks.places, selectedId))
 
     fun person(fix: UserFix?) {
         val spot = fix?.takeIf { it.isExact }
@@ -111,19 +81,13 @@ class MapPainter(
         paper.draw("reach", MapFeatures.one(reach?.let { MapFeatures.circle(it.coordinate, it.accuracyMeters) }))
     }
 
-    fun hub(
-        stamp: HubStamp?,
-        source: HubSource,
-    ) = paper.draw(source.id, MapFeatures.one(stamp?.let { MapFeatures.stamped(it.station.coordinate, it) }))
+    fun hub(stamp: HubStamp?, source: HubSource) =
+        paper.draw(source.id, MapFeatures.one(stamp?.let { MapFeatures.stamped(it.station.coordinate, it) }))
 
-    fun grow(
-        source: HubSource,
-        size: Double,
-        opacity: Double,
-    ) = paper.look(
+    fun grow(source: HubSource, size: Double, opacity: Double) = paper.look(
         source.id,
         PropertyFactory.iconSize(size.toFloat()),
-        PropertyFactory.iconOpacity(clamped(opacity, 0.0, 1.0).toFloat()),
+        PropertyFactory.iconOpacity(clamped(opacity, 0.0, 1.0).toFloat())
     )
 
     fun stamps(pictures: Map<Stamp, Bitmap>) {
@@ -135,9 +99,7 @@ class MapPainter(
     private fun opacity(value: Double) = PropertyFactory.lineOpacity(value.toFloat())
 }
 
-enum class HubSource(
-    val id: String,
-) {
+enum class HubSource(val id: String) {
     Arriving("hub"),
-    Leaving("hub-leaving"),
+    Leaving("hub-leaving")
 }

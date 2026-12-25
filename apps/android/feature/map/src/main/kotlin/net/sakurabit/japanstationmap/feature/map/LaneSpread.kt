@@ -1,8 +1,5 @@
 package net.sakurabit.japanstationmap.feature.map
 
-import net.sakurabit.japanstationmap.core.data.Coordinate
-import net.sakurabit.japanstationmap.core.data.LaneMark
-import net.sakurabit.japanstationmap.core.data.PlanePoint
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos
@@ -11,28 +8,20 @@ import kotlin.math.log2
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.pow
+import net.sakurabit.japanstationmap.core.data.Coordinate
+import net.sakurabit.japanstationmap.core.data.LaneMark
+import net.sakurabit.japanstationmap.core.data.PlanePoint
 
-data class LaneSpread(
-    val spacing: Double,
-) {
-    private data class Stop(
-        val distance: Double,
-        val lane: Double,
-    )
+data class LaneSpread(val spacing: Double) {
+    private data class Stop(val distance: Double, val lane: Double)
 
-    fun following(
-        scale: Double,
-        latitude: Double,
-    ): LaneSpread {
+    fun following(scale: Double, latitude: Double): LaneSpread {
         if (scale <= 0 || !scale.isFinite()) return this
         val drift = abs(log2(exactSpacing(scale, latitude) / spacing))
         return if (drift < SLACK) this else at(scale, latitude)
     }
 
-    fun apply(
-        track: List<Coordinate>,
-        lanes: List<LaneMark>,
-    ): List<Coordinate> {
+    fun apply(track: List<Coordinate>, lanes: List<LaneMark>): List<Coordinate> {
         if (track.size < 2 || lanes.isEmpty()) return track
         val tall = METERS_PER_DEGREE
         val wide = tall * cos(track.first().latitude * PI / 180)
@@ -52,10 +41,7 @@ data class LaneSpread(
         }
     }
 
-    private fun stops(
-        lanes: List<LaneMark>,
-        along: List<Double>,
-    ): List<Stop> {
+    private fun stops(lanes: List<LaneMark>, along: List<Double>): List<Stop> {
         val total = along.last()
         val starts = lanes.map { along[min(it.start, along.size - 1)] } + total
         val changes =
@@ -74,24 +60,16 @@ data class LaneSpread(
         const val SLACK = 0.2
         const val STEPS = 4.0
 
-        fun at(
-            scale: Double,
-            latitude: Double,
-        ): LaneSpread = LaneSpread(2.0.pow(floor(log2(exactSpacing(scale, latitude)) * STEPS + 0.5) / STEPS))
+        fun at(scale: Double, latitude: Double): LaneSpread =
+            LaneSpread(2.0.pow(floor(log2(exactSpacing(scale, latitude)) * STEPS + 0.5) / STEPS))
 
-        fun exactSpacing(
-            scale: Double,
-            latitude: Double,
-        ): Double =
+        fun exactSpacing(scale: Double, latitude: Double): Double =
             360 * METERS_PER_DEGREE * cos(latitude * PI / 180) / scale * LineWeight.at(scale, latitude).lane
 
         fun distances(points: List<PlanePoint>): List<Double> =
             points.zipWithNext().runningFold(0.0) { walked, (start, end) -> walked + (end - start).length }
 
-        fun cuts(
-            distances: List<Double>,
-            total: Double,
-        ): List<Double> {
+        fun cuts(distances: List<Double>, total: Double): List<Double> {
             val kept = mutableListOf(0.0)
             for (distance in distances.filter { it > SHORTEST && it < total - SHORTEST }.sorted()) {
                 if (distance - kept.last() > SHORTEST) kept += distance
@@ -99,11 +77,7 @@ data class LaneSpread(
             return kept + total
         }
 
-        fun <Value> blend(
-            cuts: List<Double>,
-            along: List<Double>,
-            mix: (Int, Double) -> Value,
-        ): List<Value> {
+        fun <Value> blend(cuts: List<Double>, along: List<Double>, mix: (Int, Double) -> Value): List<Value> {
             var index = 0
             return cuts.map { cut ->
                 while (index < along.size - 2 && along[index + 1] < cut) index += 1
@@ -122,11 +96,7 @@ data class LaneSpread(
             }
         }
 
-        fun mix(
-            start: PlanePoint,
-            end: PlanePoint,
-            share: Double,
-        ): PlanePoint = start + (end - start) * share
+        fun mix(start: PlanePoint, end: PlanePoint, share: Double): PlanePoint = start + (end - start) * share
 
         private fun unit(offset: PlanePoint): PlanePoint {
             val size = offset.length

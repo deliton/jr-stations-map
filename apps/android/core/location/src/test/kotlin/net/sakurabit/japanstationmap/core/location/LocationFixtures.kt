@@ -9,9 +9,7 @@ object LocationFixtures {
     val saoPaulo = UserFix(Coordinate(-23.55, -46.63), 10.0)
 }
 
-class FakeLocationSource(
-    override var access: LocationAccess = LocationAccess.Undecided,
-) : LocationSource {
+class FakeLocationSource(override var access: LocationAccess = LocationAccess.Undecided) : LocationSource {
     override var onEvent: ((LocationEvent) -> Unit)? = null
     var asks = 0
         private set

@@ -10,6 +10,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import kotlin.math.max
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.MapPlaceRecord
 import net.sakurabit.japanstationmap.core.data.PlaceKind
@@ -25,7 +26,6 @@ import net.sakurabit.japanstationmap.core.design.StationHubLabel
 import net.sakurabit.japanstationmap.core.design.StationHubLabelFrame
 import net.sakurabit.japanstationmap.core.design.TagSide
 import net.sakurabit.japanstationmap.core.design.icon
-import kotlin.math.max
 
 sealed interface Stamp {
     val key: String
@@ -35,10 +35,7 @@ sealed interface Stamp {
     fun Draw()
 }
 
-data class PinStamp(
-    val kind: PlaceKind,
-    val isLarge: Boolean,
-) : Stamp {
+data class PinStamp(val kind: PlaceKind, val isLarge: Boolean) : Stamp {
     override val key: String get() = "pin ${kind.category} ${kind.layer} $isLarge"
     override val size: PlaneSize get() = PlaneSize(WIDTH, HEIGHT)
 
@@ -54,17 +51,12 @@ data class PinStamp(
         const val WIDTH = 72.0
         const val HEIGHT = 124.0
 
-        fun of(
-            place: MapPlaceRecord,
-            selectedId: String?,
-        ) = PinStamp(place.kind, isLarge = place.isLandmark || place.id == selectedId)
+        fun of(place: MapPlaceRecord, selectedId: String?) =
+            PinStamp(place.kind, isLarge = place.isLandmark || place.id == selectedId)
     }
 }
 
-data class TagStamp(
-    val dot: Double,
-    val side: TagSide,
-) : Stamp {
+data class TagStamp(val dot: Double, val side: TagSide) : Stamp {
     override val key: String get() = "tag $dot $side"
     override val size: PlaneSize get() = PlaneSize(WIDTH, HEIGHT)
 
@@ -81,16 +73,15 @@ data class TagStamp(
     }
 }
 
-data class HubStamp(
-    val station: SelectedStation,
-    val labelIsAbove: Boolean,
-    val tag: TagSide?,
-) : Stamp {
+data class HubStamp(val station: SelectedStation, val labelIsAbove: Boolean, val tag: TagSide?) : Stamp {
     override val key: String
         get() = "hub ${station.id} $labelIsAbove $tag"
 
     override val size: PlaneSize
-        get() = PlaneSize(max(LEAST_WIDTH, StationHubLabelFrame.width(station.name) + 2 * MARGIN), HubBox.HEIGHT + 2 * MARGIN)
+        get() = PlaneSize(
+            max(LEAST_WIDTH, StationHubLabelFrame.width(station.name) + 2 * MARGIN),
+            HubBox.HEIGHT + 2 * MARGIN
+        )
 
     @Composable
     override fun Draw() {
@@ -111,7 +102,20 @@ data object UserStamp : Stamp {
     override fun Draw() {
         Box(Modifier.size(32.dp), contentAlignment = Alignment.Center) {
             for ((color, diameter) in discs) {
-                Box(Modifier.size(diameter).background(color.color.copy(alpha = if (diameter == 8.dp) 0.9f else 1f), CircleShape))
+                Box(
+                    Modifier.size(diameter).background(
+                        color.color.copy(
+                            alpha = if (diameter ==
+                                8.dp
+                            ) {
+                                0.9f
+                            } else {
+                                1f
+                            }
+                        ),
+                        CircleShape
+                    )
+                )
             }
         }
     }
@@ -120,17 +124,14 @@ data object UserStamp : Stamp {
 }
 
 @Composable
-fun StationHub(
-    hub: HubStamp,
-    modifier: Modifier = Modifier,
-) {
+fun StationHub(hub: HubStamp, modifier: Modifier = Modifier) {
     val label = HubBox.label(hub.station, hub.labelIsAbove)
     Box(modifier, contentAlignment = Alignment.Center) {
         Box(
             Modifier
                 .offset(y = -(HubBox.POINTER_HEIGHT / 2).dp)
                 .size(HubBox.POINTER_WIDTH.dp, HubBox.POINTER_HEIGHT.dp)
-                .background(JRColor.OnColored.color, PinTail()),
+                .background(JRColor.OnColored.color, PinTail())
         )
         InterchangeHub(hub.station.lines, Modifier.offset(y = -HubBox.LIFT.dp))
         if (hub.station.isShinkansenStop && hub.tag != null) {

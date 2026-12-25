@@ -29,15 +29,10 @@ import net.sakurabit.japanstationmap.core.design.isAccessibilitySize
 import net.sakurabit.japanstationmap.core.design.resolved
 
 @Composable
-fun MapAreaSheet(
-    fact: TownFact,
-    onClose: () -> Unit,
-    modifier: Modifier = Modifier,
-    creditsOpen: Boolean = false,
-) {
+fun MapAreaSheet(fact: TownFact, onClose: () -> Unit, modifier: Modifier = Modifier, creditsOpen: Boolean = false) {
     BottomSheet(
         modifier = modifier.testTag("map.area"),
-        header = { AreaHeader(fact.town, onClose) },
+        header = { AreaHeader(fact.town, onClose) }
     ) {
         JRText(fact.text.resolved(), JRTextStyle.Body, JRColor.TextBody.color, Modifier.fillMaxWidth())
         CreditsFooter(ScreenCredits.of(sources = listOfNotNull(fact.source)), startsOpen = creditsOpen)
@@ -45,10 +40,7 @@ fun MapAreaSheet(
 }
 
 @Composable
-private fun AreaHeader(
-    town: LocalizedText,
-    onClose: () -> Unit,
-) {
+private fun AreaHeader(town: LocalizedText, onClose: () -> Unit) {
     Row {
         TownNames(town, Modifier.weight(1f).padding(end = Space.pt20).alignByBaseline())
         JRIconButton(
@@ -56,16 +48,13 @@ private fun AreaHeader(
             label = stringResource(R.string.map_close),
             kind = JRIconButtonKind.plain,
             onClick = onClose,
-            modifier = Modifier.testTag("map.area.close").alignBy { it.measuredHeight },
+            modifier = Modifier.testTag("map.area.close").alignBy { it.measuredHeight }
         )
     }
 }
 
 @Composable
-private fun TownNames(
-    town: LocalizedText,
-    modifier: Modifier,
-) {
+private fun TownNames(town: LocalizedText, modifier: Modifier = Modifier) {
     val isLarge = isAccessibilitySize()
     val fit = TextFit(maxLines = if (isLarge) 2 else 1, minScale = SheetFrame.SMALLEST_NAME)
     val names: @Composable () -> Unit = {
@@ -74,14 +63,14 @@ private fun TownNames(
             style = JRTextStyle.TitleSheet,
             color = JRColor.Ink.color,
             modifier = Modifier.semantics { heading() },
-            fit = fit,
+            fit = fit
         )
         JRText(
             text = town.counterpart(),
             style = JRTextStyle.JpSheet,
             color = JRColor.Ink.color,
             modifier = Modifier.semantics { hideFromAccessibility() },
-            fit = fit,
+            fit = fit
         )
     }
     if (isLarge) Column(modifier) { names() } else SqueezedPair(Space.pt10, modifier) { names() }

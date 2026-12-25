@@ -8,10 +8,7 @@ import net.sakurabit.japanstationmap.core.data.StationRecord
 import net.sakurabit.japanstationmap.core.design.ShinkansenTagFrame
 import net.sakurabit.japanstationmap.core.design.TagSide
 
-data class HubSpace(
-    val raisedLabel: MapCover? = null,
-    val tagSides: List<MapCover> = emptyList(),
-)
+data class HubSpace(val raisedLabel: MapCover? = null, val tagSides: List<MapCover> = emptyList())
 
 data class MapMarks(
     val stations: List<StationRecord>,
@@ -20,7 +17,7 @@ data class MapMarks(
     val dot: Double,
     val labelIsAbove: Boolean = false,
     val places: List<MapPlaceRecord> = emptyList(),
-    val user: Coordinate? = null,
+    val user: Coordinate? = null
 ) {
     val hub: StationRecord? get() = stations.firstOrNull { it.id == selected?.id }
 
@@ -31,7 +28,7 @@ data class MapMarks(
         get() =
             HubSpace(
                 raisedLabel = if (labelIsAbove) hub?.let(::label) else null,
-                tagSides = hub?.takeIf { it.isShinkansenStop }?.let(::bothTags).orEmpty(),
+                tagSides = hub?.takeIf { it.isShinkansenStop }?.let(::bothTags).orEmpty()
             )
 
     val covers: List<MapCover>
@@ -43,10 +40,8 @@ data class MapMarks(
 
     private fun bothTags(station: StationRecord): List<MapCover> = TagSide.entries.map { tag(station, it) }
 
-    private fun tag(
-        station: StationRecord,
-        side: TagSide,
-    ) = MapCover(station.place, TagLayout.box(selected?.id == station.id, dot, side), TAG_CORNER)
+    private fun tag(station: StationRecord, side: TagSide) =
+        MapCover(station.place, TagLayout.box(selected?.id == station.id, dot, side), TAG_CORNER)
 
     private fun label(station: StationRecord): MapCover? =
         selected?.let { MapCover(station.place, HubBox.label(it, labelIsAbove), LABEL_CORNER) }
@@ -71,7 +66,7 @@ data class TagLayout(
     val heading: Double,
     val hubId: String?,
     val dot: Double,
-    val places: List<Coordinate>,
+    val places: List<Coordinate>
 ) {
     fun sides(stops: List<StationRecord>): Map<String, TagSide> {
         val taken = places.map { MapMarks.PIN_HEAD.moved(spot(it)) }.toMutableList()
@@ -93,11 +88,7 @@ data class TagLayout(
     fun spot(place: Coordinate): PlanePoint = StationDensity.turned(StationDensity.position(place) * scale, heading)
 
     companion object {
-        fun box(
-            isHub: Boolean,
-            dot: Double,
-            side: TagSide,
-        ): PlaneBox {
+        fun box(isHub: Boolean, dot: Double, side: TagSide): PlaneBox {
             val radius = if (isHub) MapSize.HUB / 2 else dot / 2
             val lift = if (isHub) HubBox.LIFT else 0.0
             val tag = ShinkansenTagFrame.box(radius, side)

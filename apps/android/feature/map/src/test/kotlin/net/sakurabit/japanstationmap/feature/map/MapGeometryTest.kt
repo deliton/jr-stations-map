@@ -1,5 +1,6 @@
 package net.sakurabit.japanstationmap.feature.map
 
+import kotlin.math.PI
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.MapRegion
 import net.sakurabit.japanstationmap.core.data.PlanePoint
@@ -8,7 +9,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import kotlin.math.PI
 
 class MapGeometryTest {
     private val kyoto = MapFixtures.kyotoCentre
@@ -103,7 +103,7 @@ class MapGeometryTest {
 data class SampleMap(
     val center: PlanePoint = PlanePoint(878_000.0, 397_000.0),
     val pointsPerUnit: Double = 10.0,
-    val angle: Double = 0.0,
+    val angle: Double = 0.0
 ) {
     private val toWorld: Affine =
         Affine

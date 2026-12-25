@@ -6,9 +6,7 @@ import kotlin.math.floor
 import kotlin.math.log2
 import kotlin.math.max
 
-data class LineWeight(
-    val line: Double,
-) {
+data class LineWeight(val line: Double) {
     val express: Double
         get() = clamped(line / OPENING, FARTHEST_EXPRESS, 1.0)
     val expressCore: Double get() = ShinkansenLook.CORE * express
@@ -35,10 +33,7 @@ data class LineWeight(
         val close = LineWeight(WIDEST)
         val opening = LineWeight(OPENING)
 
-        fun at(
-            scale: Double,
-            latitude: Double,
-        ): LineWeight {
+        fun at(scale: Double, latitude: Double): LineWeight {
             val kilometers = 360 * METERS_PER_DEGREE * cos(latitude * PI / 180) / 1000
             val zoom = log2(scale / kilometers / OPENING_POINTS_PER_KILOMETER)
             if (!zoom.isFinite()) return LineWeight(THINNEST)

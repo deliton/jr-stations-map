@@ -2,10 +2,7 @@ package net.sakurabit.japanstationmap.core.location
 
 import net.sakurabit.japanstationmap.core.data.Coordinate
 
-data class UserFix(
-    val coordinate: Coordinate,
-    val accuracyMeters: Double,
-) {
+data class UserFix(val coordinate: Coordinate, val accuracyMeters: Double) {
     val isExact: Boolean
         get() = accuracyMeters <= EXACT_METERS
 
@@ -32,8 +29,4 @@ data class UserFix(
     }
 }
 
-data class LocationReading(
-    val coordinate: Coordinate,
-    val accuracyMeters: Double?,
-    val ageSeconds: Double,
-)
+data class LocationReading(val coordinate: Coordinate, val accuracyMeters: Double?, val ageSeconds: Double)

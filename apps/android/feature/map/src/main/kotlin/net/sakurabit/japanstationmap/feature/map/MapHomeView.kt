@@ -37,7 +37,7 @@ fun MapHomeView(
     onOpen: (MapRoute) -> Unit,
     modifier: Modifier = Modifier,
     isCovered: Boolean = false,
-    topBar: @Composable () -> Unit = {},
+    topBar: @Composable () -> Unit = {}
 ) {
     val density = LocalDensity.current.density
     val scope = rememberCoroutineScope()
@@ -63,7 +63,7 @@ fun MapHomeView(
             room = SheetRoom(maxHeight, under),
             onOpen = onOpen,
             onLocate = { scope.launch { scene.locate() } },
-            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = under),
+            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = under)
         )
     }
     LocationAlert(scene.locator.notice) { scene.locator.notice = null }
@@ -82,10 +82,7 @@ suspend fun MapScene.locate() {
 }
 
 @Composable
-private fun MapHomeEffects(
-    scene: MapScene,
-    isCovered: Boolean,
-) {
+private fun MapHomeEffects(scene: MapScene, isCovered: Boolean) {
     val location = scene.location
     DisposableEffect(location, isCovered) {
         if (!isCovered) location?.start()
@@ -111,19 +108,14 @@ private fun MapHomeEffects(
 }
 
 @Composable
-private fun MapHead(
-    scene: MapScene,
-    engine: MapEngine,
-    onHeight: (Int) -> Unit,
-    topBar: @Composable () -> Unit,
-) {
+private fun MapHead(scene: MapScene, engine: MapEngine, onHeight: (Int) -> Unit, topBar: @Composable () -> Unit) {
     val picker = scene.picker
     val area = picker.selection?.fact?.let { AreaChipState(it.town, picker.showsArea) }
     Column(Modifier.fillMaxWidth()) {
         Column(
             Modifier
                 .onSizeChanged { onHeight(it.height) }
-                .padding(top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()),
+                .padding(top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding())
         ) {
             topBar()
             MapControls(scene.layers, scene::show, area, picker::toggleArea)
@@ -133,7 +125,7 @@ private fun MapHead(
             MapCompass(
                 heading = scene.sight?.heading ?: 0.0,
                 onClick = engine::faceNorth,
-                modifier = Modifier.align(Alignment.TopEnd).padding(end = Space.pt16),
+                modifier = Modifier.align(Alignment.TopEnd).padding(end = Space.pt16)
             )
             MapStatusLabel(scene.map.status, Modifier.align(Alignment.TopCenter))
         }
@@ -141,10 +133,7 @@ private fun MapHead(
 }
 
 @Composable
-private fun MapFoot(
-    onHeight: (Int) -> Unit,
-    modifier: Modifier,
-) {
+private fun MapFoot(onHeight: (Int) -> Unit, modifier: Modifier = Modifier) {
     val under = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     Column(modifier.fillMaxWidth()) {
         Row { MapCredit() }

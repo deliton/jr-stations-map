@@ -38,8 +38,8 @@ class SheetPullTest {
                         -69 to 0,
                         -30 to -799,
                         -20 to -2000,
-                        -150 to 400,
-                    ),
+                        -150 to 400
+                    )
             )
         for ((expected, ends) in outcomes) {
             for ((distance, speed) in ends) {
@@ -71,7 +71,7 @@ class SheetPullTest {
                 280.0 to listOf(280.0, 0.0, 0.5, 24.0),
                 5000.0 to listOf(600.0, 0.0, 1.0, 0.0),
                 -50.0 to listOf(0.0, 50.0, 0.0, 24.0),
-                -5000.0 to listOf(0.0, 210.0, 0.0, 24.0),
+                -5000.0 to listOf(0.0, 210.0, 0.0, 24.0)
             )
         for ((distance, state) in states) {
             pull.follow(distance, canOpen = true)
@@ -80,68 +80,63 @@ class SheetPullTest {
     }
 
     @Test
-    fun aShortPullOrACancelledOneGoesBack() =
-        runTest {
-            for (drag in listOf(SheetDrag.Ended(120.0, 0.0), SheetDrag.Ended(-40.0, 0.0), SheetDrag.Cancelled)) {
-                pull.follow(120.0, canOpen = true)
-                pull.finish(drag, actions, null)
-                assertNear(0.0, pull.travel)
-            }
-            assertEquals(0, opened + closed)
-        }
-
-    @Test
-    fun pullingDownClosesOnce() =
-        runTest {
-            pull.follow(-100.0, canOpen = true)
-            pull.finish(SheetDrag.Ended(-100.0, 0.0), actions, null)
-            assertEquals(1, closed)
-            assertEquals(0, opened)
-            assertNear(100.0, pull.drop)
-        }
-
-    @Test
-    fun pullingUpFillsTheScreenAndThenOpensOnce() =
-        runTest {
-            val clock = BroadcastFrameClock()
-            pull.follow(260.0, canOpen = true)
-            launch(clock) { pull.finish(SheetDrag.Ended(260.0, 0.0), actions, tween(100)) }
-            runCurrent()
-            assertTrue(pull.isOpening)
-            pull.follow(-100.0, canOpen = true)
-            assertNear(260.0, pull.lift)
-            assertEquals(0, opened)
-            for (frame in 0L..12L) {
-                clock.sendFrame(frame * 16_000_000)
-                runCurrent()
-            }
-            assertEquals(1, opened)
-            assertNear(pull.room, pull.lift)
-            pull.reset()
+    fun aShortPullOrACancelledOneGoesBack() = runTest {
+        for (drag in listOf(SheetDrag.Ended(120.0, 0.0), SheetDrag.Ended(-40.0, 0.0), SheetDrag.Cancelled)) {
+            pull.follow(120.0, canOpen = true)
+            pull.finish(drag, actions, null)
             assertNear(0.0, pull.travel)
-            assertFalse(pull.isOpening)
         }
+        assertEquals(0, opened + closed)
+    }
 
     @Test
-    fun reducedMotionOpensWithoutFillingTheScreen() =
-        runTest {
-            pull.follow(260.0, canOpen = true)
-            pull.finish(SheetDrag.Ended(260.0, 0.0), actions, null)
-            assertEquals(1, opened)
-            assertNear(260.0, pull.lift)
-        }
+    fun pullingDownClosesOnce() = runTest {
+        pull.follow(-100.0, canOpen = true)
+        pull.finish(SheetDrag.Ended(-100.0, 0.0), actions, null)
+        assertEquals(1, closed)
+        assertEquals(0, opened)
+        assertNear(100.0, pull.drop)
+    }
 
     @Test
-    fun aSheetWithNothingToOpenOnlyGoesDown() =
-        runTest {
-            val closing = SheetActions(open = null, close = { closed += 1 })
-            pull.follow(260.0, canOpen = false)
-            assertNear(0.0, pull.lift)
-            pull.finish(SheetDrag.Ended(260.0, 0.0), closing, null)
-            assertFalse(pull.isOpening)
-            pull.follow(-80.0, canOpen = false)
-            assertNear(80.0, pull.drop)
-            pull.finish(SheetDrag.Ended(-80.0, 0.0), closing, null)
-            assertEquals(1, closed)
+    fun pullingUpFillsTheScreenAndThenOpensOnce() = runTest {
+        val clock = BroadcastFrameClock()
+        pull.follow(260.0, canOpen = true)
+        launch(clock) { pull.finish(SheetDrag.Ended(260.0, 0.0), actions, tween(100)) }
+        runCurrent()
+        assertTrue(pull.isOpening)
+        pull.follow(-100.0, canOpen = true)
+        assertNear(260.0, pull.lift)
+        assertEquals(0, opened)
+        for (frame in 0L..12L) {
+            clock.sendFrame(frame * 16_000_000)
+            runCurrent()
         }
+        assertEquals(1, opened)
+        assertNear(pull.room, pull.lift)
+        pull.reset()
+        assertNear(0.0, pull.travel)
+        assertFalse(pull.isOpening)
+    }
+
+    @Test
+    fun reducedMotionOpensWithoutFillingTheScreen() = runTest {
+        pull.follow(260.0, canOpen = true)
+        pull.finish(SheetDrag.Ended(260.0, 0.0), actions, null)
+        assertEquals(1, opened)
+        assertNear(260.0, pull.lift)
+    }
+
+    @Test
+    fun aSheetWithNothingToOpenOnlyGoesDown() = runTest {
+        val closing = SheetActions(open = null, close = { closed += 1 })
+        pull.follow(260.0, canOpen = false)
+        assertNear(0.0, pull.lift)
+        pull.finish(SheetDrag.Ended(260.0, 0.0), closing, null)
+        assertFalse(pull.isOpening)
+        pull.follow(-80.0, canOpen = false)
+        assertNear(80.0, pull.drop)
+        pull.finish(SheetDrag.Ended(-80.0, 0.0), closing, null)
+        assertEquals(1, closed)
+    }
 }

@@ -16,12 +16,10 @@ data class PinSurroundings(
     val stations: List<Coordinate> = emptyList(),
     val hub: Coordinate? = null,
     val labelIsAbove: Boolean = false,
-    val space: HubSpace = HubSpace(),
+    val space: HubSpace = HubSpace()
 )
 
-class MapPlacesModel(
-    private var store: StationStore?,
-) {
+class MapPlacesModel(private var store: StationStore?) {
     private var area: StationArea? = null
     private var found = emptyMap<PinLayer, List<MapPlaceRecord>>()
     private var requests = 0
@@ -38,7 +36,7 @@ class MapPlacesModel(
         get() =
             setOfNotNull(
                 PinLayer.History.takeIf { showsHistory },
-                PinLayer.Sights.takeIf { showsSights },
+                PinLayer.Sights.takeIf { showsSights }
             )
 
     fun attach(store: StationStore?) {
@@ -54,17 +52,14 @@ class MapPlacesModel(
         found = places
     }
 
-    fun arrange(
-        around: PinSurroundings,
-        project: Projection,
-    ) {
+    fun arrange(around: PinSurroundings, project: Projection) {
         val layout =
             MapPinLayout(
                 stations = around.stations.mapNotNull(project),
                 hub = around.hub?.let(project),
                 labelIsAbove = around.labelIsAbove,
                 raisedLabel = around.space.raisedLabel?.placed(project),
-                tagSides = around.space.tagSides.mapNotNull { it.placed(project) },
+                tagSides = around.space.tagSides.mapNotNull { it.placed(project) }
             )
         pins = layout.fitting(ranked, project)
         if (selected !in pins) deselect()
@@ -74,10 +69,7 @@ class MapPlacesModel(
         calloutTip = selected?.let { project(it.coordinate) }
     }
 
-    fun toggle(
-        id: String,
-        project: Projection,
-    ) {
+    fun toggle(id: String, project: Projection) {
         selected = if (selected?.id == id) null else pins.firstOrNull { it.id == id }
         follow(project)
     }
@@ -94,7 +86,13 @@ class MapPlacesModel(
             return if (kept == null) others else listOf(kept) + others.filter { it.id != kept.id }
         }
 
-    private fun shown(layer: PinLayer): List<MapPlaceRecord> = if (layer in layers) found[layer].orEmpty() else emptyList()
+    private fun shown(layer: PinLayer): List<MapPlaceRecord> = if (layer in
+        layers
+    ) {
+        found[layer].orEmpty()
+    } else {
+        emptyList()
+    }
 
     private suspend fun fetch(area: StationArea?): Map<PinLayer, List<MapPlaceRecord>> {
         val store = store

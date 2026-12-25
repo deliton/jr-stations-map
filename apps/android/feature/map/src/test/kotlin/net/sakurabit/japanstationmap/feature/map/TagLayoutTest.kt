@@ -15,21 +15,15 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class TagLayoutTest {
-    private fun place(
-        x: Int,
-        y: Int,
-    ) = Coordinate(-y / 1000.0, x / 1000.0)
+    private fun place(x: Int, y: Int) = Coordinate(-y / 1000.0, x / 1000.0)
 
-    private fun stop(
-        id: String,
-        x: Int = 0,
-    ) = StationRecord(id, id, place(x, 0))
+    private fun stop(id: String, x: Int = 0) = StationRecord(id, id, place(x, 0))
 
     private fun sides(
         stops: List<StationRecord>,
         hub: String? = null,
         heading: Double = 0.0,
-        pins: List<Pair<Int, Int>> = emptyList(),
+        pins: List<Pair<Int, Int>> = emptyList()
     ) = TagLayout(360_000.0, heading, hub, 12.0, pins.map { place(it.first, it.second) }).sides(stops)
 
     @Test
@@ -40,7 +34,7 @@ class TagLayoutTest {
                 listOf(40 to -10) to TagSide.Left,
                 listOf(-40 to -10) to TagSide.Right,
                 listOf(40 to -40) to TagSide.Right,
-                listOf(40 to -10, -40 to -10) to null,
+                listOf(40 to -10, -40 to -10) to null
             )
         for ((pins, side) in crowds) {
             assertEquals("$pins", side, sides(listOf(stop("a")), pins = pins)["a"])
@@ -91,10 +85,9 @@ class TagLayoutTest {
     }
 
     @Test
-    fun theSightsAroundKyotoKeepTheirPinsAndNoTagCoversThem() =
-        runTest {
-            for (span in listOf(0.14, 0.07, 0.056, 0.045)) checkSights(span)
-        }
+    fun theSightsAroundKyotoKeepTheirPinsAndNoTagCoversThem() = runTest {
+        for (span in listOf(0.14, 0.07, 0.056, 0.045)) checkSights(span)
+    }
 
     private suspend fun checkSights(span: Double) {
         val area = StationArea(MapFixtures.region(span))
@@ -119,10 +112,7 @@ class TagLayoutTest {
     }
 }
 
-fun projection(
-    area: StationArea,
-    width: Double = 393.0,
-): (Coordinate) -> PlanePoint {
+fun projection(area: StationArea, width: Double = 393.0): (Coordinate) -> PlanePoint {
     val scale = width / (area.east - area.west)
     return { PlanePoint((it.longitude - area.west) * scale, (area.north - it.latitude) * scale * 1.22) }
 }

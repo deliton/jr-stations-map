@@ -3,41 +3,31 @@ package net.sakurabit.japanstationmap.feature.map
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import kotlinx.coroutines.delay
-import net.sakurabit.japanstationmap.core.data.Coordinate
-import net.sakurabit.japanstationmap.core.data.LineDetail
-import net.sakurabit.japanstationmap.core.data.PlanePoint
 import kotlin.math.abs
 import kotlin.math.hypot
 import kotlin.math.sqrt
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
+import kotlinx.coroutines.delay
+import net.sakurabit.japanstationmap.core.data.Coordinate
+import net.sakurabit.japanstationmap.core.data.LineDetail
+import net.sakurabit.japanstationmap.core.data.PlanePoint
 
-data class MapCover(
-    val place: Coordinate,
-    val box: PlaneBox,
-    val corner: Double,
-) {
+data class MapCover(val place: Coordinate, val box: PlaneBox, val corner: Double) {
     fun placed(project: (Coordinate) -> PlanePoint?): PlaneBox? = project(place)?.let(box::moved)
 
     companion object {
-        fun circle(
-            place: Coordinate,
-            radius: Double,
-            lift: Double = 0.0,
-        ) = MapCover(place, PlaneBox(-radius, -radius - lift, 2 * radius, 2 * radius), radius)
+        fun circle(place: Coordinate, radius: Double, lift: Double = 0.0) =
+            MapCover(place, PlaneBox(-radius, -radius - lift, 2 * radius, 2 * radius), radius)
     }
 }
 
-data class ShinkansenHole(
-    val box: PlaneBox,
-    val corner: Double,
-)
+data class ShinkansenHole(val box: PlaneBox, val corner: Double)
 
 data class ShinkansenScene(
     val routes: List<List<PlanePoint>> = emptyList(),
     val holes: List<ShinkansenHole> = emptyList(),
-    val isClose: Boolean = true,
+    val isClose: Boolean = true
 )
 
 class ShinkansenMotion {
@@ -61,21 +51,14 @@ class ShinkansenMotion {
         draw()
     }
 
-    fun show(
-        lines: List<ExpressPath>,
-        detail: LineDetail,
-        frame: () -> MapFrame?,
-    ) {
+    fun show(lines: List<ExpressPath>, detail: LineDetail, frame: () -> MapFrame?) {
         load(lines)
         this.detail = detail
         this.frame = if (isRunning) frame() else null
         draw()
     }
 
-    fun follow(
-        lines: List<ExpressPath>,
-        place: () -> MapFrame?,
-    ) {
+    fun follow(lines: List<ExpressPath>, place: () -> MapFrame?) {
         val isNew = load(lines)
         if (!isRunning) return clear()
         val next = place()
@@ -89,10 +72,7 @@ class ShinkansenMotion {
         }
     }
 
-    suspend fun catchUp(
-        pause: Duration = PAUSE,
-        place: () -> MapFrame?,
-    ) {
+    suspend fun catchUp(pause: Duration = PAUSE, place: () -> MapFrame?) {
         repeat(PATIENCE) {
             if (!isRunning || frame != null) return
             frame = place()
@@ -124,10 +104,7 @@ class ShinkansenMotion {
         drift = Affine.identity
     }
 
-    private fun pieces(
-        seen: PlaneBox,
-        frame: MapFrame,
-    ): List<ShinkansenPiece> {
+    private fun pieces(seen: PlaneBox, frame: MapFrame): List<ShinkansenPiece> {
         val around = frame.toWorld.apply(seen)
         return tracks.flatMap { track ->
             ShinkansenRoute.visible(track.points, around).map { stretch ->
@@ -159,10 +136,7 @@ class ShinkansenMotion {
         const val PATIENCE = 50
         val PAUSE = 100.milliseconds
 
-        fun isWorn(
-            drift: Affine,
-            middle: PlanePoint,
-        ): Boolean {
+        fun isWorn(drift: Affine, middle: PlanePoint): Boolean {
             val size = sqrt(abs(drift.area))
             val moved = ShinkansenRoute.distance(middle, drift.apply(middle))
             return size > STRETCH || size < 1 / STRETCH || moved > MARGIN

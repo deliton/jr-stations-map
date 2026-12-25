@@ -17,10 +17,7 @@ class ShinkansenRouteTest {
     private fun points(vararg pairs: Pair<Number, Number>) =
         pairs.map { PlanePoint(it.first.toDouble(), it.second.toDouble()) }
 
-    private fun piece(
-        line: String,
-        vararg pairs: Pair<Number, Number>,
-    ) = ShinkansenPiece(line, points(*pairs))
+    private fun piece(line: String, vararg pairs: Pair<Number, Number>) = ShinkansenPiece(line, points(*pairs))
 
     @Test
     fun piecesOfOneLineBecomeOneRoute() {
@@ -31,8 +28,8 @@ class ShinkansenRouteTest {
                     piece("a", 10 to 1, 20 to 0),
                     piece("a", 90 to 0, 99 to 0),
                     piece("b", 99 to 0, 120 to 0),
-                    piece("b", 1 to 1),
-                ),
+                    piece("b", 1 to 1)
+                )
             )
         val expected =
             listOf(points(0 to 0, 10 to 0, 20 to 0), points(90 to 0, 99 to 0), points(99 to 0, 120 to 0))
@@ -83,11 +80,8 @@ class ShinkansenRouteTest {
 
     private fun place(step: Int) = Coordinate(35.0, 139 + step / 100.0)
 
-    private fun path(
-        id: String,
-        track: List<Coordinate>,
-        kind: LineKind = LineKind.Shinkansen,
-    ) = LinePath(id, id, null, track, kind = kind)
+    private fun path(id: String, track: List<Coordinate>, kind: LineKind = LineKind.Shinkansen) =
+        LinePath(id, id, null, track, kind = kind)
 
     @Test
     fun aTrackSharedByTwoLinesIsLitOnce() {
@@ -97,7 +91,7 @@ class ShinkansenRouteTest {
                 path("a", shared),
                 path("b", listOf(place(0)) + shared + place(4) + place(5)),
                 path("c", shared.reversed()),
-                path("d", listOf(place(6), place(7)), LineKind.Conventional),
+                path("d", listOf(place(6), place(7)), LineKind.Conventional)
             )
         val lit = ExpressPath.unshared(lines)
         assertEquals(listOf("a 0", "b 0", "b 1"), lit.map { it.id })
@@ -105,17 +99,16 @@ class ShinkansenRouteTest {
     }
 
     @Test
-    fun theLinesOutOfTokyoAreLitOnceWhereTheyShareTheTrack() =
-        runTest {
-            val model = MapFixtures.model()
-            model.show(MapRegion(Coordinate(35.63, 139.68), 0.43, 0.43))
-            val legs =
-                model.express.flatMap { path ->
-                    path.coordinates.zipWithNext { start, end -> ExpressPath.leg(start, end) }
-                }
-            val all = model.lines.filter { it.isExpress }.sumOf { it.path.coordinates.size - 1 }
-            assertEquals(legs.size, legs.toSet().size)
-            assertTrue(legs.size < all)
-            assertEquals(model.express.size, model.express.map { it.id }.toSet().size)
-        }
+    fun theLinesOutOfTokyoAreLitOnceWhereTheyShareTheTrack() = runTest {
+        val model = MapFixtures.model()
+        model.show(MapRegion(Coordinate(35.63, 139.68), 0.43, 0.43))
+        val legs =
+            model.express.flatMap { path ->
+                path.coordinates.zipWithNext { start, end -> ExpressPath.leg(start, end) }
+            }
+        val all = model.lines.filter { it.isExpress }.sumOf { it.path.coordinates.size - 1 }
+        assertEquals(legs.size, legs.toSet().size)
+        assertTrue(legs.size < all)
+        assertEquals(model.express.size, model.express.map { it.id }.toSet().size)
+    }
 }

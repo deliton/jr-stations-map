@@ -3,6 +3,8 @@ package net.sakurabit.japanstationmap.feature.map
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import kotlin.math.log2
+import kotlin.math.pow
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.PlanePoint
 import org.maplibre.android.camera.CameraPosition
@@ -11,8 +13,6 @@ import org.maplibre.android.geometry.LatLng
 import org.maplibre.android.maps.MapLibreMap
 import org.maplibre.android.maps.MapLibreMap.OnCameraMoveStartedListener
 import org.maplibre.android.maps.Style
-import kotlin.math.log2
-import kotlin.math.pow
 
 object MapCamera {
     const val TILE = 512.0
@@ -20,19 +20,14 @@ object MapCamera {
     const val CLOSEST = 19.0
     const val GLIDE_MILLIS = 450
 
-    fun position(
-        sight: MapSight,
-        window: MapWindow,
-        density: Double,
-    ): CameraPosition =
-        CameraPosition
-            .Builder()
-            .target(LatLng(sight.center.latitude, sight.center.longitude))
-            .zoom(log2(sight.scale / TILE))
-            .bearing(sight.heading)
-            .tilt(sight.pitch)
-            .padding(window.left * density, window.top * density, window.right * density, window.bottom * density)
-            .build()
+    fun position(sight: MapSight, window: MapWindow, density: Double): CameraPosition = CameraPosition
+        .Builder()
+        .target(LatLng(sight.center.latitude, sight.center.longitude))
+        .zoom(log2(sight.scale / TILE))
+        .bearing(sight.heading)
+        .tilt(sight.pitch)
+        .padding(window.left * density, window.top * density, window.right * density, window.bottom * density)
+        .build()
 
     fun sight(position: CameraPosition): MapSight? {
         val target = position.target ?: return null
@@ -40,15 +35,12 @@ object MapCamera {
             center = Coordinate(target.latitude, target.longitude),
             scale = TILE * 2.0.pow(position.zoom),
             heading = position.bearing,
-            pitch = position.tilt,
+            pitch = position.tilt
         )
     }
 }
 
-class MapEngine(
-    private val scene: MapScene,
-    private val density: Double,
-) {
+class MapEngine(private val scene: MapScene, private val density: Double) {
     var painter by mutableStateOf<MapPainter?>(null)
         private set
     var settles by mutableStateOf<MapSight?>(null)

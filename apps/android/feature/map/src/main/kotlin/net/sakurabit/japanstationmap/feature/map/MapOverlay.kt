@@ -38,11 +38,7 @@ import net.sakurabit.japanstationmap.core.design.resolved
 import net.sakurabit.japanstationmap.core.design.title
 
 @Composable
-fun MapOverlay(
-    scene: MapScene,
-    onSelect: (MapTarget) -> Unit,
-    modifier: Modifier = Modifier,
-) {
+fun MapOverlay(scene: MapScene, onSelect: (MapTarget) -> Unit, modifier: Modifier = Modifier) {
     Box(modifier.fillMaxSize().clipToBounds()) {
         ShinkansenWindLayer(scene.motion)
         PulseLayer(scene)
@@ -52,16 +48,12 @@ fun MapOverlay(
     }
 }
 
-private fun Modifier.at(
-    scene: MapScene,
-    place: Coordinate,
-): Modifier =
-    size(0.dp).graphicsLayer {
-        val spot = scene.project(place)
-        alpha = if (spot == null) 0f else 1f
-        translationX = (spot?.x ?: 0.0).dp.toPx()
-        translationY = (spot?.y ?: 0.0).dp.toPx()
-    }
+private fun Modifier.at(scene: MapScene, place: Coordinate): Modifier = size(0.dp).graphicsLayer {
+    val spot = scene.project(place)
+    alpha = if (spot == null) 0f else 1f
+    translationX = (spot?.x ?: 0.0).dp.toPx()
+    translationY = (spot?.y ?: 0.0).dp.toPx()
+}
 
 @Composable
 private fun PulseLayer(scene: MapScene) {
@@ -74,7 +66,7 @@ private fun PulseLayer(scene: MapScene) {
                 tag.placed(scene::project)?.let { holes.addRoundRect(rounded(it, tag.corner, density)) }
             }
             clipPath(holes, ClipOp.Difference) { this@drawWithContent.drawContent() }
-        },
+        }
     ) {
         for (station in marks.stations.filter { it.isShinkansenStop }) {
             key(station.id) {
@@ -86,7 +78,7 @@ private fun PulseLayer(scene: MapScene) {
                         modifier =
                             Modifier
                                 .requiredSize((2 * (radius + PULSE_GAP)).dp)
-                                .offset(y = if (isHub) -HubBox.LIFT.dp else 0.dp),
+                                .offset(y = if (isHub) -HubBox.LIFT.dp else 0.dp)
                     )
                 }
             }
@@ -96,20 +88,15 @@ private fun PulseLayer(scene: MapScene) {
 
 private const val PULSE_GAP = 4.0
 
-fun rounded(
-    box: PlaneBox,
-    corner: Double,
-    density: Float,
-): RoundRect =
-    RoundRect(
-        Rect(
-            left = (box.left * density).toFloat(),
-            top = (box.top * density).toFloat(),
-            right = (box.right * density).toFloat(),
-            bottom = (box.bottom * density).toFloat(),
-        ),
-        CornerRadius((minOf(corner, box.width / 2, box.height / 2) * density).toFloat()),
-    )
+fun rounded(box: PlaneBox, corner: Double, density: Float): RoundRect = RoundRect(
+    Rect(
+        left = (box.left * density).toFloat(),
+        top = (box.top * density).toFloat(),
+        right = (box.right * density).toFloat(),
+        bottom = (box.bottom * density).toFloat()
+    ),
+    CornerRadius((minOf(corner, box.width / 2, box.height / 2) * density).toFloat())
+)
 
 @Composable
 private fun PersonHalo(scene: MapScene) {
@@ -124,17 +111,14 @@ private fun PersonHalo(scene: MapScene) {
                     Modifier
                         .testTag("map.user")
                         .clearAndSetSemantics { contentDescription = label }
-                        .requiredSize(52.dp),
+                        .requiredSize(52.dp)
             )
         }
     }
 }
 
 @Composable
-private fun StationNodes(
-    scene: MapScene,
-    onSelect: (MapTarget) -> Unit,
-) {
+private fun StationNodes(scene: MapScene, onSelect: (MapTarget) -> Unit) {
     val marks = scene.marks
     val stop = stringResource(R.string.map_shinkansen_stop)
     for (station in marks.stations) {
@@ -153,7 +137,7 @@ private fun StationNodes(
                                 onSelect(MapTarget.Station(station.id))
                                 true
                             }
-                        },
+                        }
                 )
             }
         }
@@ -161,10 +145,7 @@ private fun StationNodes(
 }
 
 @Composable
-private fun PlaceNodes(
-    scene: MapScene,
-    onSelect: (MapTarget) -> Unit,
-) {
+private fun PlaceNodes(scene: MapScene, onSelect: (MapTarget) -> Unit) {
     val places = scene.places
     for (place in places.pins) {
         key(place.id) {
@@ -185,7 +166,7 @@ private fun PlaceNodes(
                                 onSelect(MapTarget.Place(place.id))
                                 true
                             }
-                        },
+                        }
                 )
             }
         }

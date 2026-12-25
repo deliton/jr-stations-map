@@ -23,10 +23,7 @@ import net.sakurabit.japanstationmap.core.design.isJapanese
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 
 @Composable
-fun MapPaint(
-    scene: MapScene,
-    painter: MapPainter?,
-) {
+fun MapPaint(scene: MapScene, painter: MapPainter?) {
     val sheet = remember { StampSheet() }
     val ink = Triple(isDarkMode(), isJapanese(), fontScale())
     val spring = if (reduceMotion()) null else Motion.snappy<Float>()
@@ -58,10 +55,7 @@ object MapStamps {
     }
 }
 
-private fun CoroutineScope.paintLines(
-    scene: MapScene,
-    painter: MapPainter,
-) {
+private fun CoroutineScope.paintLines(scene: MapScene, painter: MapPainter) {
     launch { snapshotFlow { scene.map.weight }.collect(painter::weigh) }
     launch { snapshotFlow { scene.links }.collect(painter::links) }
     launch { snapshotFlow { scene.location?.fix }.collect(painter::person) }
@@ -73,11 +67,7 @@ private fun CoroutineScope.paintLines(
     }
 }
 
-private fun CoroutineScope.paintMarks(
-    scene: MapScene,
-    painter: MapPainter,
-    sheet: StampSheet,
-) {
+private fun CoroutineScope.paintMarks(scene: MapScene, painter: MapPainter, sheet: StampSheet) {
     launch {
         snapshotFlow { Triple(scene.marks, scene.places.selected?.id, sheet.pressed) }
             .collect { (marks, selectedId, pressed) ->
@@ -88,26 +78,17 @@ private fun CoroutineScope.paintMarks(
     }
 }
 
-class HubStage(
-    private val painter: MapPainter,
-    private val isPressed: suspend (HubStamp) -> Unit,
-) {
+class HubStage(private val painter: MapPainter, private val isPressed: suspend (HubStamp) -> Unit) {
     private var shown: HubStamp? = null
 
-    suspend fun run(
-        hubs: Flow<HubStamp?>,
-        spring: AnimationSpec<Float>?,
-    ) {
+    suspend fun run(hubs: Flow<HubStamp?>, spring: AnimationSpec<Float>?) {
         hubs.collectLatest { next ->
             if (next != null) isPressed(next)
             change(next, spring)
         }
     }
 
-    private suspend fun change(
-        next: HubStamp?,
-        spring: AnimationSpec<Float>?,
-    ) {
+    private suspend fun change(next: HubStamp?, spring: AnimationSpec<Float>?) {
         val last = shown
         shown = next
         if (next != null && last?.station?.id == next.station.id) {
@@ -122,15 +103,14 @@ class HubStage(
         painter.hub(null, HubSource.Leaving)
     }
 
-    private suspend fun pass(spring: AnimationSpec<Float>?) =
-        coroutineScope {
-            val step = { share: Double ->
-                painter.grow(HubSource.Arriving, SMALLEST + (1 - SMALLEST) * share, share)
-                painter.grow(HubSource.Leaving, 1 - (1 - SMALLEST) * share, 1 - share)
-            }
-            if (spring != null) Animatable(0f).animateTo(1f, spring) { step(value.toDouble()) }
-            step(1.0)
+    private suspend fun pass(spring: AnimationSpec<Float>?) = coroutineScope {
+        val step = { share: Double ->
+            painter.grow(HubSource.Arriving, SMALLEST + (1 - SMALLEST) * share, share)
+            painter.grow(HubSource.Leaving, 1 - (1 - SMALLEST) * share, 1 - share)
         }
+        if (spring != null) Animatable(0f).animateTo(1f, spring) { step(value.toDouble()) }
+        step(1.0)
+    }
 
     private companion object {
         const val SMALLEST = 0.4
