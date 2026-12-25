@@ -1,5 +1,8 @@
 package net.sakurabit.japanstationmap
 
+import android.accessibilityservice.AccessibilityServiceInfo
+import android.view.accessibility.AccessibilityManager
+import android.view.accessibility.AccessibilityNodeProvider
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -13,12 +16,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.graphics.toPixelMap
+import androidx.compose.ui.platform.ViewRootForTest
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -38,10 +44,12 @@ import net.sakurabit.japanstationmap.feature.map.StationMapDefaults
 import net.sakurabit.japanstationmap.feature.places.DrawnPhoto
 import net.sakurabit.japanstationmap.feature.station.StationActions
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
@@ -134,7 +142,36 @@ class AppScreensTest {
         }
     }
 
+    @Test
+    fun theBackButtonIsReadBeforeThePage() {
+        val service = AccessibilityServiceInfo().apply { feedbackType = AccessibilityServiceInfo.FEEDBACK_SPOKEN }
+        val manager = compose.activity.getSystemService(AccessibilityManager::class.java)
+        shadowOf(manager).setEnabledAccessibilityServiceList(listOf(service))
+        shadowOf(manager).setEnabled(true)
+        val states = ScreenStates(library, MainScope())
+        compose.setContent {
+            CompositionLocalProvider(LocalHoldsMotion provides true) {
+                RouteScreen(states.of(StackEntry(0, Route.Station("Q801046"))), StationActions.none)
+            }
+        }
+        waitFor("station.openMap")
+        val back = compose.onNodeWithTag("screen.back").fetchSemanticsNode()
+        val title = compose.onAllNodesWithText("Kyōto Station").onFirst().fetchSemanticsNode()
+        val reader = checkNotNull((back.root as ViewRootForTest).view.accessibilityNodeProvider)
+        val read = generateSequence(back.id) { next(reader, it) }.take(LONGEST_PAGE).toList()
+        assertTrue("${title.id} is not read after the back button, only $read", title.id in read)
+    }
+
+    private fun next(reader: AccessibilityNodeProvider, id: Int): Int? {
+        val node = reader.createAccessibilityNodeInfo(id) ?: return null
+        reader.addExtraDataToAccessibilityNodeInfo(id, node, READ_NEXT, null)
+        return node.extras.getInt(READ_NEXT, -1).takeIf { it != -1 }
+    }
+
     private companion object {
+        const val LONGEST_PAGE = 200
+        const val READ_NEXT = "android.view.accessibility.extra.EXTRA_DATA_TEST_TRAVERSALBEFORE_VAL"
+
         const val WAIT = 20_000L
         val pages = listOf(
             Route.Station("Q801046") to "station.openMap",

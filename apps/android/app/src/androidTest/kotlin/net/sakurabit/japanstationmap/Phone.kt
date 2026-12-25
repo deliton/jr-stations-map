@@ -208,6 +208,12 @@ class Phone : TestRule {
         return nodes.fetchSemanticsNodes().indices.map { words(nodes[it]) }
     }
 
+    fun grantLocation() {
+        for (part in listOf(Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION)) {
+            tests.uiAutomation.grantRuntimePermission(app.packageName, part)
+        }
+    }
+
     fun allowLocation() {
         val permission = Manifest.permission.ACCESS_FINE_LOCATION
         if (app.checkSelfPermission(permission) == PackageManager.PERMISSION_GRANTED) return

@@ -5,6 +5,7 @@ import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasAnyAncestor
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -45,6 +46,9 @@ class StationFlowTest {
         }
         assertFalse(phone.isSelected("segment.overview"))
         assertEquals(1, phone.compose.onAllNodes(hasTestTag("station.sections")).fetchSemanticsNodes().size)
+        val parts = phone.compose.onAllNodes(hasClickAction().and(hasAnyAncestor(hasTestTag("station.sections"))))
+        val names = parts.fetchSemanticsNodes().indices.map { phone.words(parts[it]) }
+        assertEquals(listOf("Overview", "History", "Explore"), names)
         phone.tap("screen.back")
         phone.see("home.search")
     }

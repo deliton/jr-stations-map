@@ -4,8 +4,10 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import kotlin.math.abs
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -63,6 +65,50 @@ class LocationFlowTest {
         named("Shimbashi Station")
         phone.finger.tap(back)
         named("Yūrakuchō Station")
+    }
+
+    @Test
+    fun aStationBesideTheLargePinTakesItsOwnTap() {
+        open(tokyo, "Yūrakuchō Station")
+        phone.rest { phone.frame(YURAKUCHO) }
+        for ((across, down) in listOf(0.5f to 0.5f, 0.1f to 0.9f, 0.9f to 0.9f)) {
+            val near = phone.frame(YURAKUCHO)
+            assertTrue("$near and ${phone.frame(SHIMBASHI)}", near.overlaps(phone.frame(SHIMBASHI)))
+            phone.finger.tap(phone.frame(SHIMBASHI).center)
+            named("Shimbashi Station")
+            assertTrue(phone.isSelected(SHIMBASHI))
+            phone.finger.tap(near.topLeft + Offset(near.width * across, near.height * down))
+            named("Yūrakuchō Station")
+            assertTrue(phone.isSelected(YURAKUCHO))
+        }
+    }
+
+    @Test
+    fun severalDragsAndPinchesChangeNoSelectionAndPullNothingBack() {
+        open(tokyo, "Yūrakuchō Station")
+        var place = phone.rest { phone.frame(YURAKUCHO) }.center
+        for (dp in listOf(-90, 90, -90, 90)) {
+            val next = drag(dp)
+            val far = (next.x - place.x) / phone.density * if (dp > 0) 1 else -1
+            assertTrue("$dp dp moved the map from $place to $next", far > 30)
+            assertTrue(
+                "$dp dp left the map higher or lower, $place and $next",
+                abs(next.y - place.y) < 4 * phone.density
+            )
+            Thread.sleep(2_000)
+            phone.compose.waitForIdle()
+            assertEquals(next, phone.frame(YURAKUCHO).center)
+            named("Yūrakuchō Station")
+            place = next
+        }
+        for ((from, to) in listOf(200 to 120, 100 to 160)) {
+            val shown = phone.words("map.status")
+            phone.finger.pinch(place, from * phone.density, to * phone.density)
+            place = phone.rest { phone.frame(YURAKUCHO) }.center
+            assertNotEquals("a pinch from $from to $to", shown, phone.words("map.status"))
+            named("Yūrakuchō Station")
+            assertTrue(phone.isSelected(YURAKUCHO))
+        }
     }
 
     @Test

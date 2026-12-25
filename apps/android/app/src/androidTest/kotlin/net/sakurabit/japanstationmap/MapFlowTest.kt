@@ -151,6 +151,21 @@ class MapFlowTest {
     }
 
     @Test
+    fun noStationIsUnderAPinAndAStationAnswersATap() {
+        open()
+        assertEquals(listOf(KYOTO), chosen())
+        for (tag in listOf(TOFUKUJI, KYOTO)) {
+            phone.finger.tap(phone.rest { phone.frame(tag) }.center)
+            phone.until("$tag alone is chosen") { chosen() == listOf(tag) }
+        }
+        val pins = phone.rest { inView("map.place.") }
+        assertTrue(pins.isNotEmpty())
+        for ((tag, frame) in inView("map.station.")) {
+            assertTrue("$tag is under a pin", pins.values.none { it.contains(frame.center) })
+        }
+    }
+
+    @Test
     fun draggingAndPinchingFromAStationMoveTheMapAndKeepTheChoice() {
         open()
         val before = phone.frame(KYOTO)
@@ -216,5 +231,6 @@ class MapFlowTest {
     private companion object {
         const val KYOTO = MapLook.KYOTO
         const val NISHIOJI = MapLook.NISHIOJI
+        const val TOFUKUJI = "map.station.Q1044897"
     }
 }

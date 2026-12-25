@@ -78,4 +78,4 @@ Every `@Preview` becomes a screenshot test, drawn by Robolectric at 375 by 812 d
 scripts/android-phone.sh
 ```
 
-This installs the app on the connected phone, or on an emulator that it creates, walks through every flow in `app/src/androidTest` (three walks: the app, the location, no connection) and leaves a picture of each stop in `build/android/phone`.
+This installs the app on the connected phone, or on an emulator that it creates, walks through every flow in `app/src/androidTest` (four walks: the app, the location, no connection, the movements) and leaves a picture of each stop in `build/android/phone`.

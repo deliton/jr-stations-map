@@ -71,6 +71,18 @@ class PlaceFlowTest {
     }
 
     @Test
+    fun fivePhotosKeepThePageInsideTheScreenAndTheBackButtonInReach() {
+        fivePhotos()
+        val photo = phone.frame("place.photos")
+        assertEquals(phone.glass.width, photo.width, 1f)
+        assertEquals(phone.glass.width * 3 / 4, photo.height, 1f)
+        val back = phone.frame("screen.back")
+        assertTrue("the back button is at $back", back.left >= 0 && back.right < phone.glass.width / 2)
+        phone.finger.tap(back.center)
+        phone.see("home.search")
+    }
+
+    @Test
     fun eachThumbnailSelectsItsPhoto() {
         fivePhotos()
         for (index in 0 until COUNT) {

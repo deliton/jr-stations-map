@@ -1,11 +1,14 @@
 package net.sakurabit.japanstationmap
 
 import android.os.Bundle
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasTestTag
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -35,7 +38,11 @@ class OnboardingFlowTest {
         phone.readsDialog("Open Settings")
         phone.shoot("location-off")
         phone.pressDialog("Close")
-        phone.see("map.sheet.name")
+        val before = phone.rest { phone.frame(MapLook.KYOTO) }.center
+        phone.finger.drag(Offset(60f, 330f) * phone.density, Offset(70f, 0f) * phone.density)
+        val after = phone.rest { phone.frame(MapLook.KYOTO) }.center
+        assertTrue("from $before to $after", after.x - before.x > 30 * phone.density)
+        assertEquals("Kyōto Station", phone.words("map.sheet.name"))
         phone.close()
 
         phone.start(onboarding = Onboarding.Remembered)

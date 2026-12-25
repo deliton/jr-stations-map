@@ -63,11 +63,6 @@ jobs:
           "$adb" shell am start -n "$app/.MainActivity"
           sleep 25; shot 1-first
           "$adb" shell pm grant "$app" android.permission.ACCESS_FINE_LOCATION
-          for page in station/Q801046 nearby/Q801046 place/Q1046403 credits; do
-            "$adb" shell am force-stop "$app"
-            "$adb" shell am start -n "$app/.MainActivity" --es route "$page" --ez skipSplash true
-            sleep 15; shot "2-${page%%/*}"
-          done
           "$adb" shell am force-stop "$app"
           "$adb" shell "run-as $app sh -c 'mkdir -p shared_prefs; ls shared_prefs; cat shared_prefs/*.xml'" || true
           size="$("$adb" shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1)"
@@ -75,6 +70,11 @@ jobs:
           sleep 12
           "$adb" shell input tap $(( ${size%x*} / 2 )) $(( ${size#*x} * 86 / 100 ))
           sleep 25; shot 3-map
+          for page in station/Q801046 nearby/Q801046 place/Q1046403 credits; do
+            "$adb" shell am force-stop "$app"
+            "$adb" shell am start -n "$app/.MainActivity" --es route "$page" --ez skipSplash true
+            sleep 15; shot "2-${page%%/*}"
+          done
           "$adb" shell pidof "$app" || echo "NOT RUNNING"
           "$adb" logcat -d -b crash | tail -60
           "$adb" logcat -d | grep -E "FATAL|AndroidRuntime|Mbgl.*(E|rror)|vulkan" | tail -40 || true
