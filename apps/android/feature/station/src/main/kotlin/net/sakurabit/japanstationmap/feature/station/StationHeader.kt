@@ -31,6 +31,7 @@ import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.core.net.toUri
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.Photo
 import net.sakurabit.japanstationmap.core.data.StationSummary
@@ -123,7 +124,7 @@ data class MapsLink(val defaultApp: String, val web: String) {
 }
 
 private fun Context.opens(link: String): Boolean = try {
-    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(link)))
+    startActivity(Intent(Intent.ACTION_VIEW, link.toUri()))
     true
 } catch (_: ActivityNotFoundException) {
     false
