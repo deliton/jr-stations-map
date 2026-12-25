@@ -62,7 +62,7 @@ fun LocationPermissionScreen(onContinue: () -> Unit, modifier: Modifier = Modifi
 }
 
 @Composable
-private fun OnboardingMap(isAnimated: Boolean, modifier: Modifier) {
+private fun OnboardingMap(isAnimated: Boolean, modifier: Modifier = Modifier) {
     val block = JRColor.MapBlock.color
     val ink = JRColor.InkSurface.color
     val fade = Brush.verticalGradient(0f to ink.copy(alpha = 0f), 0.5f to ink.copy(alpha = 0f), 1f to ink)
@@ -115,7 +115,7 @@ private fun PermissionPanel(onContinue: () -> Unit, isAnimated: Boolean, modifie
 }
 
 @Composable
-private fun PermissionTexts(modifier: Modifier) {
+private fun PermissionTexts(modifier: Modifier = Modifier) {
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt10)) {
         JRText(
             text = EYEBROW,

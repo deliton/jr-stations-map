@@ -67,7 +67,7 @@ fun PlaceActions(website: String?, onOpenMaps: () -> Unit, onOpenWebsite: () -> 
 }
 
 @Composable
-private fun SideBySideOrStacked(modifier: Modifier, content: @Composable () -> Unit) {
+private fun SideBySideOrStacked(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Layout(content, modifier) { items, constraints ->
         val gap = Space.pt10.roundToPx()
         val width = constraints.maxWidth
@@ -148,7 +148,7 @@ private fun StationLineBar(item: PlaceStationItem) {
 }
 
 @Composable
-private fun PlaceStationText(item: PlaceStationItem, modifier: Modifier) {
+private fun PlaceStationText(item: PlaceStationItem, modifier: Modifier = Modifier) {
     val name = item.link.station.name
     Column(modifier, verticalArrangement = Arrangement.spacedBy(Space.pt2)) {
         StationNames(name)

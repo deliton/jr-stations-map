@@ -49,7 +49,7 @@ fun AppPageList(onOpen: (String) -> Unit, modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun AppPageRow(page: AppPage, onOpen: () -> Unit, modifier: Modifier) {
+private fun AppPageRow(page: AppPage, onOpen: () -> Unit, modifier: Modifier = Modifier) {
     val ink = JRColor.Ink.color
     PlainButton(onOpen, modifier.testTag("about.${page.path}")) {
         Row(

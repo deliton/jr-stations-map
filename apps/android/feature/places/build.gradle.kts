@@ -15,5 +15,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     testFixturesApi(project(":core:data"))
+    testFixturesImplementation(platform(libs.compose.bom))
+    testFixturesImplementation(libs.compose.ui)
     testImplementation(testFixtures(project(":core:data")))
 }

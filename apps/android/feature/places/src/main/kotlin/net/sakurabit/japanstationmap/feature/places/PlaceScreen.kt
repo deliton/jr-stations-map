@@ -110,7 +110,7 @@ private fun PlaceDetails(
     content: PlaceContent,
     onOpenStation: (String) -> Unit,
     showsMap: Boolean,
-    modifier: Modifier
+    modifier: Modifier = Modifier
 ) {
     val place = content.place
     val links = LocalUriHandler.current
