@@ -83,6 +83,14 @@ class PaperMap {
     }
 
     @Implementation
+    fun setZoom(zoom: Double, focus: PointF, millis: Long) {
+        camera = CameraPosition.Builder(camera).zoom(zoom).build()
+    }
+
+    @Implementation
+    fun getZoom(): Double = camera.zoom
+
+    @Implementation
     fun nativeGetCameraPosition(): CameraPosition = camera
 
     @Implementation

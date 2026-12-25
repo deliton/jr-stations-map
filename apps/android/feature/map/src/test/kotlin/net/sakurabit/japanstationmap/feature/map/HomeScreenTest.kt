@@ -26,6 +26,7 @@ import kotlin.math.abs
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import net.sakurabit.japanstationmap.core.data.Coordinate
+import net.sakurabit.japanstationmap.core.data.PlanePoint
 import net.sakurabit.japanstationmap.core.data.StationLanguage
 import net.sakurabit.japanstationmap.core.design.JRTextScale
 import net.sakurabit.japanstationmap.core.design.LocalDarkMode
@@ -142,6 +143,19 @@ class HomeScreenTest {
         rule.waitForIdle()
         assertEquals(0.0, PaperMap.camera.bearing, 0.0)
         assertEquals(listOf(MapCamera.GLIDE_MILLIS), PaperMap.glides)
+    }
+
+    @Test
+    fun aSlowPinchZoomsTheMapAndSelectsNothing() {
+        home()
+        val before = checkNotNull(scene.sight).scale
+        rule.runOnUiThread {
+            Fingers(rule.density.density, rule.activity::dispatchTouchEvent)
+                .pinch(PlanePoint(196.0, 370.0), from = 80.0, to = 240.0, millis = 2_000)
+        }
+        rule.waitForIdle()
+        assertTrue(checkNotNull(scene.sight).scale > before * 1.5)
+        assertEquals(MapFixtures.KYOTO, selectedId)
     }
 
     @Test

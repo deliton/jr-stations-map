@@ -16,6 +16,7 @@ import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.LocalHoldsMotion
+import net.sakurabit.japanstationmap.core.design.TagSide
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -58,10 +59,10 @@ class StampPressTest {
             assertEquals(stamp.size.width * 3, bitmap.width.toDouble(), 1.0)
             assertEquals(stamp.size.height * 3, bitmap.height.toDouble(), 1.0)
         }
-        assertEquals(JRColor.OnColored.argb(isDark = false), middle(checkNotNull(sheet.pressed[UserStamp])) or OPAQUE)
+        assertEquals(JRColor.OnColored.argb(isDark = false), ring(checkNotNull(sheet.pressed[UserStamp])))
     }
 
-    private fun middle(bitmap: Bitmap): Int = bitmap.getPixel(bitmap.width / 2, bitmap.height / 2)
+    private fun ring(bitmap: Bitmap): Int = bitmap.getPixel(bitmap.width / 2, 4 * 3)
 
     @Test
     fun anotherInkPressesTheStampsAgainAndAFullSheetKeepsOnlyTheWantedOnes() {
@@ -72,13 +73,9 @@ class StampPressTest {
         assertEquals(emptySet<Stamp>(), sheet.missing)
         sheet.want(setOf(pin), ink = "dark")
         assertEquals(setOf<Stamp>(pin), sheet.missing)
-        for (size in 0..60) sheet.press(TagStamp(size.toDouble(), TagSide.entries.first()), dot)
+        for (size in 0..60) sheet.press(TagStamp(size.toDouble(), TagSide.Left), dot)
         sheet.press(pin, dot)
         sheet.want(setOf(pin), ink = "dark")
         assertEquals(setOf<Stamp>(pin), sheet.pressed.keys)
-    }
-
-    private companion object {
-        const val OPAQUE = 0xFF shl 24
     }
 }
