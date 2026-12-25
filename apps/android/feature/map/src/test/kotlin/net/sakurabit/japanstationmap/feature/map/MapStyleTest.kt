@@ -4,6 +4,8 @@ import com.google.gson.JsonArray
 import com.google.gson.JsonObject
 import com.google.gson.JsonParser
 import java.io.File
+import kotlinx.coroutines.test.runTest
+import net.sakurabit.japanstationmap.core.data.StationLanguage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -78,6 +80,13 @@ class MapStyleTest {
         assertTrue(layout["icon-allow-overlap"].asBoolean)
         assertFalse(layout.has("icon-ignore-placement"))
         assertFalse(name["layout"].asJsonObject.has("text-allow-overlap"))
+    }
+
+    @Test
+    fun aStationNameStaysOnOneLine() = runTest {
+        val layout = layers().first { it["id"].asString == "station-name" }["layout"].asJsonObject
+        val longest = MapFixtures.database.stations(StationLanguage.English).maxOf { it.title.length }
+        assertTrue(layout["text-max-width"].asInt > longest)
     }
 
     @Test
