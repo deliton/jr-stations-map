@@ -6,14 +6,18 @@ import android.os.Looper
 import android.view.View
 import android.view.ViewGroup
 import androidx.core.view.children
+import org.junit.Assert.assertTrue
 import org.maplibre.android.camera.CameraPosition
+import org.maplibre.android.camera.CameraUpdate
 import org.maplibre.android.geometry.LatLng
+import org.maplibre.android.maps.MapLibreMap
 import org.maplibre.android.maps.MapView
 import org.maplibre.android.snapshotter.MapSnapshotter
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
 import org.robolectric.annotation.RealObject
 import org.robolectric.util.ReflectionHelpers
+import org.robolectric.util.ReflectionHelpers.ClassParameter
 
 @Implements(MapSnapshotter::class, isInAndroidSdk = false)
 class ClosedCamera {
@@ -26,12 +30,37 @@ class ClosedCamera {
         ReflectionHelpers.callInstanceMethod<Unit>(
             real,
             "onSnapshotFailed",
-            ReflectionHelpers.ClassParameter.from(String::class.java, "offline")
+            ClassParameter.from(String::class.java, "offline")
         )
     }
 
     companion object {
         var starts = 0
+    }
+}
+
+@Implements(className = "org.maplibre.android.maps.Transform", isInAndroidSdk = false)
+class PaperGlide {
+    @RealObject
+    private lateinit var real: Any
+
+    @Implementation
+    fun easeCamera(
+        map: MapLibreMap,
+        update: CameraUpdate,
+        millis: Int,
+        isEased: Boolean,
+        callback: MapLibreMap.CancelableCallback?
+    ) {
+        assertTrue(isEased)
+        PaperMap.glides += millis
+        ReflectionHelpers.callInstanceMethod<Unit>(
+            real,
+            "moveCamera",
+            ClassParameter.from(MapLibreMap::class.java, map),
+            ClassParameter.from(CameraUpdate::class.java, update),
+            ClassParameter.from(MapLibreMap.CancelableCallback::class.java, callback)
+        )
     }
 }
 
@@ -41,31 +70,25 @@ class PaperMap {
     private lateinit var real: Any
 
     @Implementation
-    fun nativeJumpTo(
-        bearing: Double,
-        latitude: Double,
-        longitude: Double,
-        pitch: Double,
-        zoom: Double,
-        padding: DoubleArray?
-    ) {
-        look(LatLng(latitude, longitude), doubleArrayOf(zoom, bearing, pitch), padding)
+    fun jumpTo(target: LatLng, zoom: Double, pitch: Double, bearing: Double, padding: DoubleArray?) {
+        camera =
+            CameraPosition
+                .Builder(camera)
+                .target(target)
+                .zoom(zoom)
+                .tilt(pitch)
+                .bearing(bearing)
+                .padding(padding ?: camera.padding)
+                .build()
     }
 
     @Implementation
-    fun nativeEaseTo(
-        bearing: Double,
-        latitude: Double,
-        longitude: Double,
-        duration: Long,
-        pitch: Double,
-        zoom: Double,
-        padding: DoubleArray?,
-        easing: Boolean
-    ) {
-        glides += duration
-        look(LatLng(latitude, longitude), doubleArrayOf(zoom, bearing, pitch), padding)
+    fun setZoom(zoom: Double, focus: PointF, millis: Long) {
+        camera = CameraPosition.Builder(camera).zoom(zoom).build()
     }
+
+    @Implementation
+    fun getZoom(): Double = camera.zoom
 
     @Implementation
     fun nativeGetCameraPosition(): CameraPosition = camera
@@ -87,7 +110,7 @@ class PaperMap {
     companion object {
         var camera: CameraPosition = CameraPosition.DEFAULT
         val styles = mutableListOf<String>()
-        val glides = mutableListOf<Long>()
+        val glides = mutableListOf<Int>()
         fun open(root: View): MapView? {
             val view = find(root)
             view?.let { ReflectionHelpers.callInstanceMethod<Unit>(it, "onSurfaceCreated") }
@@ -101,20 +124,6 @@ class PaperMap {
             camera = CameraPosition.DEFAULT
             styles.clear()
             glides.clear()
-        }
-
-        private fun look(target: LatLng, turn: DoubleArray, padding: DoubleArray?) {
-            val kept = target.takeUnless { it.latitude.isNaN() } ?: camera.target
-            val (zoom, bearing, pitch) = turn
-            camera =
-                CameraPosition
-                    .Builder()
-                    .target(kept)
-                    .zoom(if (zoom.isNaN()) camera.zoom else zoom)
-                    .bearing(if (bearing.isNaN()) camera.bearing else bearing)
-                    .tilt(if (pitch.isNaN()) camera.tilt else pitch)
-                    .padding(padding ?: camera.padding)
-                    .build()
         }
     }
 }

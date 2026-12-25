@@ -48,6 +48,7 @@ import net.sakurabit.japanstationmap.core.design.jrShadow
 object MapInk {
     val light = Color(0xFF6B6B70)
     val dark = Color(0xFFAEAEB2)
+    const val CREDIT_GROUND = 0.85f
     const val STILL_MILLIS = 1200L
     const val COPYRIGHT = "https://www.openstreetmap.org/copyright"
 
@@ -128,9 +129,13 @@ fun MapCredit(modifier: Modifier = Modifier) {
     PlainButton(onClick = { links.openUri(MapInk.COPYRIGHT) }, modifier = modifier.testTag("map.credit")) {
         JRText(
             text = stringResource(R.string.map_credits),
-            style = JRTextStyle.Badge,
+            style = JRTextStyle.SmallLabel,
             color = MapInk.color,
-            modifier = Modifier.padding(horizontal = Space.pt16, vertical = Space.pt6),
+            modifier =
+                Modifier
+                    .padding(horizontal = Space.pt12, vertical = Space.pt6)
+                    .background(JRColor.MapBg.color.copy(alpha = MapInk.CREDIT_GROUND), CircleShape)
+                    .padding(horizontal = Space.pt8, vertical = Space.pt2),
             fit = TextFit.oneLine
         )
     }
