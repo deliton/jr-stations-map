@@ -2,9 +2,13 @@ import MapKit
 import UIKit
 
 final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
-    static let slack: CGFloat = 10
+    struct Grip {
+        let point: CGPoint
+        let place: CLLocationCoordinate2D
+    }
 
-    private var start: CGPoint?
+    private var grip: Grip?
+    private var owed = CGPoint.zero
 
     init(on map: MKMapView) {
         super.init(target: nil, action: nil)
@@ -16,34 +20,29 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
         map.addGestureRecognizer(self)
     }
 
-    static func watch(_ map: MKMapView) {
-        guard map.gestureRecognizers?.contains(where: { $0 is MapCatchUp }) != true else { return }
-        _ = MapCatchUp(on: map)
-    }
-
-    static func lost(from start: CGPoint, to end: CGPoint, panned: CGPoint) -> CGPoint {
-        let travel = CGPoint(x: end.x - start.x, y: end.y - start.y)
-        let length = hypot(travel.x, travel.y)
-        guard length > slack * 2, hypot(panned.x, panned.y) < slack else { return .zero }
-        let part = 1 - slack / length
-        return CGPoint(x: travel.x * part, y: travel.y * part)
-    }
-
-    static func shift(_ map: MKMapView, by lost: CGPoint) {
-        guard lost != .zero else { return }
-        let middle = map.convert(map.centerCoordinate, toPointTo: map)
-        let next = CGPoint(x: middle.x - lost.x, y: middle.y - lost.y)
-        map.setCenter(map.convert(next, toCoordinateFrom: map), animated: false)
+    static func on(_ map: MKMapView) -> MapCatchUp {
+        let all = map.gestureRecognizers ?? []
+        return all.lazy.compactMap { $0 as? MapCatchUp }.first ?? MapCatchUp(on: map)
     }
 
     func land(at point: CGPoint, taps: Int) {
-        guard numberOfTouches == 0 else { return }
-        start = taps == 1 ? point : nil
+        guard numberOfTouches == 0, let map = view as? MKMapView else { return }
+        owed = .zero
+        grip = taps == 1 ? Grip(point: point, place: map.convert(point, toCoordinateFrom: map)) : nil
     }
 
     @objc func track(_ pan: UIPanGestureRecognizer) {
-        guard pan.state == .ended, let start, let map = view as? MKMapView else { return }
-        Self.shift(map, by: Self.lost(from: start, to: pan.location(in: map), panned: pan.translation(in: map)))
+        owed = pan.state == .ended ? pan.translation(in: view) : .zero
+    }
+
+    func settle() {
+        defer { owed = .zero }
+        guard owed != .zero, let grip, let map = view as? MKMapView else { return }
+        let now = map.convert(grip.place, toPointTo: map)
+        guard hypot(now.x - grip.point.x, now.y - grip.point.y) < 1 else { return }
+        let middle = map.convert(map.centerCoordinate, toPointTo: map)
+        let next = CGPoint(x: middle.x - owed.x, y: middle.y - owed.y)
+        map.setCenter(map.convert(next, toCoordinateFrom: map), animated: false)
     }
 
     func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {

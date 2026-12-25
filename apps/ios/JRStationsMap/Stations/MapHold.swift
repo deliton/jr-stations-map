@@ -11,7 +11,7 @@ final class MapHold {
             for press in Self.presses(on: map) {
                 press.isEnabled = false
             }
-            MapCatchUp.watch(map)
+            MapCatchUp.on(map).settle()
         }
     }
 

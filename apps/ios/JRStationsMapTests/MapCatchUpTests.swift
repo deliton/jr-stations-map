@@ -14,37 +14,50 @@ struct MapCatchUpTests {
         map.region = MKCoordinateRegion(center: kyoto, latitudinalMeters: 8000, longitudinalMeters: 8000)
     }
 
-    @Test func aDragThatTheMapNeverSawStillMovesIt() {
-        let moved = drag(to: CGPoint(x: 150, y: 370))
-        #expect(abs(moved.x - 84) < 1)
-        #expect(abs(moved.y - 112) < 1)
+    @Test func aDragThatTheMapMissedMovesItOnce() {
+        let watcher = MapCatchUp.on(map)
+        let start = spot
+        drag(watcher, by: CGPoint(x: 80, y: 110))
+        #expect(abs(spot.x - start.x) < 1)
+        watcher.settle()
+        #expect(abs(spot.x - start.x - 80) < 1)
+        #expect(abs(spot.y - start.y - 110) < 1)
+        watcher.settle()
+        #expect(abs(spot.x - start.x - 80) < 1)
     }
 
     @Test func aDragThatTheMapFollowedIsLeftAlone() {
-        let moved = drag(to: CGPoint(x: 150, y: 370), panned: CGPoint(x: 80, y: 110))
-        #expect(abs(moved.x) < 1)
-        #expect(abs(moved.y) < 1)
+        let watcher = MapCatchUp.on(map)
+        drag(watcher, by: CGPoint(x: 80, y: 110))
+        let middle = CGPoint(x: map.bounds.midX - 80, y: map.bounds.midY - 110)
+        map.setCenter(map.convert(middle, toCoordinateFrom: map), animated: false)
+        let followed = spot
+        watcher.settle()
+        #expect(abs(spot.x - followed.x) < 1)
+        #expect(abs(spot.y - followed.y) < 1)
     }
 
     @Test(arguments: [UIGestureRecognizer.State.began, .changed, .cancelled])
     func onlyAFingerThatLiftsMovesTheMap(state: UIGestureRecognizer.State) {
-        #expect(abs(drag(to: CGPoint(x: 150, y: 370), state: state).x) < 1)
-    }
-
-    @Test func aFingerThatBarelyMovedLeavesTheMapAlone() {
-        #expect(abs(drag(to: CGPoint(x: 78, y: 250)).x) < 1)
+        #expect(abs(travel(by: CGPoint(x: 80, y: 0), state: state).x) < 1)
     }
 
     @Test func theDragOfADoubleTapIsLeftToTheZoom() {
-        #expect(abs(drag(to: CGPoint(x: 60, y: 400), taps: 2).y) < 1)
+        #expect(abs(travel(by: CGPoint(x: 0, y: 150), taps: 2).y) < 1)
     }
 
-    @Test func theMapIsWatchedOnceAndKeepsItsOwnGestures() throws {
-        MapCatchUp.watch(map)
-        MapCatchUp.watch(map)
-        let watchers = (map.gestureRecognizers ?? []).compactMap { $0 as? MapCatchUp }
-        #expect(watchers.count == 1)
-        let watcher = try #require(watchers.first)
+    @Test func aNewTouchForgetsTheDragBefore() {
+        let watcher = MapCatchUp.on(map)
+        let start = spot
+        drag(watcher, by: CGPoint(x: 80, y: 0))
+        watcher.land(at: CGPoint(x: 200, y: 300), taps: 1)
+        watcher.settle()
+        #expect(abs(spot.x - start.x) < 1)
+    }
+
+    @Test func aMapHasOneCatchUpThatBlocksNoGesture() {
+        let watcher = MapCatchUp.on(map)
+        #expect(MapCatchUp.on(map) === watcher)
         #expect(!watcher.cancelsTouchesInView)
         #expect(watcher.gestureRecognizer(watcher, shouldRecognizeSimultaneouslyWith: UITapGestureRecognizer()))
         let touch = FakeTouch()
@@ -52,18 +65,25 @@ struct MapCatchUpTests {
         #expect(watcher.gestureRecognizer(watcher, shouldReceive: touch))
     }
 
+    private var spot: CGPoint {
+        map.convert(kyoto, toPointTo: map)
+    }
+
+    private func travel(by shift: CGPoint, state: UIGestureRecognizer.State = .ended, taps: Int = 1) -> CGPoint {
+        let watcher = MapCatchUp.on(map)
+        let start = spot
+        drag(watcher, by: shift, state: state, taps: taps)
+        watcher.settle()
+        return CGPoint(x: spot.x - start.x, y: spot.y - start.y)
+    }
+
     private func drag(
-        to end: CGPoint, panned: CGPoint = .zero, state: UIGestureRecognizer.State = .ended, taps: Int = 1
-    ) -> CGPoint {
-        let watcher = MapCatchUp(on: map)
-        let before = map.convert(kyoto, toPointTo: map)
+        _ watcher: MapCatchUp, by shift: CGPoint, state: UIGestureRecognizer.State = .ended, taps: Int = 1
+    ) {
         watcher.land(at: CGPoint(x: 60, y: 250), taps: taps)
         let pan = FakePan()
         pan.now = state
-        pan.offset = end
-        pan.panned = panned
+        pan.panned = shift
         watcher.track(pan)
-        let after = map.convert(kyoto, toPointTo: map)
-        return CGPoint(x: after.x - before.x, y: after.y - before.y)
     }
 }
