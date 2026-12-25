@@ -6,7 +6,7 @@ import zipfile
 from argparse import Namespace
 from datetime import UTC, datetime
 from pathlib import Path
-from subprocess import CompletedProcess
+from subprocess import CalledProcessError, CompletedProcess
 
 from evidence import (
     MEASURING_SCRIPTS,
@@ -41,7 +41,7 @@ class FakeGitHub:
         self.runs = {}
         self.unit_states = []
         self.commits = {
-            "base": {"tree": {"sha": "tree1"}, "parents": [{"sha": "old-main"}, {"sha": "pull-head"}]},
+            "base": {"parents": [{"sha": "old-main"}, {"sha": "pull-head"}]},
         }
         self.quality = {"base": [], "pull-head": [], "old-main": []}
         self.down = False
@@ -57,6 +57,11 @@ class FakeGitHub:
                 "workflow_run": {"id": run, "repository_id": 1, "head_repository_id": head_repository},
             }
         )
+
+    def key(self, commit):
+        if self.down:
+            raise CalledProcessError(128, "git", stderr="no answer")
+        return "tree1"
 
     def artifacts_reply(self, path):
         name = path.split("name=")[1].split("&")[0]
@@ -93,7 +98,7 @@ class FakeGitHub:
 class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.github = FakeGitHub()
-        self.repository = Repository("o/r", self.github)
+        self.repository = Repository("o/r", self.github, key=self.github.key)
         self.slept = 0
 
     def sleep(self, seconds):
@@ -180,7 +185,7 @@ class EvidenceTests(unittest.TestCase):
 class ProofTests(unittest.TestCase):
     def setUp(self):
         self.github = FakeGitHub()
-        self.repository = Repository("o/r", self.github)
+        self.repository = Repository("o/r", self.github, key=self.github.key)
         self.folder = tempfile.TemporaryDirectory()
         self.addCleanup(self.folder.cleanup)
         self.out = Path(self.folder.name) / "coverage.json"

@@ -1,11 +1,16 @@
+import re
 import unittest
+from pathlib import Path
 
-from gate import RECORDING, gate_errors
+from gate import AREAS, RECORDING, gate_errors
+
+ROOT = Path(__file__).resolve().parents[3]
+EVERYTHING = {"ios": "true", "android": "true", "code": "true", "scripts": "true"}
 
 
-def needs(mode="selected", proven=None, **results):
+def needs(mode="selected", proven=None, areas=None, **results):
     base = {
-        "changes": {"result": "success", "outputs": {"e2e_mode": mode}},
+        "changes": {"result": "success", "outputs": {"e2e_mode": mode} | EVERYTHING | (areas or {})},
         "plan": {"result": "success", "outputs": proven or {}},
     }
     return base | {job: {"result": result} for job, result in results.items()}
@@ -56,6 +61,66 @@ class GateTests(unittest.TestCase):
         data = needs(lint="success")
         del data["plan"]
         self.assertEqual(gate_errors(data), ["plan: missing"])
+
+
+class AreaTests(unittest.TestCase):
+    IOS_JOBS = ("format", "lint", "unit", "coverage", "ui")
+
+    def results(self, result, *jobs):
+        return dict.fromkeys(jobs, result)
+
+    def test_an_android_change_may_skip_every_iphone_job(self):
+        skipped = self.results("skipped", *self.IOS_JOBS, "scripts")
+        ran = self.results("success", "complexity", "duplication", "android", "secrets")
+        areas = {"ios": "false", "scripts": "false"}
+        self.assertEqual(gate_errors(needs(areas=areas, **skipped, **ran)), [])
+
+    def test_an_iphone_change_may_skip_only_the_android_job(self):
+        areas = {"android": "false"}
+        self.assertEqual(gate_errors(needs(areas=areas, android="skipped", unit="success", ui="success")), [])
+        self.assertEqual(gate_errors(needs(areas=areas, android="skipped", unit="skipped")), ["unit: skipped"])
+
+    def test_docs_may_skip_all_of_them_but_never_the_secrets(self):
+        areas = dict.fromkeys(EVERYTHING, "false")
+        self.assertEqual(gate_errors(needs("none", areas=areas, **self.results("skipped", *AREAS))), [])
+        self.assertEqual(gate_errors(needs("none", areas=areas, secrets="skipped")), ["secrets: skipped"])
+
+    def test_a_change_of_one_app_still_needs_the_checks_that_read_both(self):
+        self.assertEqual(gate_errors(needs(areas={"ios": "false"}, complexity="skipped")), ["complexity: skipped"])
+
+    def test_a_job_that_failed_or_was_dropped_fails_even_when_it_was_not_needed(self):
+        areas = {"ios": "false"}
+        self.assertEqual(gate_errors(needs(areas=areas, unit="cancelled")), ["unit: cancelled"])
+        self.assertEqual(gate_errors(needs(areas=areas, unit="failure")), ["unit: failure"])
+
+    def test_a_skip_without_a_decision_fails(self):
+        for decision in ("", "true", "no"):
+            with self.subTest(decision=decision):
+                self.assertEqual(gate_errors(needs(areas={"ios": decision}, unit="skipped")), ["unit: skipped"])
+
+    def test_a_decision_of_a_job_that_failed_does_not_count(self):
+        data = needs(areas={"ios": "false"}, unit="skipped")
+        data["changes"]["result"] = "failure"
+        self.assertEqual(gate_errors(data), ["changes: failure", "unit: skipped"])
+
+
+class WorkflowTests(unittest.TestCase):
+    def jobs(self):
+        text = (ROOT / ".github" / "workflows" / "quality.yml").read_text(encoding="utf-8").split("\njobs:\n")[1]
+        return dict(re.findall(r"^  ([a-z-]+):\n((?:    .*\n|\n)+)", text, re.M))
+
+    def test_each_job_runs_on_the_areas_the_gate_excuses_it_for(self):
+        jobs = self.jobs()
+        for job, area in AREAS.items():
+            header = jobs[job].split("steps:")[0]
+            named = set(re.findall(r"needs\.changes\.outputs\.([a-z]+) == 'true'", header))
+            self.assertEqual(named, {area}, job)
+
+    def test_the_gate_needs_every_job_that_checks_something(self):
+        jobs = self.jobs()
+        listed = set(re.search(r"needs: \[(.*)\]", jobs["gate"]).group(1).split(", "))
+        self.assertEqual(set(jobs) - listed, {"supersede", "baseline", "baseline-measure", "gate"})
+        self.assertEqual(listed - set(AREAS), {"plan", "changes", "secrets"})
 
 
 if __name__ == "__main__":
