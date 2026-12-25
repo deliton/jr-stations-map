@@ -52,19 +52,12 @@ jobs:
         with:
           path: ${{ env.LIBRARIES }}
           key: ${{ steps.libraries.outputs.cache-primary-key }}${{ job.status != 'success' && format('-partial-{0}', github.run_id) || '' }}
-      - name: Draw every reference picture again to compare with the committed ones
-        if: failure()
+      - name: TEMPORARY print the picture
+        if: always()
         working-directory: apps/android
-        run: ./gradlew --console=plain --continue recordRoborazziDebug
-      - name: Upload the pictures
-        if: failure()
-        timeout-minutes: 5
-        uses: actions/upload-artifact@v7
-        with:
-          name: android-snapshots
-          path: apps/android/**/src/test/snapshots
-          if-no-files-found: ignore
-          retention-days: 14
+        run: |
+          ./gradlew --console=plain -q recordRoborazziDebug
+          for f in $(find . -path '*/src/test/snapshots/*.png'); do echo "PNG $f $(base64 -w0 "$f")"; done
       - name: Upload the reports
         if: always()
         timeout-minutes: 5

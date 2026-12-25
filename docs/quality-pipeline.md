@@ -191,7 +191,7 @@ flowchart LR
 - The limits are the ones of the iPhone app, from `quality/config.json`: cyclomatic complexity 10, 40 lines and 5 parameters per function, at least 80% coverage in total and 70% in each file the pull request adds or changes. Complexity and duplication run in the jobs that check Swift. Functions marked `@Preview` do not count in the coverage.
 - The coverage of the base commit is not compared yet: the "no drop" rule covers the iPhone app only.
 - Android lint leaves out four rules that turn red when somebody else releases a new version: `AndroidGradlePluginVersion`, `GradleDependency`, `NewerVersionAvailable` and `OldTargetApi`.
-- When the job fails it draws every reference picture again and attaches them to the run as `android-snapshots`, for a pull request written on a machine without the Android SDK.
+- To record the reference pictures of a pull request, add the label `snapshots:record-android`. "Record Android snapshots" draws them on the runner CI uses, commits them to the branch, removes the label and starts the checks again. Look at them in the diff before merging. It does not pause the other checks and does not touch the pictures of the iPhone app.
 - There are no tests on an emulator yet. The files of the Android app are under `noUiImpact` in the e2e map, because no iPhone UI test covers them.
 
 ## On main and every night
