@@ -23,7 +23,7 @@ abstract class NameDatabaseVersion : DefaultTask() {
 }
 
 val nameDatabaseVersion = tasks.register<NameDatabaseVersion>("nameDatabaseVersion") {
-    database = sharedDatabase
+    database = layout.settingsDirectory.file(providers.gradleProperty("jr.database"))
 }
 
 android {
