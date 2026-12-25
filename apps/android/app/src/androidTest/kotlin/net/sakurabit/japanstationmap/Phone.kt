@@ -51,13 +51,7 @@ class Phone : TestRule {
     val density = app.resources.displayMetrics.density
 
     private val clean = object : ExternalResource() {
-        override fun after() {
-            close()
-            speak("")
-            standIn?.close()
-            standIn = null
-            write(scale = 1f)
-        }
+        override fun after() = leave()
     }
 
     override fun apply(base: Statement, description: Description): Statement =
@@ -82,6 +76,14 @@ class Phone : TestRule {
     fun close() {
         screen?.close()
         screen = null
+    }
+
+    fun leave() {
+        close()
+        speak("")
+        standIn?.close()
+        standIn = null
+        write(scale = 1f)
     }
 
     fun drawnPhotos() = quick().apply { putBoolean(LaunchOptions.DRAWN_PHOTOS, true) }

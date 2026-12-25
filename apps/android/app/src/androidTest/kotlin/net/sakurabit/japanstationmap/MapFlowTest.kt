@@ -152,7 +152,7 @@ class MapFlowTest {
 
     @Test
     fun noStationIsUnderAPinAndAStationAnswersATap() {
-        open()
+        open(isCloser = true)
         assertEquals(listOf(KYOTO), chosen())
         for (tag in listOf(TOFUKUJI, KYOTO)) {
             phone.finger.tap(phone.rest { phone.frame(tag) }.center)

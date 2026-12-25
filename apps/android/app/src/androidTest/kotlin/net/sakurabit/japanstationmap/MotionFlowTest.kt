@@ -18,12 +18,14 @@ class MotionFlowTest {
 
     @After
     fun rest() {
-        phone.close()
+        phone.leave()
         phone.animate(isOn = true)
     }
 
     @Test
     fun theShinkansenLineMovesUnlessThePhoneAsksForLessMotion() {
+        phone.grantLocation()
+        phone.stand(Coordinate(34.984, 135.757))
         phone.animate(isOn = true)
         val moving = film()
         phone.close()
