@@ -7,11 +7,11 @@ This repository holds the app for iPhone, the app for Android and the station da
 | App | Folder | Status |
 | --- | --- | --- |
 | iPhone | [apps/ios](apps/ios/README.md) | Version 1.0, being prepared for the App Store |
-| Android | [apps/android](apps/android/README.md) | In development: the project and its checks are set up, the screens are not there yet |
+| Android | [apps/android](apps/android/README.md) | In development: every screen of the iPhone app is there, not on the Play Store yet |
 
 ## What the iPhone app does
 
-The Android app is being built to do the same.
+The Android app does the same, on a map drawn from OpenStreetMap instead of Apple Maps.
 
 - **Map:** the JR stations and lines on Apple Maps, in the lines' own colors, with temples, shrines, castles, museums, gardens, viewpoints and food around them. It opens on the nearest station when the location is allowed, and on Kyoto when it is not.
 - **Station:** photos, opening year, and each line with its previous and next stops.
@@ -51,7 +51,7 @@ The database is not edited by hand. `scripts/data` builds it from `data/`, as [d
 Every pull request runs the checks of both apps, and a single "Quality gate" check summarises them.
 
 - **iPhone app:** formatting, linting, complexity, duplication, the build with warnings as errors, unit and snapshot tests with a coverage gate, dead code detection, and the UI tests that cover the files it changes. The full UI suite runs on every push to `main` and every night on three simulators.
-- **Android app:** formatting, linting, complexity, duplication, the build with warnings as errors, and unit and screenshot tests with a coverage gate.
+- **Android app:** formatting, linting, complexity, duplication, the build with warnings as errors, unit and screenshot tests with a coverage gate, and every flow walked through on an emulator.
 - **Everything:** secret scanning, the tests of the scripts, and a check that the database matches `data/`.
 
 How it all works, with diagrams, is in [docs/quality-pipeline.md](docs/quality-pipeline.md). Contributors, including coding agents, follow [AGENTS.md](AGENTS.md).
