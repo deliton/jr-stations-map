@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        gpu: [swiftshader_indirect, swangle_indirect, guest]
+        gpu: [swiftshader_indirect]
         test: [tokyo, kyoto, dark]
     steps:
       - uses: actions/download-artifact@v7
@@ -54,12 +54,12 @@ jobs:
           export ANDROID_AVD_HOME=$HOME/avd; mkdir -p "$ANDROID_AVD_HOME"
           S=$ANDROID_HOME/cmdline-tools/latest/bin
           $S/sdkmanager --install emulator platform-tools "system-images;android-35;default;x86_64" < /dev/null | tail -3
-          echo no | $S/avdmanager create avd -n lab -k "system-images;android-35;default;x86_64" -d pixel_6
+          echo no | $S/avdmanager create avd -n lab -k "system-images;android-35;default;x86_64" -d medium_phone
           ( $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -no-snapshot -memory 4096 -gpu "$GPU" > lab/emulator.txt 2>&1; echo "emulator ended with $?" >> lab/emulator.txt; date >> lab/emulator.txt ) &
           A=$ANDROID_HOME/platform-tools/adb
           for i in $(seq 1 100); do [ "$($A shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
           [ "$($A shell getprop sys.boot_completed | tr -d '\r')" = 1 ]
-          timeout 30 $A root; sleep 4; timeout 60 $A wait-for-device
+          sleep 20
           timeout 90 $A install -t apk/*.apk
           P=net.sakurabit.japanstationmap.feature.map.test
           ( while true; do sleep 8; timeout 20 $A pull "/sdcard/Android/data/$P/files/pictures/." lab/ > /dev/null 2>&1 || true; done ) &
