@@ -26,6 +26,7 @@ timeout 400 "$adb" wait-for-device shell 'while [ "$(getprop sys.boot_completed)
 
 "$adb" install -t -r "$apks/debug/app-debug.apk"
 "$adb" install -t -r "$apks/androidTest/debug/app-debug-androidTest.apk"
+"$adb" shell pm clear "$app"
 "$adb" shell am instrument -w "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee "$output/tests.txt"
 "$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
 "$adb" logcat -d > "$output/logcat.txt"

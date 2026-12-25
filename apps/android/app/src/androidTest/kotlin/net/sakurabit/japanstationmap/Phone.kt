@@ -1,6 +1,5 @@
 package net.sakurabit.japanstationmap
 
-import android.Manifest
 import android.app.Instrumentation
 import android.app.LocaleManager
 import android.content.Context
@@ -111,15 +110,6 @@ class Phone : TestRule {
         }
         val nodes = compose.onAllNodes(line)
         return nodes.fetchSemanticsNodes().indices.map { words(nodes[it]) }
-    }
-
-    fun forgetLocation() {
-        for (permission in listOf(
-            Manifest.permission.ACCESS_FINE_LOCATION,
-            Manifest.permission.ACCESS_COARSE_LOCATION
-        )) {
-            tests.uiAutomation.revokeRuntimePermission(app.packageName, permission)
-        }
     }
 
     fun answerLocation(button: String) {
