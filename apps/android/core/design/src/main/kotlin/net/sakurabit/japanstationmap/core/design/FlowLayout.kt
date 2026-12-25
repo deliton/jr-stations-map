@@ -12,11 +12,7 @@ import androidx.compose.ui.unit.constrainHeight
 import androidx.compose.ui.unit.constrainWidth
 
 @Composable
-fun FlowLayout(
-    spacing: Dp,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
+fun FlowLayout(spacing: Dp, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Layout(content, modifier) { measurables, constraints ->
         val gap = spacing.roundToPx()
         val room = Constraints(maxWidth = constraints.maxWidth)
@@ -37,9 +33,7 @@ fun FlowLayout(
     }
 }
 
-private class FlowRow(
-    val items: List<Placeable>,
-) {
+private class FlowRow(val items: List<Placeable>) {
     val ascent = items.maxOf { it.baseline }
     val height = ascent + items.maxOf { it.height - it.baseline }
 
@@ -49,11 +43,7 @@ private class FlowRow(
 private val Placeable.baseline: Int
     get() = this[FirstBaseline].takeIf { it != AlignmentLine.Unspecified } ?: height
 
-private fun arrange(
-    items: List<Placeable>,
-    width: Int,
-    gap: Int,
-): List<FlowRow> {
+private fun arrange(items: List<Placeable>, width: Int, gap: Int): List<FlowRow> {
     val rows = mutableListOf<List<Placeable>>()
     var current = emptyList<Placeable>()
     for (item in items) {

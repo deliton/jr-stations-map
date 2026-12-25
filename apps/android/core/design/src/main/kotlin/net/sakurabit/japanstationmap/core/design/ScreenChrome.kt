@@ -29,7 +29,7 @@ fun ScreenChrome(
     modifier: Modifier = Modifier,
     kind: JRIconButtonKind = JRIconButtonKind.floating,
     isDark: Boolean = false,
-    content: @Composable BoxScope.() -> Unit,
+    content: @Composable BoxScope.() -> Unit
 ) {
     Box(modifier.semantics { isTraversalGroup = true }) {
         content()
@@ -44,7 +44,7 @@ fun ScreenChrome(
                     .statusBarsPadding()
                     .padding(horizontal = Space.pt16)
                     .testTag("screen.back")
-                    .semantics { traversalIndex = -1f },
+                    .semantics { traversalIndex = -1f }
         )
     }
     if (isDark && LocalScreenIsFront.current) LightStatusBar()
@@ -62,9 +62,8 @@ fun LightStatusBar() {
     }
 }
 
-private tailrec fun Context.activity(): Activity? =
-    when (this) {
-        is Activity -> this
-        is ContextWrapper -> baseContext.activity()
-        else -> null
-    }
+private tailrec fun Context.activity(): Activity? = when (this) {
+    is Activity -> this
+    is ContextWrapper -> baseContext.activity()
+    else -> null
+}

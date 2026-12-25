@@ -28,10 +28,7 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 
-data class Segment(
-    val id: String,
-    @param:StringRes val title: Int,
-) {
+data class Segment(val id: String, @param:StringRes val title: Int) {
     companion object {
         val overview = Segment("overview", R.string.design_section_overview)
         val history = Segment("history", R.string.design_section_history)
@@ -45,7 +42,7 @@ fun SegmentedControl(
     options: List<Segment>,
     selection: String,
     onSelect: (String) -> Unit,
-    modifier: Modifier = Modifier,
+    modifier: Modifier = Modifier
 ) {
     val isStill = reduceMotion()
     val index = options.indexOfFirst { it.id == selection }
@@ -59,7 +56,7 @@ fun SegmentedControl(
                 .padding(Space.pt4)
                 .drawBehind { drawHighlight(highlight, position, options.size) }
                 .selectableGroup(),
-        horizontalArrangement = Arrangement.spacedBy(Space.pt6),
+        horizontalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
         for (option in options) {
             SegmentButton(option, option.id == selection, { onSelect(option.id) }, Modifier.weight(1f))
@@ -69,11 +66,7 @@ fun SegmentedControl(
 
 private fun <T> sliding(isStill: Boolean): FiniteAnimationSpec<T> = if (isStill) snap() else Motion.slide()
 
-private fun DrawScope.drawHighlight(
-    color: Color,
-    position: Float,
-    count: Int,
-) {
+private fun DrawScope.drawHighlight(color: Color, position: Float, count: Int) {
     val gap = Space.pt6.toPx()
     val width = (size.width - gap * (count - 1)) / count
     val start = position * (width + gap)
@@ -82,25 +75,20 @@ private fun DrawScope.drawHighlight(
 }
 
 @Composable
-private fun SegmentButton(
-    option: Segment,
-    isActive: Boolean,
-    onClick: () -> Unit,
-    modifier: Modifier,
-) {
+private fun SegmentButton(option: Segment, isActive: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
     val target = if (isActive) JRColor.OnPrimary.color else JRColor.TextLabel.color
     val color by animateColorAsState(target, sliding(reduceMotion()), label = "segment")
     PlainButton(
         onClick = onClick,
         modifier = modifier.testTag("segment.${option.id}").semantics { selected = isActive },
-        role = Role.Tab,
+        role = Role.Tab
     ) {
         Box(Modifier.heightIn(min = Size.hit), contentAlignment = Alignment.Center) {
             JRText(
                 text = stringResource(option.title),
                 style = JRTextStyle.Segment,
                 color = color,
-                fit = TextFit(maxLines = 1, align = TextAlign.Center, minScale = 0.6f),
+                fit = TextFit(maxLines = 1, align = TextAlign.Center, minScale = 0.6f)
             )
         }
     }

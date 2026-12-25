@@ -24,7 +24,7 @@ object Space {
 
     val scale: List<Pair<String, Dp>> =
         listOf(
-            pt2, pt3, pt4, pt5, pt6, pt8, pt9, pt10, pt12, pt14, pt16, pt18, pt20, pt24, pt28, pt32, pt40,
+            pt2, pt3, pt4, pt5, pt6, pt8, pt9, pt10, pt12, pt14, pt16, pt18, pt20, pt24, pt28, pt32, pt40
         ).map { "space-${it.value.toInt()}" to it }
 }
 
@@ -92,6 +92,6 @@ object Size {
             "size-pin-lg" to pinLarge,
             "size-station-dot" to stationDot,
             "size-hub" to hub,
-            "size-empty-photo-icon" to emptyPhotoIcon,
+            "size-empty-photo-icon" to emptyPhotoIcon
         )
 }

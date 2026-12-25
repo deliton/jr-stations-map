@@ -24,25 +24,18 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import kotlin.math.roundToInt
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.YearSpan
-import kotlin.math.roundToInt
 
-data class TimelineEvent(
-    val years: YearSpan,
-    val text: LocalizedText,
-)
+data class TimelineEvent(val years: YearSpan, val text: LocalizedText)
 
 sealed interface PresentMoment {
     val text: LocalizedText
 
-    data class Today(
-        override val text: LocalizedText,
-    ) : PresentMoment
+    data class Today(override val text: LocalizedText) : PresentMoment
 
-    data class Latest(
-        val event: TimelineEvent,
-    ) : PresentMoment {
+    data class Latest(val event: TimelineEvent) : PresentMoment {
         override val text: LocalizedText get() = event.text
     }
 }
@@ -52,7 +45,7 @@ val PresentMoment.isNow: Boolean get() = this is PresentMoment.Today
 data class HistoryMoments(
     val past: List<TimelineEvent>,
     val present: PresentMoment? = null,
-    val upcoming: List<TimelineEvent> = emptyList(),
+    val upcoming: List<TimelineEvent> = emptyList()
 )
 
 object TimelineEra {
@@ -65,7 +58,7 @@ object TimelineEra {
             JRColor.Timeline5,
             JRColor.Timeline6,
             JRColor.Timeline7,
-            JRColor.Timeline8,
+            JRColor.Timeline8
         )
 
     val years =
@@ -77,39 +70,34 @@ object TimelineEra {
             JRColor.TimelineYear5,
             JRColor.TimelineYear6,
             JRColor.TimelineYear7,
-            JRColor.TimelineYear8,
+            JRColor.TimelineYear8
         )
 
-    fun index(
-        position: Int,
-        count: Int,
-    ): Int = if (count > 1) (position.toDouble() / (count - 1) * dots.lastIndex).roundToInt() else 0
+    fun index(position: Int, count: Int): Int =
+        if (count > 1) (position.toDouble() / (count - 1) * dots.lastIndex).roundToInt() else 0
 }
 
 @Composable
-private fun TimelineDot(
-    color: Color,
-    modifier: Modifier = Modifier,
-) {
+private fun TimelineDot(color: Color, modifier: Modifier = Modifier) {
     val surface = JRColor.Surface.color
     Box(
         modifier
             .size(18.dp)
             .drawBehind { drawCircle(color.copy(alpha = 0.25f), radius = size.minDimension / 2 + 5.dp.toPx()) }
             .background(color, CircleShape)
-            .innerBorder(4.dp, surface, CircleShape),
+            .innerBorder(4.dp, surface, CircleShape)
     )
 }
 
 @Composable
-private fun TimelineTrack(modifier: Modifier) {
+private fun TimelineTrack(modifier: Modifier = Modifier) {
     val shape = ContinuousShape(Radius.pt2)
     val fill =
         Brush.verticalGradient(
             0f to JRColor.Timeline1.color,
             0.3f to JRColor.Timeline3.color,
             0.6f to JRColor.TimelineMid.color,
-            1f to JRColor.Timeline8.color,
+            1f to JRColor.Timeline8.color
         )
     Box(modifier) {
         Box(
@@ -118,19 +106,16 @@ private fun TimelineTrack(modifier: Modifier) {
                 .width(4.dp)
                 .fillMaxHeight()
                 .jrShadow(JRShadow.timeline, shape)
-                .background(fill, shape),
+                .background(fill, shape)
         )
     }
 }
 
 @Composable
-private fun TimelineEventRow(
-    event: TimelineEvent,
-    era: Int,
-) {
+private fun TimelineEventRow(event: TimelineEvent, era: Int) {
     Row(
         modifier = Modifier.padding(bottom = Space.pt28).semantics(mergeDescendants = true) {},
-        horizontalArrangement = Arrangement.spacedBy(Space.pt18),
+        horizontalArrangement = Arrangement.spacedBy(Space.pt18)
     ) {
         TimelineDot(TimelineEra.dots[era].color, Modifier.padding(top = Space.pt3))
         Column(verticalArrangement = Arrangement.spacedBy(Space.pt2)) {
@@ -141,10 +126,7 @@ private fun TimelineEventRow(
 }
 
 @Composable
-private fun NowMarker(
-    isAnimated: Boolean,
-    modifier: Modifier = Modifier,
-) {
+private fun NowMarker(isAnimated: Boolean, modifier: Modifier = Modifier) {
     val fill = Brush.linearGradient(listOf(JRColor.LineKyotoStart.color, JRColor.LineKyotoEnd.color))
     val white = JRColor.OnColored.color
     Box(modifier.size(36.dp), contentAlignment = Alignment.Center) {
@@ -157,20 +139,22 @@ private fun NowMarker(
                     .size(32.dp)
                     .jrShadow(JRShadow.now, CircleShape)
                     .background(fill, CircleShape)
+                    .ringShadow(JRShadow.now, 3.dp)
                     .innerBorder(3.dp, white, CircleShape),
-            contentAlignment = Alignment.Center,
+            contentAlignment = Alignment.Center
         ) {
-            JRIcon(JRIcons.ClockRecent, Size.iconSM, white)
+            JRIcon(
+                icon = JRIcons.ClockRecent,
+                size = Size.iconSM,
+                color = white,
+                modifier = Modifier.castShadow(JRShadow.now, JRIcons.ClockRecent)
+            )
         }
     }
 }
 
 @Composable
-private fun PresentCard(
-    moment: PresentMoment,
-    onNearby: (() -> Unit)?,
-    modifier: Modifier = Modifier,
-) {
+private fun PresentCard(moment: PresentMoment, onNearby: (() -> Unit)?, modifier: Modifier = Modifier) {
     Column(
         modifier =
             modifier
@@ -178,7 +162,7 @@ private fun PresentCard(
                 .testTag("history.present")
                 .background(JRColor.InkSurface.color, ContinuousShape(Radius.pt16))
                 .padding(Space.pt16),
-        verticalArrangement = Arrangement.spacedBy(Space.pt10),
+        verticalArrangement = Arrangement.spacedBy(Space.pt10)
     ) {
         PresentCardHeader(moment)
         JRText(moment.text.resolved(), JRTextStyle.Body, JRColor.OnDarkBody.color)
@@ -188,7 +172,7 @@ private fun PresentCard(
                 onClick = onNearby,
                 modifier = Modifier.testTag("history.nearby"),
                 kind = JRButtonKind.small,
-                icon = JRIcons.Map,
+                icon = JRIcons.Map
             )
         }
     }
@@ -204,13 +188,13 @@ private fun PresentCardHeader(moment: PresentMoment) {
     val badge = stringResource(if (moment.isNow) R.string.design_now else R.string.design_latest)
     Row(
         horizontalArrangement = Arrangement.spacedBy(Space.pt8),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         JRText(
             text = title,
             style = JRTextStyle.TitleToday,
             color = JRColor.OnDark.color,
-            modifier = Modifier.weight(1f).semantics { heading() },
+            modifier = Modifier.weight(1f).padding(end = Space.pt8).semantics { heading() }
         )
         Box(
             modifier =
@@ -218,7 +202,7 @@ private fun PresentCardHeader(moment: PresentMoment) {
                     .background(JRColor.AccentStrong.color, CircleShape)
                     .heightIn(min = 24.dp)
                     .padding(horizontal = Space.pt10),
-            contentAlignment = Alignment.Center,
+            contentAlignment = Alignment.Center
         ) {
             JRText(badge, JRTextStyle.Badge, JRColor.OnColored.color)
         }
@@ -230,13 +214,13 @@ fun HistoryTimeline(
     moments: HistoryMoments,
     modifier: Modifier = Modifier,
     isAnimated: Boolean = true,
-    onNearby: (() -> Unit)? = null,
+    onNearby: (() -> Unit)? = null
 ) {
     Box(
         modifier
             .fillMaxWidth()
             .background(JRColor.Surface.color, ContinuousShape(Radius.pt18))
-            .padding(start = Space.pt18, top = Space.pt24, end = Space.pt18, bottom = Space.pt8),
+            .padding(start = Space.pt18, top = Space.pt24, end = Space.pt18, bottom = Space.pt8)
     ) {
         TimelineTrack(Modifier.matchParentSize())
         Column(Modifier.fillMaxWidth()) {
@@ -247,7 +231,7 @@ fun HistoryTimeline(
                 Row(
                     modifier =
                         Modifier.padding(bottom = if (moments.upcoming.isEmpty()) Space.pt16 else Space.pt28),
-                    horizontalArrangement = Arrangement.spacedBy(9.dp),
+                    horizontalArrangement = Arrangement.spacedBy(9.dp)
                 ) {
                     NowMarker(isAnimated && present.isNow, Modifier.offset(x = (-9).dp))
                     PresentCard(present, onNearby)

@@ -23,10 +23,7 @@ import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
-data class PulseLook(
-    val scale: Float,
-    val opacity: Float,
-)
+data class PulseLook(val scale: Float, val opacity: Float)
 
 object ShinkansenPulseMotion {
     const val SECONDS = 2.0
@@ -43,10 +40,7 @@ object ShinkansenPulseMotion {
         return PulseLook(scale = 1 + eased, opacity = 0.8f * (1 - eased))
     }
 
-    fun phase(
-        time: Float,
-        ring: Int,
-    ): Float = (time + ring / 2f) % 1f
+    fun phase(time: Float, ring: Int): Float = (time + ring / 2f) % 1f
 
     val fading: List<Pair<Double, Double>> =
         (0..STEPS).map { step ->
@@ -57,10 +51,7 @@ object ShinkansenPulseMotion {
 }
 
 @Composable
-fun ShinkansenPulse(
-    radius: Dp,
-    modifier: Modifier = Modifier,
-) {
+fun ShinkansenPulse(radius: Dp, modifier: Modifier = Modifier) {
     val isMoving = !reduceMotion() && !LocalHoldsMotion.current
     val ring = JRColor.ShinkansenRing.color
     val glow = JRColor.ShinkansenRingGlow.color
@@ -90,18 +81,14 @@ private fun pulseTime(): () -> Float {
             animationSpec =
                 infiniteRepeatable(
                     animation = tween((ShinkansenPulseMotion.SECONDS * 1000).toInt(), easing = LinearEasing),
-                    repeatMode = RepeatMode.Restart,
+                    repeatMode = RepeatMode.Restart
                 ),
-            label = "pulse",
+            label = "pulse"
         )
     return { time.value }
 }
 
-private fun DrawScope.drawRing(
-    look: PulseLook,
-    ring: Color,
-    glow: Color,
-) {
+private fun DrawScope.drawRing(look: PulseLook, ring: Color, glow: Color) {
     val radius = size.minDimension / 2
     val reach = radius + ShinkansenPulseMotion.SPREAD.dp.toPx()
     val stops =
@@ -114,23 +101,16 @@ private fun DrawScope.drawRing(
     scale(look.scale) {
         drawCircle(
             brush = Brush.radialGradient(*(listOf(clear) + stops).toTypedArray(), radius = reach),
-            radius = reach,
+            radius = reach
         )
         drawCircle(ring, radius - line / 2, alpha = look.opacity, style = Stroke(line))
     }
 }
 
-data class ShinkansenStopLook(
-    val radius: Dp,
-    val tag: TagSide? = TagSide.Right,
-)
+data class ShinkansenStopLook(val radius: Dp, val tag: TagSide? = TagSide.Right)
 
 @Composable
-fun ShinkansenStop(
-    look: ShinkansenStopLook?,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
+fun ShinkansenStop(look: ShinkansenStopLook?, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
     Box(modifier, contentAlignment = Alignment.Center) {
         if (look != null) ShinkansenPulse(look.radius, Modifier.unmeasured())
         content()
@@ -138,16 +118,12 @@ fun ShinkansenStop(
     }
 }
 
-private fun Modifier.unmeasured(): Modifier =
-    layout { measurable, _ ->
-        val placeable = measurable.measure(Constraints())
-        layout(0, 0) { placeable.place(-placeable.width / 2, -placeable.height / 2) }
-    }
+private fun Modifier.unmeasured(): Modifier = layout { measurable, _ ->
+    val placeable = measurable.measure(Constraints())
+    layout(0, 0) { placeable.place(-placeable.width / 2, -placeable.height / 2) }
+}
 
-private fun Modifier.tagPlace(
-    radius: Dp,
-    side: TagSide,
-): Modifier {
+private fun Modifier.tagPlace(radius: Dp, side: TagSide): Modifier {
     val (x, y) = ShinkansenTagFrame.corner(radius.value.toDouble())
     return offset(x = if (side == TagSide.Right) x.dp else -x.dp, y = y.dp).layout { measurable, _ ->
         val placeable = measurable.measure(Constraints())

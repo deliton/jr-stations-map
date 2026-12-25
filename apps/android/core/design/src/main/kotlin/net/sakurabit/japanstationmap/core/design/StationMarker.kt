@@ -28,30 +28,22 @@ object StationDotFrame {
 }
 
 @Composable
-fun StationDot(
-    color: Color,
-    modifier: Modifier = Modifier,
-    diameter: Dp = Size.stationDot,
-) {
+fun StationDot(color: Color, modifier: Modifier = Modifier, diameter: Dp = Size.stationDot) {
     val ring = StationDotFrame.RING.dp * (diameter / Size.stationDot)
     Box(
         modifier
             .size(diameter)
             .background(JRColor.OnColored.color, CircleShape)
-            .innerBorder(ring, color, CircleShape),
+            .innerBorder(ring, color, CircleShape)
     )
 }
 
 @Composable
-fun StationDotLabel(
-    line: RailLine,
-    name: LocalizedText,
-    modifier: Modifier = Modifier,
-) {
+fun StationDotLabel(line: RailLine, name: LocalizedText, modifier: Modifier = Modifier) {
     Row(
         modifier = modifier.semantics(mergeDescendants = true) {},
         horizontalArrangement = Arrangement.spacedBy(Space.pt8),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         StationDot(line.color)
         JRText(name.resolved(), JRTextStyle.SmallLabel, JRColor.MapLabel.color)
@@ -77,17 +69,10 @@ object InterchangeHubFrame {
     }
 }
 
-data class RingSector(
-    val color: Color,
-    val start: Float,
-    val sweep: Float,
-)
+data class RingSector(val color: Color, val start: Float, val sweep: Float)
 
 @Composable
-fun InterchangeHub(
-    lines: List<RailLine>,
-    modifier: Modifier = Modifier,
-) {
+fun InterchangeHub(lines: List<RailLine>, modifier: Modifier = Modifier) {
     val label = stringResource(R.string.design_interchange, joinedNames(lines.map { it.name.resolved() }))
     val sectors = InterchangeHubFrame.sectors(lines)
     Box(
@@ -98,9 +83,11 @@ fun InterchangeHub(
                 .jrShadow(JRShadow.hub, CircleShape)
                 .drawBehind { for (sector in sectors) drawArc(sector.color, sector.start, sector.sweep, true) }
                 .padding(InterchangeHubFrame.RING.dp)
+                .jrShadow(JRShadow.hub, CircleShape)
                 .background(JRColor.InkSurface.color, CircleShape)
+                .ringShadow(JRShadow.hub, 2.5.dp)
                 .innerBorder(2.5.dp, JRColor.OnColored.color, CircleShape),
-        contentAlignment = Alignment.Center,
+        contentAlignment = Alignment.Center
     ) {
         JRIcon(JRIcons.Train, InterchangeHubFrame.ICON.dp, JRColor.OnDark.color)
     }
@@ -123,10 +110,7 @@ object StationHubLabelFrame {
 }
 
 @Composable
-fun StationHubLabel(
-    name: LocalizedText,
-    modifier: Modifier = Modifier,
-) {
+fun StationHubLabel(name: LocalizedText, modifier: Modifier = Modifier) {
     val shape = ContinuousShape(Radius.pt6)
     val white = JRColor.OnColored.color
     Row(
@@ -137,7 +121,7 @@ fun StationHubLabel(
                 .innerBorder(1.dp, white, shape)
                 .height(StationHubLabelFrame.HEIGHT.dp)
                 .padding(horizontal = Space.pt6),
-        verticalAlignment = Alignment.CenterVertically,
+        verticalAlignment = Alignment.CenterVertically
     ) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.pt3)) {
             JRText(name.resolved(), JRTextStyle.SmallLabel, white, Modifier.alignByBaseline(), TextFit.fixed)

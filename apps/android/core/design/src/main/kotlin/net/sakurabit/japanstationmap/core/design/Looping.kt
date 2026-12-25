@@ -27,11 +27,7 @@ val LocalLoopProgress = compositionLocalOf<(() -> Float)?> { null }
 val LocalHoldsMotion = compositionLocalOf { false }
 
 @Composable
-fun Shimmering(
-    isAnimated: Boolean = true,
-    modifier: Modifier = Modifier,
-    content: @Composable () -> Unit,
-) {
+fun Shimmering(modifier: Modifier = Modifier, isAnimated: Boolean = true, content: @Composable () -> Unit) {
     val loading = stringResource(R.string.design_loading)
     Box(modifier.clearAndSetSemantics { contentDescription = loading }) {
         Looping(tween((Motion.SHIMMER_SECONDS * 1000).toInt(), easing = Motion.easeInOut), isAnimated, content)
@@ -39,27 +35,17 @@ fun Shimmering(
 }
 
 @Composable
-fun Pulsing(
-    isAnimated: Boolean,
-    content: @Composable () -> Unit,
-) {
+fun Pulsing(isAnimated: Boolean, content: @Composable () -> Unit) {
     Looping(tween((Motion.PULSE_SECONDS * 1000).toInt(), easing = Motion.easeOut), isAnimated, content)
 }
 
 @Composable
-fun Spinning(
-    isAnimated: Boolean,
-    content: @Composable () -> Unit,
-) {
+fun Spinning(isAnimated: Boolean, content: @Composable () -> Unit) {
     Looping(tween((Motion.SPIN_SECONDS * 1000).toInt(), easing = Motion.linear), isAnimated, content)
 }
 
 @Composable
-fun Looping(
-    animation: DurationBasedAnimationSpec<Float>,
-    isAnimated: Boolean,
-    content: @Composable () -> Unit,
-) {
+fun Looping(animation: DurationBasedAnimationSpec<Float>, isAnimated: Boolean, content: @Composable () -> Unit) {
     val isMoving = isAnimated && !reduceMotion() && !LocalHoldsMotion.current
     val progress = remember { Animatable(0f) }
     LaunchedEffect(isMoving) {
@@ -68,25 +54,19 @@ fun Looping(
     }
     CompositionLocalProvider(
         LocalLoopProgress provides if (isMoving) ({ progress.value }) else null,
-        content = content,
+        content = content
     )
 }
 
 @Stable
-class RevealState(
-    val order: Int,
-    isShown: Boolean,
-) {
+class RevealState(val order: Int, isShown: Boolean) {
     internal val shown = Animatable(if (isShown) 1f else 0f)
     internal var hasStarted by mutableStateOf(isShown)
     internal var isStill by mutableStateOf(false)
 }
 
 @Composable
-fun rememberReveal(
-    order: Int = 0,
-    isAnimated: Boolean = true,
-): RevealState {
+fun rememberReveal(order: Int = 0, isAnimated: Boolean = true): RevealState {
     val state = remember { RevealState(order, isShown = !isAnimated) }
     val isStill = reduceMotion()
     LaunchedEffect(state) {
@@ -99,10 +79,9 @@ fun rememberReveal(
     return state
 }
 
-fun Modifier.reveal(state: RevealState): Modifier =
-    graphicsLayer {
-        alpha = state.shown.value.coerceIn(0f, 1f)
-        translationY = if (state.isStill) 0f else (1 - state.shown.value) * REVEAL_LIFT.toPx()
-    }
+fun Modifier.reveal(state: RevealState): Modifier = graphicsLayer {
+    alpha = state.shown.value.coerceIn(0f, 1f)
+    translationY = if (state.isStill) 0f else (1 - state.shown.value) * REVEAL_LIFT.toPx()
+}
 
 private val REVEAL_LIFT = 12.dp

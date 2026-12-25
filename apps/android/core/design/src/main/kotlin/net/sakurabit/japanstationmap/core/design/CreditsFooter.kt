@@ -35,11 +35,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withLink
 
 @Composable
-fun CreditsFooter(
-    credits: ScreenCredits,
-    modifier: Modifier = Modifier,
-    startsOpen: Boolean = false,
-) {
+fun CreditsFooter(credits: ScreenCredits, modifier: Modifier = Modifier, startsOpen: Boolean = false) {
     if (credits.isEmpty) return
     var isOpen by rememberSaveable { mutableStateOf(startsOpen) }
     val isStill = reduceMotion()
@@ -52,7 +48,7 @@ fun CreditsFooter(
                     expandVertically(Motion.respecting(isStill, Motion.snappy()), Alignment.Top),
             exit =
                 fadeOut(Motion.respecting(isStill, Motion.snappy())) +
-                    shrinkVertically(Motion.respecting(isStill, Motion.snappy()), Alignment.Top),
+                    shrinkVertically(Motion.respecting(isStill, Motion.snappy()), Alignment.Top)
         ) {
             CreditList(credits.lines)
         }
@@ -60,17 +56,13 @@ fun CreditsFooter(
 }
 
 @Composable
-private fun CreditsToggle(
-    isOpen: Boolean,
-    isStill: Boolean,
-    onClick: () -> Unit,
-) {
+private fun CreditsToggle(isOpen: Boolean, isStill: Boolean, onClick: () -> Unit) {
     val color = JRColor.TextSecondary.color
     val state = stringResource(if (isOpen) R.string.design_expanded else R.string.design_collapsed)
     val turn by animateFloatAsState(
         targetValue = if (isOpen) -90f else 90f,
         animationSpec = Motion.respecting(isStill, Motion.snappy()),
-        label = "credits",
+        label = "credits"
     )
     PlainButton(
         onClick = onClick,
@@ -78,12 +70,12 @@ private fun CreditsToggle(
             Modifier
                 .fillMaxWidth()
                 .testTag("screenCredits.toggle")
-                .semantics { stateDescription = state },
+                .semantics { stateDescription = state }
     ) {
         Row(
             modifier = Modifier.heightIn(min = Size.hit),
             horizontalArrangement = Arrangement.spacedBy(Space.pt6),
-            verticalAlignment = Alignment.CenterVertically,
+            verticalAlignment = Alignment.CenterVertically
         ) {
             JRText(stringResource(R.string.design_credits), JRTextStyle.CaptionStrong, color)
             JRIcon(JRIcons.ChevronRight, Size.iconXS, color, Modifier.rotate(turn))
@@ -96,7 +88,7 @@ private fun CreditList(lines: List<CreditLine>) {
     val color = JRColor.TextSecondary.color
     Column(
         modifier = Modifier.testTag("screenCredits.list").padding(top = Space.pt4, bottom = Space.pt8),
-        verticalArrangement = Arrangement.spacedBy(Space.pt6),
+        verticalArrangement = Arrangement.spacedBy(Space.pt6)
     ) {
         for (line in lines) {
             Row(horizontalArrangement = Arrangement.spacedBy(Space.pt6)) {
@@ -104,13 +96,13 @@ private fun CreditList(lines: List<CreditLine>) {
                     text = "•",
                     style = JRTextStyle.Meta,
                     color = color,
-                    modifier = Modifier.alignByBaseline().semantics { hideFromAccessibility() },
+                    modifier = Modifier.alignByBaseline().semantics { hideFromAccessibility() }
                 )
                 JRText(
                     text = line.wording(),
                     style = JRTextStyle.Meta,
                     color = color,
-                    modifier = Modifier.weight(1f).alignByBaseline().testTag("credit.${line.kind.identifier}"),
+                    modifier = Modifier.weight(1f).alignByBaseline().testTag("credit.${line.kind.identifier}")
                 )
             }
         }
@@ -136,17 +128,13 @@ private fun CreditLine.wording(): AnnotatedString {
 
 private val underlined = TextLinkStyles(SpanStyle(textDecoration = TextDecoration.Underline))
 
-internal fun linked(
-    text: String,
-    links: List<CreditLink>,
-): AnnotatedString =
-    buildAnnotatedString {
-        text.split("\u0000").forEachIndexed { index, part ->
-            val link = if (index % 2 == 1) links[part.toInt()] else CreditLink(part)
-            if (link.url == null) {
-                append(link.text)
-            } else {
-                withLink(LinkAnnotation.Url(link.url, underlined)) { append(link.text) }
-            }
+internal fun linked(text: String, links: List<CreditLink>): AnnotatedString = buildAnnotatedString {
+    text.split("\u0000").forEachIndexed { index, part ->
+        val link = if (index % 2 == 1) links[part.toInt()] else CreditLink(part)
+        if (link.url == null) {
+            append(link.text)
+        } else {
+            withLink(LinkAnnotation.Url(link.url, underlined)) { append(link.text) }
         }
     }
+}
