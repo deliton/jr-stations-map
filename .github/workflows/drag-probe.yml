@@ -9,20 +9,26 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15]
+        os: [macos-15, macos-26]
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 80
+    timeout-minutes: 60
     env:
       SOURCE_PACKAGES: build/SourcePackages
     steps:
       - uses: actions/checkout@v7
-      - run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
-      - uses: actions/cache/restore@v6
+      - if: matrix.os == 'macos-15'
+        run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
+      - run: xcodebuild -version; xcrun simctl list runtimes
+      - if: matrix.os == 'macos-15'
+        uses: actions/cache/restore@v6
         with:
           path: build/SourcePackages
           key: none
           restore-keys: spm-xcode-16.4-
       - run: |
-          udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "iPhone 16")"
+          for name in "iPhone 16" "iPhone 17"; do
+            udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "$name")" && break
+          done
+          echo "SIMULATOR=$name" >> "$GITHUB_ENV"
           echo "UDID=$udid" >> "$GITHUB_ENV"
       - run: bash docs/probe/run.sh
