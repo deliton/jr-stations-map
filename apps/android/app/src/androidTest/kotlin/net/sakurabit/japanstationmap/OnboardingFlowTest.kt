@@ -29,6 +29,13 @@ class OnboardingFlowTest {
         phone.tap("onboarding.continue")
         phone.answerLocation("permission_deny_button")
         phone.see("home.search")
+        phone.until("Kyoto in the sheet", seconds = 30) { phone.words("map.sheet.name") == "Kyōto Station" }
+        phone.tap("map.locate")
+        phone.readsDialog("Location is off")
+        phone.readsDialog("Open Settings")
+        phone.shoot("location-off")
+        phone.pressDialog("Close")
+        phone.see("map.sheet.name")
         phone.close()
 
         phone.start(onboarding = Onboarding.Remembered)

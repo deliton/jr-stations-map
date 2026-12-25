@@ -39,8 +39,15 @@ done
 
 "$adb" install -t -r "$apks/debug/app-debug.apk"
 "$adb" install -t -r "$apks/androidTest/debug/app-debug-androidTest.apk"
-"$adb" shell pm clear "$app"
-"$adb" shell am instrument -w "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee "$output/tests.txt"
-"$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
+walk() {
+    "$adb" shell pm clear "$app"
+    "$adb" shell am instrument -w -e "$1" "$app.LocationFlowTest" \
+        "$app.test/androidx.test.runner.AndroidJUnitRunner" | tee "$output/$2.txt"
+    "$adb" pull "/sdcard/Android/data/$app/files/pictures" "$output" || true
+}
+walk notClass walk-without-location
+walk class walk-with-location
 "$adb" logcat -d > "$output/logcat.txt"
-grep -q '^OK (' "$output/tests.txt"
+for walked in "$output"/walk-*.txt; do
+    grep -q '^OK (' "$walked"
+done
