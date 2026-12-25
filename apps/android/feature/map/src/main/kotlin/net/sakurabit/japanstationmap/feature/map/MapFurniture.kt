@@ -134,7 +134,7 @@ fun MapCredit(modifier: Modifier = Modifier) {
             modifier =
                 Modifier
                     .padding(horizontal = Space.pt12, vertical = Space.pt6)
-                    .background(JRColor.MapBg.color.copy(alpha = MapInk.CREDIT_GROUND), CircleShape)
+                    .background(JRColor.Surface.color.copy(alpha = MapInk.CREDIT_GROUND), CircleShape)
                     .padding(horizontal = Space.pt8, vertical = Space.pt2),
             fit = TextFit.oneLine
         )

@@ -15,6 +15,8 @@ Tags, pins and the ring of the selected station are pictures of the real compone
 
 MapLibre starts a zoom only when two fingers move apart fast enough. `res/values/gestures.xml` sets that speed to zero, because the iPhone zooms at any speed. The same rule for turning the map, 40 degrees a second at some moment of the twist, is fixed in MapLibre's code and stays.
 
+MapLibre comes in two builds. The app uses the default one, `android-sdk`, which draws with Vulkan 1.0, so a store that reads the manifest offers the app only to phones that have it. With the other one, `android-sdk-opengl` 13.8.1, the emulator showed the lines but no names, pins or selected station.
+
 A tap is found by `MapTouch`, not by the map, so it needs no wait for a double tap. The camera is one value, `MapSight`: `MapEngine` turns it into MapLibre's and back.
 
 ## The style
