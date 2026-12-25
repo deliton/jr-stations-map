@@ -8,13 +8,13 @@ import androidx.compose.ui.unit.sp
 
 object LineBreaks {
     private const val OPPORTUNITY = "\u200B"
-    private val hyphen = Regex("(?<=\\p{L}-)(?=\\p{L})")
+    private val places = Regex("(?<=\\p{L}-)(?=\\p{L})|(?<=/)(?=[\\p{L}\\p{N}])")
 
-    fun apply(text: CharSequence): Boolean = hyphen.containsMatchIn(text)
+    fun apply(text: CharSequence): Boolean = places.containsMatchIn(text)
 
-    fun afterHyphens(text: AnnotatedString): AnnotatedString = buildAnnotatedString {
+    fun added(text: AnnotatedString): AnnotatedString = buildAnnotatedString {
         var start = 0
-        for (match in hyphen.findAll(text)) {
+        for (match in places.findAll(text)) {
             append(text.subSequence(start, match.range.first))
             withStyle(SpanStyle(letterSpacing = 0.sp)) { append(OPPORTUNITY) }
             start = match.range.first

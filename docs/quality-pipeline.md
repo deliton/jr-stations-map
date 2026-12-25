@@ -12,7 +12,7 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 | Swift format | `swift format lint --strict` (Swift 6.1) | any formatting difference from `apps/ios/.swift-format` | Linux (Docker) |
 | SwiftLint | SwiftLint 0.59.1, `--strict` | any rule in `apps/ios/.swiftlint.yml`, including `no_code_comments`, force unwraps, image accessibility labels, length limits | Linux (Docker) |
 | Complexity | lizard via `scripts/quality/complexity.py` | a Swift or Kotlin function over cyclomatic complexity 10, 40 lines or 5 parameters | Linux |
-| Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more | Linux |
+| Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more (Kotlin `import` lines do not count) | Linux |
 | Secrets | gitleaks 8.24.3 (checksum verified) | a secret in the PR's commits or in the working tree | Linux |
 | Build, unit tests, dead code | `xcodebuild`, `xccov`, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, unused code | macOS 15, Xcode 16.4 |
 | Base coverage from earlier runs, Base coverage, measured | `scripts/quality/evidence.py`, `scripts/quality/base_coverage.sh` | the base commit's coverage is neither known from an earlier run nor measurable | Linux, macOS only when no run has tested that code |
