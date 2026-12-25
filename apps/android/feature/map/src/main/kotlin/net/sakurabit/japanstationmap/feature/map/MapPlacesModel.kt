@@ -86,13 +86,7 @@ class MapPlacesModel(private var store: StationStore?) {
             return if (kept == null) others else listOf(kept) + others.filter { it.id != kept.id }
         }
 
-    private fun shown(layer: PinLayer): List<MapPlaceRecord> = if (layer in
-        layers
-    ) {
-        found[layer].orEmpty()
-    } else {
-        emptyList()
-    }
+    private fun shown(layer: PinLayer): List<MapPlaceRecord> = found[layer]?.takeIf { layer in layers }.orEmpty()
 
     private suspend fun fetch(area: StationArea?): Map<PinLayer, List<MapPlaceRecord>> {
         val store = store

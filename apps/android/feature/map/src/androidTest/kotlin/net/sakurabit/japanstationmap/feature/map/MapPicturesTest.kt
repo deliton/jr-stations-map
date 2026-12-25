@@ -47,58 +47,58 @@ class MapPicturesTest {
     @Test
     fun kyoto() {
         open("kyoto", fix = null)
-        wait(20_000)
+        pause(20_000)
         shoot("kyoto-1-open")
         val before = scene.sight
         swipe(PlanePoint(200.0, 420.0), PlanePoint(120.0, 330.0))
         shoot("kyoto-2-moving")
-        wait(4000)
+        pause(4000)
         note("kyoto drag after selection: $before -> ${scene.sight}")
         shoot("kyoto-3-dragged")
         val station = scene.marks.stations.first { near(it.place) && it.id != scene.marks.selected?.id }
         tap(checkNotNull(scene.project(station.place)))
         SystemClock.sleep(120)
         shoot("kyoto-4-growing")
-        wait(3000)
+        pause(3000)
         note("tapped ${station.title}, selected ${scene.picker.selection?.detail?.summary?.name}")
         shoot("kyoto-5-station")
         val selected = scene.sight
         swipe(PlanePoint(200.0, 330.0), PlanePoint(260.0, 400.0))
-        wait(2000)
+        pause(2000)
         note("first drag after a tap: $selected -> ${scene.sight}")
         scene.places.pins.firstOrNull { near(it.coordinate) }?.let { pin ->
             val tip = checkNotNull(scene.project(pin.coordinate))
             tap(PlanePoint(tip.x, tip.y - 20))
-            wait(2000)
+            pause(2000)
             note("tapped ${pin.name}, selected ${scene.places.selected?.name}")
             shoot("kyoto-6-place")
         }
         pinch(from = 60.0, to = 200.0)
         shoot("kyoto-7-zooming")
-        wait(6000)
+        pause(6000)
         shoot("kyoto-8-close")
         repeat(4) { pinch(from = 200.0, to = 50.0) }
-        wait(8000)
+        pause(8000)
         shoot("kyoto-9-far")
     }
 
     @Test
     fun tokyo() {
         open("tokyo", UserFix(Coordinate(35.6815, 139.7665), 20.0))
-        wait(20_000)
+        pause(20_000)
         shoot("tokyo-1-open")
         pinch(from = 200.0, to = 90.0)
-        wait(6000)
+        pause(6000)
         shoot("tokyo-2-wide")
         repeat(3) { pinch(from = 200.0, to = 50.0) }
-        wait(8000)
+        pause(8000)
         shoot("tokyo-3-japan")
     }
 
     @Test
     fun dark() {
         open("dark", UserFix(Coordinate(34.6937, 135.5023), 20.0), isDark = true)
-        wait(20_000)
+        pause(20_000)
         shoot("dark-1-osaka")
     }
 
@@ -125,7 +125,7 @@ class MapPicturesTest {
         return spot.x in 60.0..330.0 && spot.y in 260.0..480.0
     }
 
-    private fun wait(millis: Long) = SystemClock.sleep(millis)
+    private fun pause(millis: Long) = SystemClock.sleep(millis)
 
     private fun shoot(name: String) {
         val picture = phone.uiAutomation.takeScreenshot() ?: return note("no picture $name")

@@ -9,6 +9,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
@@ -18,6 +19,7 @@ import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.graphics.rememberGraphicsLayer
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.CompletableDeferred
 
 class StampSheet {
     var wanted by mutableStateOf(emptySet<Stamp>())
@@ -58,16 +60,20 @@ fun StampPress(sheet: StampSheet, modifier: Modifier = Modifier) {
 @Composable
 private fun Impression(stamp: Stamp, onPress: (Bitmap) -> Unit) {
     val layer = rememberGraphicsLayer()
+    val inked = remember(stamp) { CompletableDeferred<Unit>() }
     val press by rememberUpdatedState(onPress)
     Box(
         Modifier
             .requiredSize(stamp.size.width.dp, stamp.size.height.dp)
-            .drawWithContent { layer.record { this@drawWithContent.drawContent() } }
+            .drawWithContent {
+                layer.record { this@drawWithContent.drawContent() }
+                inked.complete(Unit)
+            }
     ) {
         stamp.Draw()
     }
     LaunchedEffect(stamp) {
-        withFrameNanos {}
+        inked.await()
         withFrameNanos {}
         val picture = layer.toImageBitmap().asAndroidBitmap()
         press(picture.copy(Bitmap.Config.ARGB_8888, false))
