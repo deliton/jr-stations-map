@@ -82,7 +82,7 @@ private fun rememberMapView(engine: MapEngine): MapView {
 
 private fun mapView(context: Context): MapView {
     MapLibre.getInstance(context)
-    val options = MapLibreMapOptions.createFromAttributes(context).textureMode(true)
+    val options = MapLibreMapOptions.createFromAttributes(context).textureMode(true).crossSourceCollisions(false)
     return MapView(context, options).apply { onCreate(null) }
 }
 

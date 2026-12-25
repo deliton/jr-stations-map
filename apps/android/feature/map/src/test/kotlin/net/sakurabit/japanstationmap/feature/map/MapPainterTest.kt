@@ -31,6 +31,7 @@ class MapPainterTest {
     private class NotedPaper : MapPaper {
         val drawn = mutableMapOf<String, FeatureCollection>()
         val looks = mutableMapOf<String, Map<String, Any?>>()
+        val rooms = mutableSetOf<String>()
 
         override fun draw(source: String, features: FeatureCollection) {
             drawn[source] = features
@@ -41,6 +42,10 @@ class MapPainterTest {
         }
 
         override fun stamp(name: String, picture: Bitmap) = Unit
+
+        override fun keepRoom(room: RoomSize) {
+            rooms += room.key
+        }
 
         fun features(source: String) = drawn.getValue(source).features().orEmpty()
     }
@@ -107,6 +112,20 @@ class MapPainterTest {
         assertEquals("#0072bc", second.getStringProperty("color"))
         assertEquals(true, second.getBooleanProperty("isHub"))
         assertEquals(TagStamp(20.0, TagSide.Left).key, paper.features("tags").single().getStringProperty("stamp"))
+    }
+
+    @Test
+    fun everyMarkKeepsNamesOutOfItsOwnRoom() {
+        val pin = MapFixtures.place("c", "shrine", MapFixtures.kyotoCentre)
+        painter.stations(marks.copy(places = listOf(pin), user = MapFixtures.kyotoCentre))
+        val rooms = paper.features("stations").filter { it.hasProperty("room") }
+        assertEquals(
+            listOf("room 48 44" to "center", "room 58 ${HubBox.HEIGHT.toInt()}" to "center") +
+                listOf("room 48 46" to "bottom", "room 24 20" to "center"),
+            rooms.map { it.getStringProperty("room") to it.getStringProperty("anchor") }
+        )
+        assertEquals(rooms.map { it.getStringProperty("room") }.toSet(), paper.rooms)
+        assertTrue(rooms.none { it.hasProperty("title") || it.hasProperty("isHub") })
     }
 
     @Test

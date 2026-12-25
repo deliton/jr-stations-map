@@ -68,6 +68,26 @@ class MapStyleTest {
     }
 
     @Test
+    fun aStationNameGivesWayToTheRoomOfEveryMark() {
+        val byName = layers().associateBy { it["id"].asString }
+        val name = byName.getValue("station-name")
+        val room = byName.getValue("room")
+        assertEquals("room", layers().last()["id"].asString)
+        assertEquals(name["source"], room["source"])
+        val layout = room["layout"].asJsonObject
+        assertTrue(layout["icon-allow-overlap"].asBoolean)
+        assertFalse(layout.has("icon-ignore-placement"))
+        assertFalse(name["layout"].asJsonObject.has("text-allow-overlap"))
+    }
+
+    @Test
+    fun aNameStartsUnderTheRoomOfItsOwnStation() {
+        val layout = layers().first { it["id"].asString == "station-name" }["layout"].asJsonObject
+        val start = layout["text-offset"].asJsonArray[1].asDouble * layout["text-size"].asDouble
+        assertTrue(start - layout["text-padding"].asDouble > RoomSize.station.height / 2.0)
+    }
+
+    @Test
     fun theLightAroundTheExpressLinesEndsFlat() {
         for (layer in layers().filter { it["id"].asString.startsWith("glow") }) {
             assertEquals("butt", layer["layout"].asJsonObject["line-cap"].asString)

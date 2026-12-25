@@ -51,8 +51,13 @@ object MapFeatures {
                 addProperty("order", index)
                 addProperty("isHub", station.id == marks.selected?.id)
             }
-        }
+        } + MarkRoom.of(marks).map(::room)
     )
+
+    private fun room(room: MarkRoom): Feature = feature(point(room.place)) {
+        addProperty("room", room.size.key)
+        addProperty("anchor", room.size.anchor)
+    }
 
     fun places(places: List<MapPlaceRecord>, selectedId: String?): FeatureCollection =
         collection(places.map { stamped(it.coordinate, PinStamp.of(it, selectedId)) })
