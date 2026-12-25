@@ -1,5 +1,9 @@
-> Task :core:location:compressDebugJavaRes
-> Task :core:location:bundleLibRuntimeToDirDebug
+> Task :feature:map:compileDebugLibraryResources FROM-CACHE
+> Task :feature:map:mergeDebugAndroidTestResources FROM-CACHE
+> Task :feature:map:extractDeepLinksDebug FROM-CACHE
+> Task :feature:map:processDebugManifest FROM-CACHE
+> Task :feature:map:mergeDebugAndroidTestManifest
+> Task :feature:map:processDebugAndroidTestManifest
 > Task :feature:map:mergeDebugJniLibFolders
 > Task :feature:map:mergeDebugNativeLibs NO-SOURCE
 > Task :feature:map:copyDebugJniLibsProjectOnly
@@ -12,29 +16,25 @@ Unable to strip the following libraries, packaging them as they are: libandroidx
 > Task :feature:map:processDebugAndroidTestResources
 > Task :feature:map:validateSigningDebugAndroidTest
 > Task :feature:map:writeDebugAndroidTestSigningConfigVersions
-> Task :core:design:compileDebugKotlin
-> Task :core:design:compileDebugJavaWithJavac NO-SOURCE
-> Task :core:design:compressDebugJavaRes
-> Task :core:design:bundleLibCompileToJarDebug
-> Task :core:design:bundleLibRuntimeToDirDebug
+> Task :feature:map:mergeExtDexDebugAndroidTest
 > Task :feature:map:compileDebugKotlin
 > Task :feature:map:compileDebugJavaWithJavac NO-SOURCE
-> Task :feature:map:compressDebugJavaRes
+> Task :feature:map:compressDebugJavaRes FROM-CACHE
 > Task :feature:map:bundleLibCompileToJarDebug
 > Task :feature:map:bundleLibRuntimeToDirDebug
 > Task :feature:map:compileDebugAndroidTestKotlin
 > Task :feature:map:compileDebugAndroidTestJavaWithJavac NO-SOURCE
-> Task :feature:map:compressDebugAndroidTestJavaRes
-> Task :feature:map:mergeLibDexDebugAndroidTest
+> Task :feature:map:compressDebugAndroidTestJavaRes FROM-CACHE
 > Task :feature:map:mergeDebugAndroidTestJavaResource
-> Task :feature:map:dexBuilderDebugAndroidTest
-> Task :feature:map:mergeProjectDexDebugAndroidTest
+> Task :feature:map:dexBuilderDebugAndroidTest FROM-CACHE
+> Task :feature:map:mergeProjectDexDebugAndroidTest FROM-CACHE
+> Task :feature:map:mergeLibDexDebugAndroidTest
 > Task :feature:map:packageDebugAndroidTest
 > Task :feature:map:createDebugAndroidTestApkListingFileRedirect
 > Task :feature:map:assembleDebugAndroidTest
 
 [Incubating] Problems report is available at: file:///home/runner/work/jr-stations-map/jr-stations-map/apps/android/build/reports/problems/problems-report.html
 
-BUILD SUCCESSFUL in 3m 48s
-118 actionable tasks: 106 executed, 12 from cache
+BUILD SUCCESSFUL in 41s
+118 actionable tasks: 55 executed, 63 from cache
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.4/userguide/configuration_cache_enabling.html
