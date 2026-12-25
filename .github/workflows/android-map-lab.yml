@@ -28,7 +28,7 @@ jobs:
         run: ./gradlew --console=plain :feature:map:assembleDebugAndroidTest > "$RUNNER_TEMP/build.txt" 2>&1
       - name: Phone
         run: |
-          mkdir -p lab
+          rm -rf lab; mkdir -p lab
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
           export ANDROID_AVD_HOME=$HOME/avd; mkdir -p "$ANDROID_AVD_HOME"
@@ -40,18 +40,27 @@ jobs:
           for i in $(seq 1 100); do [ "$($A shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
           $A devices -l | tee lab/devices.txt
           [ "$($A shell getprop sys.boot_completed | tr -d '\r')" = 1 ]
-          $A install -t "$(find apps/android/feature/map -name '*androidTest.apk')"
+          timeout 30 $A root; sleep 4; timeout 60 $A wait-for-device
+          timeout 90 $A install -t "$(find apps/android/feature/map -name '*androidTest.apk')"
           P=net.sakurabit.japanstationmap.feature.map.test
-          (sleep 200; for i in 1 2 3; do $A shell "kill -3 \$(pidof $P)"; sleep 3; done; $A shell top -b -n 1 -m 12 > lab/top.txt; $A logcat -d -s ActivityManager art zygote64 | tail -40 > lab/art.txt; $A root; sleep 3; $A shell 'cat $(ls -t /data/anr/* | head -1)' | head -400 > lab/threads.txt) &
-          timeout 420 $A shell am instrument -w $P/androidx.test.runner.AndroidJUnitRunner 2>&1 | tee lab/run.txt || true
-          $A pull /sdcard/Android/data/$P/files/pictures/. lab/ || true
-          $A logcat -d | grep -iE "Mbgl|maplibre|AndroidRuntime" | tail -300 > lab/log.txt || true
+          for T in dark kyoto tokyo; do
+            timeout 130 $A shell am instrument -w -e class net.sakurabit.japanstationmap.feature.map.MapPicturesTest#$T $P/androidx.test.runner.AndroidJUnitRunner >> lab/run.txt 2>&1 || {
+              echo "stuck $T" >> lab/run.txt
+              timeout 20 $A shell "debuggerd -j \$(pidof $P)" > lab/threads-$T.txt 2>&1 || true
+              timeout 10 $A shell top -b -n 1 -m 12 > lab/top-$T.txt || true
+              timeout 10 $A shell am force-stop $P || true
+            }
+          done
+          timeout 60 $A pull /sdcard/Android/data/$P/files/pictures/. lab/ || true
+          timeout 20 $A logcat -d > "$RUNNER_TEMP/log.txt" || true
+          grep -iE "Mbgl|maplibre|AndroidRuntime|ANR|Choreographer" "$RUNNER_TEMP/log.txt" | tail -300 > lab/log.txt || true
       - name: Keep
         if: always()
         run: |
           mkdir -p lab
           grep -E "^e: |^w: |FAILED|error|What went wrong" -A4 "$RUNNER_TEMP/build.txt" | head -200 > lab/build.txt || true
           tail -40 "$RUNNER_TEMP/build.txt" >> lab/build.txt
+          sudo apt-get install -y imagemagick > /dev/null; rm -f lab/*.jpg
           for picture in lab/*.png; do [ -f "$picture" ] && convert "$picture" -resize 50% -quality 80 "${picture%.png}.jpg" && rm "$picture"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
