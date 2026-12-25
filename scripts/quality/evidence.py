@@ -10,6 +10,8 @@ import zipfile
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
+from areas import commit_key
+
 TRUSTED_WORKFLOWS = (".github/workflows/quality.yml", ".github/workflows/nightly.yml")
 UNIT_JOB = "Build, unit tests, dead code"
 POLL_SECONDS = 180
@@ -29,15 +31,19 @@ def gh_api(path: str, run=subprocess.run, sleep=time.sleep) -> bytes:
 
 
 class Repository:
-    def __init__(self, name: str, api=gh_api):
+    def __init__(self, name: str, api=gh_api, key=commit_key):
         self.name = name
         self.api = api
+        self.key = key
 
     def read(self, path: str) -> dict:
         return json.loads(self.api(f"repos/{self.name}/{path}"))
 
     def tree(self, commit: str) -> str:
-        return self.read(f"git/commits/{commit}")["tree"]["sha"]
+        try:
+            return self.key(commit)
+        except subprocess.CalledProcessError as error:
+            raise ConnectionError(f"git could not read {commit}: {error.stderr}") from error
 
     def trusted(self, artifact: dict) -> bool:
         run = artifact.get("workflow_run") or {}

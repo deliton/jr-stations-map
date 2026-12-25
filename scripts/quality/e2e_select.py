@@ -4,6 +4,7 @@ import re
 import subprocess
 import sys
 from dataclasses import dataclass, field
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -11,6 +12,7 @@ DEFAULT_MAP = ROOT / "quality" / "e2e-map.json"
 MOVED_AWAY = "R"
 
 
+@cache
 def glob_to_regex(pattern: str) -> re.Pattern:
     out = []
     i = 0

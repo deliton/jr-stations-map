@@ -57,11 +57,11 @@ The database is not edited by hand. `scripts/data` builds it from `data/`, as [d
 
 ## Quality checks
 
-Every pull request runs the checks of both apps, and a single "Quality gate" check summarises them.
+Every pull request runs the checks of what it can affect, and a single "Quality gate" check summarises them. Everything runs every night.
 
-- **iPhone app:** formatting, linting, complexity, duplication, the build with warnings as errors, unit and snapshot tests with a coverage gate, dead code detection, and the UI tests that cover the files it changes. The full UI suite runs on every push to `main` and every night on three simulators.
+- **iPhone app:** formatting, linting, complexity, duplication, the build with warnings as errors, unit and snapshot tests with a coverage gate, dead code detection, and the UI tests that cover the files it changes. The full UI suite runs on every push to `main` that touches the app, and every night on three simulators.
 - **Android app:** formatting, linting, complexity, duplication, the build with warnings as errors, and unit and screenshot tests with a coverage gate.
-- **Everything:** secret scanning, the tests of the scripts, and a check that the database matches `data/`.
+- **Shared parts:** secret scanning, the tests of the scripts, and a check that the database matches `data/`.
 
 How it all works, with diagrams, is in [docs/quality-pipeline.md](docs/quality-pipeline.md). Contributors, including coding agents, follow [AGENTS.md](AGENTS.md).
 
