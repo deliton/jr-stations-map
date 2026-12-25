@@ -42,9 +42,9 @@ class MapStyleTest {
         val fonts = layers().mapNotNull { it["layout"]?.asJsonObject?.get("text-font")?.asJsonArray }
         assertFalse(fonts.isEmpty())
         for (font in fonts.map { it.single().asString }.toSet()) {
-            for (range in listOf("0-255", "256-511", "8192-8447", "12288-12543", "65280-65535")) {
-                assertTrue("$font $range", File(assets, "map/fonts/$font/$range.pbf").length() > 1000)
-            }
+            val letters = File(assets, "map/fonts/$font").listFiles().orEmpty().flatMap { GlyphFile.letters(it) }
+            val wanted = "Kyōto Station's 50 – がぎぐゃっゟ さいたま ヴァッセ ヶ ー ・ （）"
+            assertEquals(font, emptyList<Char>(), wanted.filterNot { it.code in letters }.toList())
         }
     }
 

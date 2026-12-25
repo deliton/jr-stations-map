@@ -15,6 +15,13 @@ The [PolyForm Strict License](LICENSE) covers the app's own code and design. It 
 
 [data/README.md](data/README.md) and [data/text/README.md](data/text/README.md) list every file with its source, license and the credit it needs.
 
+The Android app also downloads the map it draws while it runs. None of it is in this repository:
+
+| What | Source | License |
+| --- | --- | --- |
+| Map tiles | [OpenFreeMap](https://openfreemap.org/), made from © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| The layout of the tiles | © [OpenMapTiles](https://openmaptiles.org/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the schema, with a visible credit |
+
 ## The bundled database
 
 `database/jr-stations.sqlite`, and the copies published under Releases, are built from the files above. No part of the database is under the PolyForm Strict License. Each table keeps the license of the data in it:
@@ -35,6 +42,7 @@ Anyone may reuse this data under those licenses. The scripts that build it, in `
 | --- | --- |
 | Inter | [SIL Open Font License 1.1](apps/ios/JRStationsMap/Resources/Fonts/Inter-OFL.txt) |
 | Noto Sans JP, cut to the characters the app shows, and the complete files in `fonts/` it is cut from | [SIL Open Font License 1.1](apps/ios/JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
+| Letters for the Android map in `apps/android/feature/map/src/main/assets/map/fonts`, drawn from Inter and Noto Sans JP | SIL Open Font License 1.1, the two files above |
 | Space Grotesk | [SIL Open Font License 1.1](apps/ios/JRStationsMap/Resources/Fonts/SpaceGrotesk-OFL.txt) |
 
 ## Android libraries

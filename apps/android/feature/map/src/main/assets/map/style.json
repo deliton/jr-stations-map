@@ -94,7 +94,7 @@
       "layout": { "symbol-placement": "line", "symbol-spacing": 320, "text-field": "@name", "text-font": ["InterMedium"],
         "text-size": ["interpolate", ["linear"], ["zoom"], 13, 9, 17, 11], "text-max-angle": 30, "text-padding": 12 },
       "paint": { "text-color": "@roadName", "text-halo-color": "@land", "text-halo-width": 1 } },
-    { "id": "water-name", "type": "symbol", "source": "base", "source-layer": "water_name",
+    { "id": "water-name", "type": "symbol", "source": "base", "source-layer": "water_name", "maxzoom": 14,
       "filter": ["==", ["geometry-type"], "Point"],
       "layout": { "text-field": "@name", "text-font": ["InterMedium"], "text-max-width": 6,
         "text-size": ["match", ["get", "class"], "ocean", 14, "sea", 13, 11] },
