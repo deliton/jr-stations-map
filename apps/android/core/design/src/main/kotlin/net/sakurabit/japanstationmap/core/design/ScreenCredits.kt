@@ -11,6 +11,7 @@ data class CreditLine(val id: String, val kind: Kind, val name: CreditLink, val 
         Photo("photo"),
         Text("text"),
         OpenStreetMap("openStreetMap"),
+        BaseMap("baseMap"),
         LineShapes("lineShapes")
     }
 
@@ -23,12 +24,20 @@ data class CreditLine(val id: String, val kind: Kind, val name: CreditLink, val 
                 license = CreditLink("ODbL", ScreenCredits.OPEN_DATABASE_LICENSE)
             )
 
+        val baseMap =
+            CreditLine(
+                id = "baseMap",
+                kind = Kind.BaseMap,
+                name = CreditLink("OpenFreeMap © OpenMapTiles", ScreenCredits.OPEN_MAP_TILES_PAGE),
+                license = CreditLink(unbroken("CC BY 4.0"), ScreenCredits.ATTRIBUTION_LICENSE)
+            )
+
         val lineShapes =
             CreditLine(
                 id = "lineShapes",
                 kind = Kind.LineShapes,
                 name = CreditLink("国土数値情報（鉄道データ）"),
-                license = CreditLink(unbroken("CC BY 4.0"), ScreenCredits.LINE_SHAPES_LICENSE)
+                license = CreditLink(unbroken("CC BY 4.0"), ScreenCredits.ATTRIBUTION_LICENSE)
             )
 
         fun of(photo: Photo): CreditLine = CreditLine(
@@ -53,9 +62,10 @@ data class ScreenCredits(
     val photos: List<Photo>,
     val sources: List<TextSource>,
     val openStreetMap: Boolean,
-    val lineShapes: Boolean
+    val lineShapes: Boolean,
+    val baseMap: Boolean = false
 ) {
-    val isEmpty: Boolean get() = photos.isEmpty() && sources.isEmpty() && !openStreetMap && !lineShapes
+    val isEmpty: Boolean get() = lines.isEmpty()
 
     val lines: List<CreditLine>
         get() =
@@ -63,14 +73,18 @@ data class ScreenCredits(
                 sources.map { CreditLine.of(it) } +
                 listOfNotNull(
                     CreditLine.openStreetMap.takeIf { openStreetMap },
+                    CreditLine.baseMap.takeIf { baseMap },
                     CreditLine.lineShapes.takeIf { lineShapes }
                 )
 
+    fun withBaseMap(): ScreenCredits = copy(openStreetMap = true, baseMap = true)
+
     companion object {
+        const val OPEN_MAP_TILES_PAGE = "https://openmaptiles.org/"
         const val OPEN_STREET_MAP_PREFIX = "osm:"
         const val OPEN_STREET_MAP_COPYRIGHT = "https://www.openstreetmap.org/copyright"
         const val OPEN_DATABASE_LICENSE = "https://opendatacommons.org/licenses/odbl/1-0/"
-        const val LINE_SHAPES_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+        const val ATTRIBUTION_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 
         fun of(
             photos: List<Photo> = emptyList(),

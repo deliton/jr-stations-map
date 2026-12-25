@@ -78,6 +78,30 @@ class TextStyleTest {
         assertEquals(AnnotatedString("Kyoto"), LineBreaks.afterHyphens(AnnotatedString("Kyoto")))
     }
 
+    private fun lines(text: String): List<String> {
+        val start = LastLine.start(text.replace("|", ""), text.indexOf('|'))
+        return listOf(text.replace("|", "").take(start), text.replace("|", "").drop(start))
+    }
+
+    @Test
+    fun aSecondLineNeverHoldsOneWordAlone() {
+        assertEquals(listOf("Search ", "JR stations"), lines("Search JR |stations"))
+        assertEquals(listOf("adapted from ", "these sources."), lines("adapted from these |sources."))
+        assertEquals(listOf("Shimogyō-\u200B", "ku, Kyoto."), lines("Shimogyō-\u200Bku, |Kyoto."))
+        assertEquals(
+            listOf("Temples, food, ", "within walking distance"),
+            lines("Temples, food, |within walking distance")
+        )
+        assertEquals(listOf("Railway ", "Museum"), lines("Railway |Museum"))
+    }
+
+    @Test
+    fun aSecondJapaneseLineHoldsAtLeastFourCharacters() {
+        assertEquals(listOf("地下鉄にも乗り換えで", "きます。"), lines("地下鉄にも乗り換えでき|ます。"))
+        assertEquals(listOf("京都タワーも完", "成する。"), lines("京都タワーも完成|する。"))
+        assertEquals(listOf("南西へ徒歩約", "15分。"), lines("南西へ徒歩約|15分。"))
+    }
+
     @Test
     fun onlyLatinWordsAreKeptWhole() {
         assertTrue(WholeWordSize.splitsWord("Yamashina", 8))

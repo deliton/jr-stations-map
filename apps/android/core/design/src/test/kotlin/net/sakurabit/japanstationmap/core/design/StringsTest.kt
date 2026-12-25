@@ -18,7 +18,8 @@ class StringsTest {
     private val catalog = IosFiles.strings()
     private val english = context(Locale.US)
     private val japanese = context(Locale.JAPAN)
-    private val androidOnly = setOf("design_language", "design_expanded", "design_collapsed")
+    private val androidOnly =
+        setOf("design_language", "design_expanded", "design_collapsed", "design_credit_base_map")
 
     private fun context(locale: Locale): Context {
         val app = ApplicationProvider.getApplicationContext<Context>()
@@ -34,7 +35,7 @@ class StringsTest {
     }
 
     private fun values(node: JSONObject): List<String> = node.keys().asSequence().toList().flatMap { key ->
-        val child = node.opt(key)
+        val child = node.get(key)
         if (key == "value") listOf(plain(child.toString())) else (child as? JSONObject)?.let(::values).orEmpty()
     }
 
