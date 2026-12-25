@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        what: [stall, suite, suite2]
+        what: [stall]
     runs-on: macos-15
     timeout-minutes: 75
     env:

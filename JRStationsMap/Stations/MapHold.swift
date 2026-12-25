@@ -10,6 +10,7 @@ final class MapHold {
         DragProbe.log("LETGO")
         for map in Self.maps(in: window) {
             Self.release(map)
+            MapCatchUp.watch(map)
             guard DragProbe.variant == "touch" else { continue }
             guard !(map.gestureRecognizers ?? []).contains(where: { $0 is TouchWatch }) else { continue }
             map.addGestureRecognizer(TouchWatch { [weak map] in if let map { Self.release(map) } })
