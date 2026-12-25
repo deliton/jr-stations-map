@@ -8,8 +8,6 @@ on:
         type: string
         default: ""
   workflow_dispatch:
-  push:
-    branches: [feature/android-station-r7hcn6]
 
 permissions:
   contents: read
