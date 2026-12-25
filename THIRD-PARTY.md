@@ -36,6 +36,25 @@ The Android app also downloads the map it draws while it runs. None of it is in 
 
 Anyone may reuse this data under those licenses. The scripts that build it, in `scripts/`, are part of the app's own code.
 
+## Screenshots
+
+The pictures in `docs/screenshots/iphone` show the app with other people's work in it. The photos come from Wikimedia Commons, and the app crops them to fit:
+
+| File | Photo | Author | License |
+| --- | --- | --- | --- |
+| `station.webp` | [Nara Station](https://commons.wikimedia.org/wiki/File:Nara_Station,_ekisha.jpg) | Saigen Jiro | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `explore.webp` | [Nonomiya Shrine](https://commons.wikimedia.org/wiki/File:Nonomiya-jinja_haiden.jpeg) | nnh | Public domain |
+| `explore.webp` | [Togetsu Bridge](https://commons.wikimedia.org/wiki/File:Japan_Kyoto_Togetsukyo.jpg) | 山中紘治 | [CC BY 2.1 JP](https://creativecommons.org/licenses/by/2.1/jp/) |
+| `explore.webp` | [Tenryū-ji](https://commons.wikimedia.org/wiki/File:Tenryuji_Kyoto.jpg) | osakaosaka | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `explore.webp` | [Seiryō-ji](https://commons.wikimedia.org/wiki/File:Seiry%C5%8Dji_No,1.JPG) | Mti | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| `place.webp` | [Ujigami Shrine, large photo](https://commons.wikimedia.org/wiki/File:Ujigami-jinja,_honden.jpg) | Saigen Jiro | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `place.webp` | [Ujigami Shrine, second](https://commons.wikimedia.org/wiki/File:Uji_kami_Jinja_%28Uji,_Kyoto%29_Shrine_hdsr_S5_10.jpg) | Hyppolyte de Saint-Rambert | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `place.webp` | [Ujigami Shrine, third](https://commons.wikimedia.org/wiki/File:Ujigami-jinja,_keidaisha-4.jpg) | Saigen Jiro | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `place.webp` | [Ujigami Shrine, fourth](https://commons.wikimedia.org/wiki/File:Ujigami_jinja14s3s4350.jpg) | 663highland | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) |
+| `place.webp` | [Ujigami Shrine, fifth](https://commons.wikimedia.org/wiki/File:Uji_kami_Jinja_%28Uji,_Kyoto%29_Shrine_hdsr_S5_07.jpg) | Hyppolyte de Saint-Rambert | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+The texts about Nara Station, Kyōto Station and Ujigami Shrine are summarized and translated from the Japanese Wikipedia articles [奈良駅](https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E9%A7%85), [京都駅](https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E9%A7%85), [下京区](https://ja.wikipedia.org/wiki/%E4%B8%8B%E4%BA%AC%E5%8C%BA) and [宇治上神社](https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E4%B8%8A%E7%A5%9E%E7%A4%BE), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja). The maps are Apple Maps, with lines, stations and places from the data listed above.
+
 ## Fonts
 
 | Files in `apps/ios/JRStationsMap/Resources/Fonts` and `fonts` | License |
