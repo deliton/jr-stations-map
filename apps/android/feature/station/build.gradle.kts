@@ -8,7 +8,7 @@ android {
 }
 
 dependencies {
-    implementation(project(":core:design"))
-    implementation(libs.androidx.lifecycle.runtime.compose)
-    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    api(project(":core:design"))
+    implementation(libs.androidx.core.ktx)
+    testImplementation(testFixtures(project(":core:data")))
 }
