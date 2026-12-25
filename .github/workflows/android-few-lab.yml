@@ -49,7 +49,7 @@ jobs:
           path = "apps/android/scripts/phone.sh"
           text = open(path).read()
           start, end = text.index('walk notClass'), text.index('"$adb" logcat')
-          walks = ['walk class "$app.TapLabTest" walk-tap', 'walk class "$app.LocationFlowTest#aStationBesideTheLargePinTakesItsOwnTap" walk-one']
+          walks = [f'walk class "$app.LocationFlowTest" walk-location-{index}' for index in range(4)]
           open(path, "w").write(text[:start] + "\n".join(walks) + "\n" + text[end:])
           P
           apps/android/scripts/phone.sh

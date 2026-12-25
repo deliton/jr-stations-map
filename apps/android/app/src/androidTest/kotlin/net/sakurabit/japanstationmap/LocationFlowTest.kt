@@ -26,8 +26,19 @@ class LocationFlowTest {
         named(station)
     }
 
-    private fun named(station: String) = phone.until("$station in the sheet", seconds = 30) {
-        phone.tagged("map.sheet.name").isNotEmpty() && phone.words("map.sheet.name") == station
+    private fun sheet(): String? = if (phone.tagged("map.sheet.name").isEmpty()) null else phone.words("map.sheet.name")
+
+    private fun named(station: String) {
+        val end = System.currentTimeMillis() + 30_000
+        while (sheet() != station) {
+            check(System.currentTimeMillis() < end) {
+                "${sheet()} in the sheet, not $station, with ${phone.tagged(
+                    "map.station."
+                )} and ${phone.words("map.status")}"
+            }
+            Thread.sleep(100)
+            phone.compose.waitForIdle()
+        }
     }
 
     private fun drag(dp: Int): Offset {
@@ -70,14 +81,13 @@ class LocationFlowTest {
     @Test
     fun aStationBesideTheLargePinTakesItsOwnTap() {
         open(tokyo, "Yūrakuchō Station")
-        phone.rest { phone.frame(YURAKUCHO) }
         for ((across, down) in listOf(0.5f to 0.5f, 0.1f to 0.9f, 0.9f to 0.9f)) {
-            val near = phone.frame(YURAKUCHO)
-            val apart = (near.center - phone.frame(SHIMBASHI).center).getDistance() / phone.density
-            assertTrue("the stations are $apart dp apart", apart < 90)
-            phone.finger.tap(phone.frame(SHIMBASHI).center)
+            phone.finger.tap(phone.rest { phone.frame(SHIMBASHI) }.center)
             named("Shimbashi Station")
             assertTrue(phone.isSelected(SHIMBASHI))
+            val near = phone.rest { phone.frame(YURAKUCHO) }
+            val apart = (near.center - phone.frame(SHIMBASHI).center).getDistance() / phone.density
+            assertTrue("the stations are $apart dp apart", apart < 90)
             phone.finger.tap(near.topLeft + Offset(near.width * across, near.height * down))
             named("Yūrakuchō Station")
             assertTrue(phone.isSelected(YURAKUCHO))
