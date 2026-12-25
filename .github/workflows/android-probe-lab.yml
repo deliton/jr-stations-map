@@ -45,13 +45,13 @@ jobs:
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          JR_WALK=ExploreFlowTest#theMapNamesTheStationAndItsPlaces scripts/android-phone.sh
+          JR_WALK=GroundLabTest scripts/android-phone.sh
       - name: Pictures
         if: "!cancelled()"
         run: |
           tail -20 build/android/phone/emulator.txt
           grep -E "FATAL|ANR in|E AndroidRuntime" build/android/phone/logcat.txt | tail -80 || true
-          grep -iE "GroundLab|mbgl|maplibre|snapshot|TestRunner: (started|finished)" build/android/phone/logcat.txt | grep -vE "ServiceManager|TaskSnapshot" | cut -c1-260 | tail -400 || true
+          grep -iE "GroundLab|mbgl|maplibre|snapshot|TestRunner: (started|finished)" build/android/phone/logcat.txt | grep -vE "ServiceManager|TaskSnapshot" | cut -c1-600 | tail -400 || true
           pip install -q pillow
           python3 - <<'P'
           import base64, glob, io, os

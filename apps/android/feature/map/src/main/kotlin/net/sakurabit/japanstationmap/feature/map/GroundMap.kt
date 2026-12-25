@@ -77,7 +77,9 @@ fun GroundPicture(shot: GroundShot, modifier: Modifier = Modifier, shoot: suspen
         if (shot.isEmpty) return@LaunchedEffect
         val next = camera(shot) ?: return@LaunchedEffect
         picture = next
+        android.util.Log.i("GroundLab", "fading ${shown.value}")
         shown.animateTo(1f, Motion.fade())
+        android.util.Log.i("GroundLab", "shown ${shown.value}")
     }
     picture?.let {
         Image(
@@ -125,7 +127,8 @@ object GroundCamera {
                 camera.cancel()
             }
             camera.start({
-                android.util.Log.i("GroundLab", "ready $options ${it.bitmap.width}x${it.bitmap.height}")
+                android.util.Log.i("GroundLab", "ready $options ${it.bitmap.width}x${it.bitmap.height} " +
+                    (0 until 20).map { step -> "%08x".format(it.bitmap.getPixel(step * it.bitmap.width / 20, step * it.bitmap.height / 20)) })
                 waiting.resume(it.bitmap.asImageBitmap())
             }, {
                 android.util.Log.i("GroundLab", "failed $options $it")
