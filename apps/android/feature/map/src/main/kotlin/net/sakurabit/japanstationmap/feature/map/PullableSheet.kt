@@ -59,7 +59,6 @@ fun PullableSheet(
 ) {
     SideEffect { pull.full = room.full.value.toDouble() }
     DisposableEffect(pull, room.isCovered) {
-        if (room.isCovered) pull.reset()
         onDispose(pull::reset)
     }
     val hand = rememberSheetHand(pull, actions)
