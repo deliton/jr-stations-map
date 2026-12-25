@@ -58,7 +58,7 @@ import org.robolectric.shadows.ShadowAlertDialog
 @Config(
     sdk = [36],
     qualifiers = "en-rUS-w393dp-h852dp-xxhdpi",
-    shadows = [PaperMap::class],
+    shadows = [PaperMap::class, PaperGlide::class],
     instrumentedPackages = ["org.maplibre.android"]
 )
 class HomeScreenTest {
@@ -141,7 +141,7 @@ class HomeScreenTest {
         rule.onNodeWithTag("map.compass").performClick()
         rule.waitForIdle()
         assertEquals(0.0, PaperMap.camera.bearing, 0.0)
-        assertEquals(listOf(MapCamera.GLIDE_MILLIS.toLong()), PaperMap.glides)
+        assertEquals(listOf(MapCamera.GLIDE_MILLIS), PaperMap.glides)
     }
 
     @Test

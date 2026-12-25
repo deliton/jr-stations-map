@@ -58,9 +58,7 @@ fun PullableSheet(
     content: @Composable () -> Unit
 ) {
     SideEffect { pull.full = room.full.value.toDouble() }
-    DisposableEffect(pull, room.isCovered) {
-        onDispose(pull::reset)
-    }
+    DisposableEffect(pull, room.isCovered) { onDispose(pull::reset) }
     val hand = rememberSheetHand(pull, actions)
     val slide = rememberDraggableState { hand.move(it) }
     Layout(
@@ -68,11 +66,7 @@ fun PullableSheet(
             SheetGround(pull)
             HeightLimit(
                 limit = pull.ceiling.coerceAtMost(TALLEST_SHEET).dp,
-                modifier =
-                    Modifier.graphicsLayer {
-                        alpha = (1 - pull.reveal).toFloat()
-                        compositingStrategy = CompositingStrategy.ModulateAlpha
-                    },
+                modifier = Modifier.fading(pull),
                 extra = { pull.drop.dp.value * hand.density }
             ) {
                 Box(Modifier.animateContentSize(Motion.respecting(reduceMotion(), Motion.snappy()))) { content() }
@@ -90,6 +84,11 @@ fun PullableSheet(
                 ),
         measurePolicy = remember(pull, room.under) { SheetPolicy(pull, room.under) }
     )
+}
+
+private fun Modifier.fading(pull: SheetPull): Modifier = graphicsLayer {
+    alpha = (1 - pull.reveal).toFloat()
+    compositingStrategy = CompositingStrategy.ModulateAlpha
 }
 
 private class SheetPolicy(private val pull: SheetPull, private val under: Dp) : MeasurePolicy {

@@ -36,6 +36,8 @@ class PlatformLocationSourceTest {
 
     private fun allow() = shadowOf(app).grantPermissions(Manifest.permission.ACCESS_FINE_LOCATION)
 
+    private fun requests() = shadowOf(manager).getLegacyLocationRequests(LocationManager.GPS_PROVIDER)
+
     private fun turnOn(provider: String = LocationManager.GPS_PROVIDER) = shadowOf(manager).apply {
         setLocationEnabled(true)
         setProviderEnabled(provider, true)
@@ -68,7 +70,7 @@ class PlatformLocationSourceTest {
     fun withoutPermissionNothingStarts() {
         turnOn()
         source.start()
-        assertTrue(shadowOf(manager).getLocationUpdateListeners().isEmpty())
+        assertTrue(requests().isEmpty())
     }
 
     @Test
@@ -77,23 +79,23 @@ class PlatformLocationSourceTest {
         turnOn()
         source.start()
         source.start()
-        assertEquals(1, shadowOf(manager).getLocationUpdateListeners().size)
+        assertEquals(1, requests().size)
         shadowOf(manager).simulateLocation(location(34.9858))
         shadowOf(Looper.getMainLooper()).idle()
         assertEquals(LocationEvent.Fix(UserFix(Coordinate(34.9858, 135.7588), 12.0)), events.last())
         source.stop()
-        assertTrue(shadowOf(manager).getLocationUpdateListeners().isEmpty())
+        assertTrue(requests().isEmpty())
     }
 
     @Test
     fun theLastKnownPositionComesFirstUnlessItIsOld() {
         allow()
         turnOn()
-        shadowOf(manager).setLastKnownLocation(LocationManager.GPS_PROVIDER, location(34.9858, secondsAgo = 3600))
+        shadowOf(manager).simulateLocation(location(34.9858, secondsAgo = 3600))
         source.start()
         assertEquals(emptyList<LocationEvent>(), events)
         source.stop()
-        shadowOf(manager).setLastKnownLocation(LocationManager.GPS_PROVIDER, location(34.9858))
+        shadowOf(manager).simulateLocation(location(34.9858))
         source.start()
         assertEquals(1, events.size)
     }
