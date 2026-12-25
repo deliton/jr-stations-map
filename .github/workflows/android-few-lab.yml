@@ -1,0 +1,72 @@
+name: Android few lab
+
+on:
+  push:
+    branches: [feature/android-places-o6ogqe]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-few-lab
+  cancel-in-progress: true
+
+jobs:
+  few:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/cache/restore@v6
+        with:
+          path: |
+            ~/.gradle/caches/modules-2
+            ~/.gradle/wrapper
+            ~/.m2/repository/org/robolectric
+          key: lab-${{ github.job }}-${{ github.run_id }}
+          restore-keys: |
+            lab-phone-
+            lab-
+      - name: Mirror
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/mirror.gradle <<'G'
+          def mirror = "https://maven-central.storage-download.googleapis.com/maven2/"
+          beforeSettings { settings ->
+            settings.pluginManagement.repositories { maven { url = mirror }; gradlePluginPortal(); google() }
+            settings.dependencyResolutionManagement.repositories { maven { url = mirror } }
+          }
+          G
+      - name: Phone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          python3 - <<'P'
+          path = "apps/android/scripts/phone.sh"
+          text = open(path).read()
+          start, end = text.index('walk notClass'), text.index('"$adb" logcat')
+          walks = ['walk class "$app.TapLabTest" walk-tap', 'walk class "$app.LocationFlowTest#aStationBesideTheLargePinTakesItsOwnTap" walk-one']
+          open(path, "w").write(text[:start] + "\n".join(walks) + "\n" + text[end:])
+          P
+          apps/android/scripts/phone.sh
+      - name: Pictures
+        if: "!cancelled()"
+        run: |
+          grep TAPLAB build/android/phone/logcat.txt || true
+          grep -E "FATAL|ANR in|E AndroidRuntime" build/android/phone/logcat.txt | tail -80 || true
+          grep -iE "GroundLab|mbgl|maplibre|snapshot|TestRunner: (started|finished)" build/android/phone/logcat.txt | grep -vE "ServiceManager|TaskSnapshot" | cut -c1-260 | tail -400 || true
+          pip install -q pillow
+          python3 - <<'P'
+          import base64, glob, io, os
+          from PIL import Image
+          for path in sorted(glob.glob("build/android/phone/pictures/*.png")):
+              image = Image.open(path).convert("RGB")
+              image = image.resize((432, image.height * 432 // image.width), Image.LANCZOS)
+              out = io.BytesIO()
+              image.save(out, "JPEG", quality=78)
+              print("JPG", os.path.basename(path)[:-4], base64.b64encode(out.getvalue()).decode())
+          P
