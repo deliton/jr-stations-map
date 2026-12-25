@@ -1,0 +1,77 @@
+name: Android app lab
+
+on:
+  push:
+    branches: [feature/android-places-o6ogqe]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-app-lab
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+      - run: pip install -r scripts/quality/requirements.txt
+      - run: python3 scripts/quality/kotlin_comments.py
+        if: always()
+      - run: python3 scripts/quality/complexity.py
+        if: always()
+      - run: python3 scripts/quality/e2e_select.py validate
+        if: always()
+      - name: Format
+        if: always()
+        working-directory: apps/android
+        run: |
+          ./gradlew --console=plain -q spotlessApply || true
+          git diff | head -400
+      - name: Tests
+        if: always()
+        working-directory: apps/android
+        run: ./gradlew --console=plain --continue lintDebug testDebugUnitTest
+      - name: Lint findings
+        if: always()
+        working-directory: apps/android
+        run: cat $(find . -name 'lint-results-debug.txt') || true
+  phone:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+      - name: Build
+        working-directory: apps/android
+        run: ./gradlew --console=plain :app:assembleDebug :app:assembleDebugAndroidTest
+      - name: Phone
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          S=$ANDROID_HOME/cmdline-tools/latest/bin
+          $S/sdkmanager --install emulator platform-tools "system-images;android-35;default;x86_64" < /dev/null | tail -3
+          echo no | $S/avdmanager create avd -n lab -k "system-images;android-35;default;x86_64" -d pixel_6
+          $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect &
+          A=$ANDROID_HOME/platform-tools/adb
+          timeout 400 $A wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          bash .github/app-lab.sh
+      - name: Pictures
+        if: always()
+        run: |
+          for p in lab/*.png; do
+            [ -f "$p" ] || continue
+            convert "$p" -resize 36% -quality 70 "${p%.png}.jpg"
+            echo "JPG $(basename "${p%.png}") $(base64 -w0 "${p%.png}.jpg")"
+          done

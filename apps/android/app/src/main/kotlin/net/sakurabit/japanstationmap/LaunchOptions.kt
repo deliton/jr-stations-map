@@ -12,9 +12,11 @@ import net.sakurabit.japanstationmap.core.design.Motion
 data class LaunchOptions(
     val splashHold: Duration = Motion.SPLASH_HOLD_MILLIS.milliseconds,
     val drawsPhotos: Boolean = false,
+    val showsPlaybook: Boolean = false,
     val route: Route? = null
 ) {
     companion object {
+        const val PLAYBOOK = "playbook"
         const val ROUTE = "route"
         const val SKIP_SPLASH = "skipSplash"
         const val SPLASH_SECONDS = "splashSeconds"
@@ -31,6 +33,7 @@ data class LaunchOptions(
             return LaunchOptions(
                 splashHold = splashHold(extras) ?: usual.splashHold,
                 drawsPhotos = extras.getBoolean(DRAWN_PHOTOS),
+                showsPlaybook = extras.getBoolean(PLAYBOOK),
                 route = extras.getString(ROUTE)?.let(Route::of)
             )
         }

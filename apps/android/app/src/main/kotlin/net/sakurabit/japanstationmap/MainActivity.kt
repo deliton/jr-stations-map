@@ -10,6 +10,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
+import net.sakurabit.japanstationmap.core.design.ComponentCatalog
 import net.sakurabit.japanstationmap.core.location.LocationPermission
 
 class MainActivity : ComponentActivity() {
@@ -19,12 +20,17 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val options = LaunchOptions.of(this, intent)
         val clear = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT)
         enableEdgeToEdge(statusBarStyle = clear, navigationBarStyle = clear)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) window.isNavigationBarContrastEnforced = false
         setContent {
-            LocationPermission(app.locationSource)
-            RootScreen(app.model)
+            if (options.showsPlaybook) {
+                ComponentCatalog()
+            } else {
+                LocationPermission(app.locationSource)
+                RootScreen(app.model)
+            }
         }
     }
 }
