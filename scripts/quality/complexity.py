@@ -6,31 +6,35 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def command(config: dict) -> list[str]:
+def command(config: dict, language: str) -> list[str]:
     limits = config["complexity"]
     return [
         "lizard",
         "--languages",
-        "swift",
+        language,
         "--CCN",
         str(limits["maxCyclomaticComplexity"]),
         "--length",
         str(limits["maxFunctionLines"]),
         "--arguments",
         str(limits["maxParameters"]),
+        "--exclude",
+        "*/build/*",
         "--warnings_only",
-        *config["swiftSourceDirs"],
+        *config[f"{language}SourceDirs"],
     ]
 
 
-def main() -> int:
+def main(run=subprocess.run) -> int:
     config = json.loads((ROOT / "quality" / "config.json").read_text(encoding="utf-8"))
-    cmd = command(config)
-    print("$ " + " ".join(cmd))
-    result = subprocess.run(cmd, cwd=ROOT)
-    if result.returncode == 0:
+    codes = []
+    for language in ("swift", "kotlin"):
+        cmd = command(config, language)
+        print("$ " + " ".join(cmd), flush=True)
+        codes.append(run(cmd, cwd=ROOT).returncode)
+    if not any(codes):
         print("complexity within limits")
-    return result.returncode
+    return max(codes)
 
 
 if __name__ == "__main__":

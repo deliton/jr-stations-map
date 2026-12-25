@@ -38,7 +38,9 @@ check() {
     fi
 }
 
-swift_dirs=(JRStationsMap JRStationsMapTests JRStationsMapUITests)
+in_ios_app() {
+    (cd apps/ios && "$@")
+}
 
 scripts_check() {
     ruff check scripts &&
@@ -58,8 +60,9 @@ coverage_check() {
         python3 scripts/quality/coverage_gate.py extract --xcresult build/unit.xcresult --out build/coverage.json &&
         scripts/quality/base_coverage.sh "$base_sha" build/baseline/coverage.json &&
         git diff --name-only --diff-filter=AM "$base_sha...HEAD" > build/changed.txt &&
+        git diff --name-status --find-renames -l0 --diff-filter=R "$base_sha...HEAD" > build/renamed.txt &&
         python3 scripts/quality/coverage_gate.py check --current build/coverage.json \
-            --baseline build/baseline/coverage.json --changed-files build/changed.txt
+            --baseline build/baseline/coverage.json --changed-files build/changed.txt --renamed-files build/renamed.txt
 }
 
 ui_check() {
@@ -80,13 +83,13 @@ ui_check() {
 
 check "e2e map" python3 scripts/quality/e2e_select.py validate
 check "scripts and workflows" scripts_check
-check "swift format" swift format lint --strict --recursive --parallel "${swift_dirs[@]}"
-check "swiftlint" swiftlint lint --strict
+check "swift format" swift format lint --strict --recursive --parallel apps/ios
+check "swiftlint" in_ios_app swiftlint lint --strict
 check "complexity" python3 scripts/quality/complexity.py
 check "duplication" npx --yes jscpd@5.4.4 --config .jscpd.json
 check "secrets" secrets_check
 check "build, unit tests, coverage" coverage_check
-check "dead code" periphery scan --skip-build --index-store-path build/DerivedData/Index.noindex/DataStore
+check "dead code" in_ios_app periphery scan --skip-build --index-store-path ../../build/DerivedData/Index.noindex/DataStore
 check "ui tests" ui_check
 
 echo

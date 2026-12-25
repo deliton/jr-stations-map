@@ -11,7 +11,7 @@ mode="$1"
 result="$2"
 shift 2
 
-project_dir="${PROJECT_DIR:-.}"
+project_dir="${PROJECT_DIR:-apps/ios}"
 device="${SIMULATOR:-iPhone 16}"
 derived_data="${DERIVED_DATA:-build/DerivedData}"
 source_packages="${SOURCE_PACKAGES:-$derived_data/SourcePackages}"

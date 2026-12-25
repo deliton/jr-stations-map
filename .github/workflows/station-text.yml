@@ -152,8 +152,8 @@ jobs:
           MODE: ${{ steps.choice.outputs.mode }}
           PART: ${{ steps.choice.outputs.part }}
         run: |
-          python scripts/data/build_db.py --data data --database JRStationsMap/Stations/jr-stations.sqlite
-          git add data/text JRStationsMap/Stations/jr-stations.sqlite
+          python scripts/data/build_db.py --data data --database database/jr-stations.sqlite
+          git add data/text database/jr-stations.sqlite
           if git diff --cached --quiet; then
             echo "Nothing changed in data/text or the database." >> "$GITHUB_STEP_SUMMARY"
             exit 0

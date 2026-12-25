@@ -33,6 +33,8 @@ enum FixtureDatabase {
             .deletingLastPathComponent()
             .deletingLastPathComponent()
             .deletingLastPathComponent()
+            .deletingLastPathComponent()
+            .deletingLastPathComponent()
             .appending(path: "scripts/data/schema.sql")
         return try String(contentsOf: url, encoding: .utf8)
     }
