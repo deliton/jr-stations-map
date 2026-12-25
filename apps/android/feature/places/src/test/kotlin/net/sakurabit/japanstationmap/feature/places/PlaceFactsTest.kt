@@ -16,7 +16,12 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [36])
 class PlaceFactsTest {
     private val sanyo = LocalizedText("山陽本線", "San'yō Line")
     private val ferry = PlaceStation(StationSample.kyotoSummary, walkMinutes = 0, ferryMinutes = 10)

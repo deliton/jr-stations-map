@@ -99,24 +99,17 @@ jobs:
             settings.dependencyResolutionManagement.repositories { maven { url = mirror } }
           }
           G
-      - name: Build
-        working-directory: apps/android
-        run: ./gradlew --console=plain :app:assembleDebug :app:assembleDebugAndroidTest
       - name: Phone
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          S=$ANDROID_HOME/cmdline-tools/latest/bin
-          $S/sdkmanager --install emulator platform-tools "system-images;android-35;default;x86_64" < /dev/null | tail -3
-          echo no | $S/avdmanager create avd -n lab -k "system-images;android-35;default;x86_64" -d pixel_6
-          $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect &
-          A=$ANDROID_HOME/platform-tools/adb
-          timeout 400 $A wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
-          bash .github/app-lab.sh
+          scripts/android-phone.sh
       - name: Pictures
         if: "!cancelled()"
         run: |
-          for p in lab/*.png; do
+          tail -20 build/android/phone/emulator.txt
+          grep -E "AndroidRuntime|FATAL|ANR in" build/android/phone/logcat.txt | tail -80 || true
+          for p in build/android/phone/pictures/*.png; do
             [ -f "$p" ] || continue
             convert "$p" -resize 36% -quality 70 "${p%.png}.jpg"
             echo "JPG $(basename "${p%.png}") $(base64 -w0 "${p%.png}.jpg")"
