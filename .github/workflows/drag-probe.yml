@@ -6,8 +6,12 @@ permissions:
   contents: read
 jobs:
   app:
-    runs-on: macos-15
-    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 80
     env:
       SOURCE_PACKAGES: build/SourcePackages
     steps:
