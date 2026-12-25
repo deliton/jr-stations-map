@@ -14,6 +14,7 @@ import net.sakurabit.japanstationmap.core.data.StationSample
 import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRTextScale
 import net.sakurabit.japanstationmap.core.design.LocalFontScale
+import net.sakurabit.japanstationmap.core.design.PreviewGround
 import net.sakurabit.japanstationmap.core.design.Shimmering
 import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.StationSkeletonPage
@@ -63,7 +64,7 @@ class StationSnapshotTest {
 
     @Test
     fun openMap() {
-        Snapshots.savePair(compose, "Station-Open-map", ground = JRColor.InkSurface) {
+        Snapshots.savePair(compose, "Station-Open-map", ground = PreviewGround.Ink) {
             Row(horizontalArrangement = Arrangement.spacedBy(Space.pt16)) {
                 OpenMapButton(StationSample.kyotoSummary, isOnDark = false)
                 OpenMapButton(StationSample.kyotoSummary, isOnDark = true)
