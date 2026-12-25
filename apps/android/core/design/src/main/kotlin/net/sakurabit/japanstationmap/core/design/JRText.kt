@@ -65,7 +65,7 @@ fun JRText(
     val fixedStyle = style.textStyle(color, fit.align)
     val textStyle = if (shrinks) fixedStyle.copy(lineHeight = frame.relativePitch.em) else fixedStyle
     val breaks = fit.maxLines > 1 && LineBreaks.apply(text)
-    val shown = if (breaks) remember(text) { LineBreaks.afterHyphens(text) } else text
+    val shown = if (breaks) remember(text) { LineBreaks.added(text) } else text
     val drawn = remember { DrawnText() }
     BasicText(
         text = shown,
