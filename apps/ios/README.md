@@ -5,17 +5,17 @@ The iPhone app, written in Swift and SwiftUI on Apple Maps. What it does is in t
 ## Screens
 
 <p align="center">
-  <img src="../../docs/screenshots/iphone/map.webp" width="160" alt="The map around Kyoto: JR lines in their own colors, nearby temples and shrines, and a card for Kyōto Station">
-  <img src="../../docs/screenshots/iphone/station.webp" width="160" alt="Nara Station: a photo, the opening year 1890 and its three JR lines">
-  <img src="../../docs/screenshots/iphone/history.webp" width="160" alt="The history of Kyōto Station: an introduction and a timeline that starts in 1877">
-  <img src="../../docs/screenshots/iphone/explore.webp" width="160" alt="Things to do near Saga-Arashiyama Station: a map, filters and photo cards with walking times">
+  <img src="../../docs/screenshots/iphone/map.webp" width="150" alt="The map around Kyoto: JR lines in their own colors, nearby temples and shrines, and a card for Kyōto Station">
+  <img src="../../docs/screenshots/iphone/station.webp" width="150" alt="Nara Station: a photo, the opening year 1890 and its three JR lines">
+  <img src="../../docs/screenshots/iphone/history.webp" width="150" alt="The history of Kyōto Station: an introduction and a timeline that starts in 1877">
+  <img src="../../docs/screenshots/iphone/explore.webp" width="150" alt="Things to do near Saga-Arashiyama Station: a map, filters and photo cards with walking times">
 </p>
 
 <p align="center">
-  <img src="../../docs/screenshots/iphone/place.webp" width="160" alt="Ujigami Shrine: photos, a button to open it in Google Maps, the walk from the station and its history">
-  <img src="../../docs/screenshots/iphone/line.webp" width="160" alt="The Yamanote Line: its loop drawn on a dark map, with the official lines it is made of">
-  <img src="../../docs/screenshots/iphone/search.webp" width="160" alt="Search results for &quot;kyoto&quot;: stations, lines and places">
-  <img src="../../docs/screenshots/iphone/map-japanese.webp" width="160" alt="The same map with the app in Japanese">
+  <img src="../../docs/screenshots/iphone/place.webp" width="150" alt="Ujigami Shrine: photos, a button to open it in Google Maps, the walk from the station and its history">
+  <img src="../../docs/screenshots/iphone/line.webp" width="150" alt="The Yamanote Line: its loop drawn on a dark map, with the official lines it is made of">
+  <img src="../../docs/screenshots/iphone/search.webp" width="150" alt="Search results for &quot;kyoto&quot;: stations, lines and places">
+  <img src="../../docs/screenshots/iphone/map-japanese.webp" width="150" alt="The same map with the app in Japanese">
 </p>
 
 The app follows the language of the phone, Japanese or English. The photos in these pictures are credited in [THIRD-PARTY.md](../../THIRD-PARTY.md#screenshots).
