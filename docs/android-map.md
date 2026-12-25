@@ -13,6 +13,8 @@ Apple Maps does not exist on Android, so `:feature:map` draws the base map with 
 
 Tags, pins and the ring of the selected station are pictures of the real components: `StampPress` draws each one once and hands it to the map.
 
+MapLibre starts a zoom only when two fingers move apart fast enough. `res/values/gestures.xml` sets that speed to zero, because the iPhone zooms at any speed. The same rule for turning the map, 40 degrees a second at some moment of the twist, is fixed in MapLibre's code and stays.
+
 A tap is found by `MapTouch`, not by the map, so it needs no wait for a double tap. The camera is one value, `MapSight`: `MapEngine` turns it into MapLibre's and back.
 
 ## The style

@@ -150,12 +150,22 @@ class HomeScreenTest {
         home()
         val before = checkNotNull(scene.sight).scale
         rule.runOnUiThread {
-            Fingers(rule.density.density, rule.activity::dispatchTouchEvent)
-                .pinch(PlanePoint(196.0, 370.0), from = 80.0, to = 240.0, millis = 2_000)
+            fingers().pinch(from = 80.0, to = 240.0, millis = 2_000)
         }
         rule.waitForIdle()
         assertTrue(checkNotNull(scene.sight).scale > before * 1.5)
         assertEquals(MapFixtures.KYOTO, selectedId)
+    }
+
+    private fun fingers() = Fingers(rule.density.density, PlanePoint(196.0, 370.0), rule.activity::dispatchTouchEvent)
+
+    @Test
+    fun aTwistTurnsTheMapAndShowsTheCompass() {
+        home()
+        rule.runOnUiThread { fingers().twist(degrees = 60.0, millis = 800) }
+        rule.waitForIdle()
+        assertTrue(abs(checkNotNull(scene.sight).heading) > 20)
+        rule.onNodeWithTag("map.compass").assertIsDisplayed()
     }
 
     @Test
