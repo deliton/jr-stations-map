@@ -1,52 +1,62 @@
 import MapKit
 import UIKit
-import UIKit.UIGestureRecognizerSubclass
 
-@MainActor
-final class MapCatchUp: UIGestureRecognizer {
+final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
     static let slack: CGFloat = 10
+
     private var start: CGPoint?
 
+    init(on map: MKMapView) {
+        super.init(target: nil, action: nil)
+        addTarget(self, action: #selector(track(_:)))
+        delegate = self
+        maximumNumberOfTouches = 1
+        cancelsTouchesInView = false
+        delaysTouchesEnded = false
+        map.addGestureRecognizer(self)
+    }
+
     static func watch(_ map: MKMapView) {
-        guard DragProbe.variant != "base" else { return }
-        guard !(map.gestureRecognizers ?? []).contains(where: { $0 is MapCatchUp }) else { return }
-        let catchUp = MapCatchUp(target: nil, action: nil)
-        catchUp.cancelsTouchesInView = false
-        catchUp.delaysTouchesEnded = false
-        map.addGestureRecognizer(catchUp)
-        for view in [map as UIView] + map.subviews {
-            for pan in view.gestureRecognizers ?? [] where String(describing: type(of: pan)) == "MKPanGestureRecognizer" {
-                pan.addTarget(catchUp, action: #selector(track))
-            }
-        }
+        guard map.gestureRecognizers?.contains(where: { $0 is MapCatchUp }) != true else { return }
+        _ = MapCatchUp(on: map)
     }
 
-    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
-        start = event.allTouches?.count == 1 ? touches.first?.location(in: nil) : nil
-        state = .failed
+    static func lost(from start: CGPoint, to here: CGPoint) -> CGPoint {
+        let travel = CGPoint(x: here.x - start.x, y: here.y - start.y)
+        let length = hypot(travel.x, travel.y)
+        guard length > slack * 2 else { return .zero }
+        let part = 1 - slack / length
+        return CGPoint(x: travel.x * part, y: travel.y * part)
     }
 
-    @objc func track(_ any: UIGestureRecognizer) {
-        guard let pan = any as? UIPanGestureRecognizer, let map = view as? MKMapView else { return }
-        let here = pan.location(in: nil)
-        let shift = pan.translation(in: nil)
-        if pan.state == .began, let start {
-            let travel = CGPoint(x: here.x - start.x, y: here.y - start.y)
-            let length = hypot(travel.x, travel.y)
-            DragProbe.log("PAN began travel \(Int(travel.x)) translation \(Int(shift.x)) camera \(map.centerCoordinate.longitude)")
-            guard length > Self.slack * 2 else { return }
-            let part = 1 - Self.slack / length
-            let lost = CGPoint(x: travel.x * part, y: travel.y * part)
-            if DragProbe.variant == "translation" {
-                pan.setTranslation(CGPoint(x: shift.x + lost.x, y: shift.y + lost.y), in: nil)
-            } else {
-                let middle = map.convert(map.centerCoordinate, toPointTo: map)
-                let next = CGPoint(x: middle.x - lost.x, y: middle.y - lost.y)
-                map.setCenter(map.convert(next, toCoordinateFrom: map), animated: false)
-            }
-            DragProbe.log("PAN gave back \(Int(lost.x)) camera \(map.centerCoordinate.longitude)")
-        } else {
-            DragProbe.log("PAN \(pan.state.rawValue) translation \(Int(shift.x)) at \(Int(here.x)) camera \(map.centerCoordinate.longitude)")
-        }
+    static func shift(_ map: MKMapView, by lost: CGPoint) {
+        guard lost != .zero else { return }
+        let middle = map.convert(map.centerCoordinate, toPointTo: map)
+        let next = CGPoint(x: middle.x - lost.x, y: middle.y - lost.y)
+        map.setCenter(map.convert(next, toCoordinateFrom: map), animated: false)
+    }
+
+    func land(at point: CGPoint, taps: Int) {
+        guard numberOfTouches == 0 else { return }
+        start = taps == 1 ? point : nil
+    }
+
+    @objc func track(_ pan: UIPanGestureRecognizer) {
+        guard pan.state == .began, let start, let map = view as? MKMapView else { return }
+        let lost = Self.lost(from: start, to: pan.location(in: map))
+        DragProbe.log("PAN lost \(lost) camera \(map.centerCoordinate.longitude)")
+        Self.shift(map, by: lost)
+        DragProbe.log("PAN now \(map.centerCoordinate.longitude)")
+    }
+
+    func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+        land(at: touch.location(in: view), taps: touch.tapCount)
+        return true
+    }
+
+    func gestureRecognizer(
+        _ recognizer: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer
+    ) -> Bool {
+        true
     }
 }

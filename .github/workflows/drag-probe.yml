@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        what: [stall]
+        what: [stall, stall2]
     runs-on: macos-15
     timeout-minutes: 75
     env:

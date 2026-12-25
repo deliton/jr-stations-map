@@ -7,23 +7,11 @@ final class MapHold {
 
     func letGo() {
         guard let window = anchor?.window else { return }
-        DragProbe.log("LETGO")
         for map in Self.maps(in: window) {
-            Self.release(map)
-            MapCatchUp.watch(map)
-            guard DragProbe.variant == "touch" else { continue }
-            guard !(map.gestureRecognizers ?? []).contains(where: { $0 is TouchWatch }) else { continue }
-            map.addGestureRecognizer(TouchWatch { [weak map] in if let map { Self.release(map) } })
-        }
-    }
-
-    static func release(_ map: MKMapView) {
-        for press in presses(on: map) {
-            if DragProbe.variant == "duration" {
-                press.minimumPressDuration = 86400
-            } else {
+            for press in Self.presses(on: map) {
                 press.isEnabled = false
             }
+            if DragProbe.variant == "own" { MapCatchUp.watch(map) }
         }
     }
 

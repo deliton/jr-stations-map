@@ -5,7 +5,7 @@ xcrun simctl bootstatus "$UDID" -b >/dev/null
 xcrun simctl spawn "$UDID" log stream --style compact --predicate 'eventMessage BEGINSWITH "JRPROBE"' > probe.txt 2>&1 &
 stream=$!
 T=JRStationsMapUITests
-if [ "$WHAT" = stall ]; then
+if [ "$WHAT" != suite ]; then
   scripts/quality/xcode.sh ui build/ui.xcresult $T/DragProbeUITests > run.log 2>&1
 else
   list=()
