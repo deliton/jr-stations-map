@@ -1,6 +1,10 @@
 package net.sakurabit.japanstationmap
 
 import android.graphics.Bitmap
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import net.sakurabit.japanstationmap.core.design.JRColor
 import org.junit.After
@@ -11,6 +15,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 
 private const val LINE = 3
+private const val SWIPES = 40
 
 @RunWith(AndroidJUnit4::class)
 class ButtonBarFlowTest {
@@ -64,12 +69,27 @@ class ButtonBarFlowTest {
         }
     }
 
+    private fun endOf(page: String): Rect {
+        var last: Rect? = null
+        repeat(SWIPES) {
+            phone.see(page).performTouchInput { swipeUp() }
+            phone.compose.waitForIdle()
+            if (phone.has(hasTestTag("screenCredits.toggle"))) {
+                val now = phone.rest { phone.frame("screenCredits.toggle") }
+                if (now == last) return now
+                last = now
+            }
+        }
+        error("$page has no end")
+    }
+
     @Test
     fun theEndOfEveryPageStandsAboveTheButtons() {
-        for (route in pages.keys - "credits") {
-            visit(route, "buttons-top")
-            phone.reach("screenCredits.toggle")
-            val end = phone.rest { phone.frame("screenCredits.toggle") }.bottom
+        for ((route, page) in pages - "credits") {
+            val name = "buttons-${route.substringBefore('/')}"
+            visit(route, name)
+            val end = endOf(page).bottom
+            phone.shoot("$name-end")
             val glass = phone.picture().height
             assertTrue("$route ends at $end of $glass", end <= glass - phone.buttonBar())
             phone.close()
