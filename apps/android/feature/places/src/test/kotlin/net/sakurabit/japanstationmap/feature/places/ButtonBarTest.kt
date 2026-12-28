@@ -43,10 +43,8 @@ class ButtonBarTest {
                 Box(Modifier.testTag("page")) { LocationPermissionScreen(onContinue = {}, isAnimated = false) }
             }
         }
-        val insets = WindowInsets.Builder()
-            .setInsets(WindowInsets.Type.navigationBars(), Insets.of(0, 0, 0, BAR * density))
-            .setInsets(WindowInsets.Type.tappableElement(), Insets.of(0, 0, 0, buttons * density))
-            .build()
+        val under = Insets.of(0, 0, 0, buttons * density)
+        val insets = WindowInsets.Builder().setInsets(WindowInsets.Type.tappableElement(), under).build()
         activity.runOnUiThread { activity.window.decorView.dispatchApplyWindowInsets(insets) }
         rule.waitForIdle()
         val pixels = rule.onNodeWithTag("page").captureToImage().toPixelMap()
