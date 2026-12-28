@@ -4,17 +4,22 @@ import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
 import android.view.Window
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.tappableElement
+import androidx.compose.foundation.layout.windowInsetsBottomHeight
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
@@ -32,6 +37,16 @@ val LocalScreenIsFront = compositionLocalOf { true }
 fun topInset(): Dp = WindowInsets.safeDrawing.asPaddingValues().calculateTopPadding()
 
 @Composable
+fun ButtonBarGround(color: Color, modifier: Modifier = Modifier) {
+    Box(
+        modifier
+            .fillMaxWidth()
+            .windowInsetsBottomHeight(WindowInsets.tappableElement)
+            .background(color)
+    )
+}
+
+@Composable
 fun ScreenChrome(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
@@ -41,6 +56,7 @@ fun ScreenChrome(
 ) {
     Box(modifier.semantics { isTraversalGroup = true }) {
         content()
+        ButtonBarGround(JRColor.BgPage.color, Modifier.align(Alignment.BottomCenter))
         JRIconButton(
             icon = JRIcons.Back,
             label = stringResource(R.string.design_back),

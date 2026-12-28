@@ -30,6 +30,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.hideFromAccessibility
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import net.sakurabit.japanstationmap.core.design.ButtonBarGround
 import net.sakurabit.japanstationmap.core.design.JRButton
 import net.sakurabit.japanstationmap.core.design.JRButtonKind
 import net.sakurabit.japanstationmap.core.design.JRColor
@@ -51,8 +52,11 @@ private const val MARK_SCALE = 1.6f
 fun LocationPermissionScreen(onContinue: () -> Unit, modifier: Modifier = Modifier, isAnimated: Boolean = true) {
     Column(modifier.fillMaxSize().background(JRColor.InkSurface.color)) {
         if (isAccessibilitySize()) {
-            Column(Modifier.fillMaxSize().padding(top = topInset()).verticalScroll(rememberScrollState())) {
-                PermissionPanel(onContinue, isAnimated, Modifier.padding(top = Space.pt24))
+            Box(Modifier.fillMaxSize()) {
+                Column(Modifier.fillMaxSize().padding(top = topInset()).verticalScroll(rememberScrollState())) {
+                    PermissionPanel(onContinue, isAnimated, Modifier.padding(top = Space.pt24))
+                }
+                ButtonBarGround(JRColor.InkSurface.color, Modifier.align(Alignment.BottomCenter))
             }
         } else {
             OnboardingMap(isAnimated, Modifier.fillMaxWidth().weight(1f))
