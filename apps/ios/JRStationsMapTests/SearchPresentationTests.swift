@@ -30,16 +30,10 @@ struct SearchPresentationTests {
         #expect(chips.map(\.name.japanese) == ["東海道本線", "奈良線"])
     }
 
-    @Test(arguments: [
-        ("temple", "寺院", "Temple"), ("shrine", "神社", "Shrine"), ("castle", "城", "Castle"),
-        ("garden", "庭園", "Garden"), ("museum", "博物館", "Museum"), ("food", "グルメ", "Food"),
-        ("view", "展望", "Viewpoint"), ("park", "公園", "Park"), ("nature", "自然", "Nature"),
-        ("onsen", "温泉", "Onsen"), ("leisure", "レジャー", "Leisure"), ("roadside", "道の駅", "Roadside station"),
-        ("historic", "史跡", "Historic site"), ("other", "スポット", "Place"),
-    ])
-    func aPlaceIsNamedForWhatItIs(category: String, japanese: String, english: String) {
+    @Test(arguments: PlaceFacts.categories.keys.sorted() + ["other"])
+    func aPlaceHasTheSameKindAsOnItsOwnPage(category: String) {
         let hit = PlaceSearchHit(id: "P1", category: category, name: PreviewData.kyotoSummary.name, city: nil)
-        #expect(SearchMeta.place(hit) == LocalizedText(japanese: japanese, english: english))
+        #expect(SearchMeta.place(hit) == PlaceFacts.category(category))
     }
 
     @Test func placeMetaAddsTheCityWhenKnown() {
