@@ -24,25 +24,8 @@ enum SearchMeta {
         return lines.map { RailLine($0) }.filter { seen.insert($0.id).inserted }
     }
 
-    static func category(_ data: String) -> LocalizedText {
-        switch data {
-        case "view": LocalizedText(japanese: "展望", english: "View")
-        case "food": LocalizedText(japanese: "グルメ", english: "Food")
-        case "museum": LocalizedText(japanese: "博物館", english: "Museum")
-        case "shrine": LocalizedText(japanese: "神社", english: "Shrine")
-        case "castle": LocalizedText(japanese: "城", english: "Castle")
-        case "garden": LocalizedText(japanese: "庭園", english: "Garden")
-        default: LocalizedText(japanese: "寺院", english: "Temple")
-        }
-    }
-
     static func place(_ hit: PlaceSearchHit) -> LocalizedText {
-        let kind = category(hit.category)
-        guard let city = hit.city else { return kind }
-        return LocalizedText(
-            japanese: "\(kind.japanese) · \(city.japanese)",
-            english: "\(kind.english) · \(city.english)"
-        )
+        PlaceFacts.joined([PlaceFacts.category(hit.category)] + [hit.city].compactMap { $0 })
     }
 }
 

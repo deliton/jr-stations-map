@@ -66,6 +66,19 @@ final class SearchUITests: XCTestCase {
     }
 
     @MainActor
+    func testAParkIsNotCalledATemple() throws {
+        let app = AppLaunch.app()
+        app.launch()
+        let field = openSearch(in: app)
+        field.typeText("yoyogi park")
+        let park = AppLaunch.button(in: app, containing: "Yoyogi Park")
+        XCTAssertTrue(park.waitForExistence(timeout: 10))
+        XCTAssertTrue(park.label.contains("Park · "))
+        XCTAssertFalse(park.label.contains("Temple"))
+        AppLaunch.attach(app, named: "Search results for a park", to: self)
+    }
+
+    @MainActor
     func testStationResultsNameTheirLines() throws {
         let app = AppLaunch.app()
         app.launch()

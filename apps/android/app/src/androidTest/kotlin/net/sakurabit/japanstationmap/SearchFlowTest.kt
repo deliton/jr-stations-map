@@ -74,4 +74,16 @@ class SearchFlowTest {
         open("Tō-ji Temple")
         phone.see("place.Q1046403")
     }
+
+    @Test
+    fun aParkAndAnOnsenAreNotCalledTemples() {
+        phone.start()
+        search("yoyogi park")
+        val park = phone.words(phone.see(result("Yoyogi Park")))
+        assertTrue(park, "Park · " in park && "Temple" !in park)
+        search("beppu onsen")
+        val onsen = phone.words(phone.see(result("Beppu Onsen")))
+        assertTrue(onsen, "Onsen · " in onsen && "Temple" !in onsen)
+        phone.shoot("search-onsen")
+    }
 }

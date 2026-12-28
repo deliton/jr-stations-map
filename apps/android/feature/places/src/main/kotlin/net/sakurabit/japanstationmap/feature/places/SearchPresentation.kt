@@ -29,17 +29,8 @@ object SearchMeta {
         openStreetMap = results.places.any { it.id.startsWith(ScreenCredits.OPEN_STREET_MAP_PREFIX) }
     )
 
-    fun category(data: String): LocalizedText = when (data) {
-        "view" -> LocalizedText("展望", "View")
-        "food" -> LocalizedText("グルメ", "Food")
-        "museum" -> LocalizedText("博物館", "Museum")
-        "shrine" -> LocalizedText("神社", "Shrine")
-        "castle" -> LocalizedText("城", "Castle")
-        "garden" -> LocalizedText("庭園", "Garden")
-        else -> LocalizedText("寺院", "Temple")
-    }
-
-    fun place(hit: PlaceSearchHit): LocalizedText = PlaceFacts.joined(listOfNotNull(category(hit.category), hit.city))
+    fun place(hit: PlaceSearchHit): LocalizedText =
+        PlaceFacts.joined(listOfNotNull(PlaceFacts.category(hit.category), hit.city))
 }
 
 data class SearchTitles(val stations: String, val lines: String, val places: String)

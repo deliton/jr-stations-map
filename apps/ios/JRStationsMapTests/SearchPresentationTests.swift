@@ -31,12 +31,15 @@ struct SearchPresentationTests {
     }
 
     @Test(arguments: [
-        ("view", "View"), ("food", "Food"), ("museum", "Museum"), ("shrine", "Shrine"), ("castle", "Castle"),
-        ("garden", "Garden"), ("temple", "Temple"), ("other", "Temple"),
+        ("temple", "寺院", "Temple"), ("shrine", "神社", "Shrine"), ("castle", "城", "Castle"),
+        ("garden", "庭園", "Garden"), ("museum", "博物館", "Museum"), ("food", "グルメ", "Food"),
+        ("view", "展望", "Viewpoint"), ("park", "公園", "Park"), ("nature", "自然", "Nature"),
+        ("onsen", "温泉", "Onsen"), ("leisure", "レジャー", "Leisure"), ("roadside", "道の駅", "Roadside station"),
+        ("historic", "史跡", "Historic site"), ("other", "スポット", "Place"),
     ])
-    func placeCategoriesHaveANameInBothLanguages(category: String, english: String) {
-        #expect(SearchMeta.category(category).english == english)
-        #expect(!SearchMeta.category(category).japanese.isEmpty)
+    func aPlaceIsNamedForWhatItIs(category: String, japanese: String, english: String) {
+        let hit = PlaceSearchHit(id: "P1", category: category, name: PreviewData.kyotoSummary.name, city: nil)
+        #expect(SearchMeta.place(hit) == LocalizedText(japanese: japanese, english: english))
     }
 
     @Test func placeMetaAddsTheCityWhenKnown() {
@@ -44,7 +47,7 @@ struct SearchPresentationTests {
         let hit = PlaceSearchHit(id: "P1", category: "temple", name: city, city: city)
         #expect(SearchMeta.place(hit) == LocalizedText(japanese: "寺院 · 京都市南区", english: "Temple · Minami-ku, Kyoto"))
         let bare = PlaceSearchHit(id: "P2", category: "view", name: city, city: nil)
-        #expect(SearchMeta.place(bare).english == "View")
+        #expect(SearchMeta.place(bare).english == "Viewpoint")
         #expect(SearchResult(place: bare).route == .place("P2"))
     }
 

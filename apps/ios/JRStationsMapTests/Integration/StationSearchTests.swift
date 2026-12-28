@@ -41,6 +41,17 @@ struct StationSearchTests {
         #expect(tower.city?.english == "Shimogyō-ku, Kyoto")
     }
 
+    @Test(arguments: [
+        ("代々木公園", "Park"), ("相模湖", "Nature"), ("別府温泉", "Onsen"), ("海遊館", "Leisure"),
+        ("三内丸山遺跡", "Historic site"),
+    ])
+    func placesSayWhatTheyAre(name: String, kind: String) async throws {
+        let results = try await StationLibrary.bundled().search(name)
+        let place = try #require(results.places.first { $0.name.japanese == name })
+        let city = try #require(place.city?.english)
+        #expect(SearchResult(place: place).meta.english == "\(kind) · \(city)")
+    }
+
     @Test func nothingMatchesNonsense() async throws {
         let results = try await StationLibrary.bundled().search("zzzzqx")
         #expect(results.stations.isEmpty && results.lines.isEmpty && results.places.isEmpty)
