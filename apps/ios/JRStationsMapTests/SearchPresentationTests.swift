@@ -30,13 +30,10 @@ struct SearchPresentationTests {
         #expect(chips.map(\.name.japanese) == ["東海道本線", "奈良線"])
     }
 
-    @Test(arguments: [
-        ("view", "View"), ("food", "Food"), ("museum", "Museum"), ("shrine", "Shrine"), ("castle", "Castle"),
-        ("garden", "Garden"), ("temple", "Temple"), ("other", "Temple"),
-    ])
-    func placeCategoriesHaveANameInBothLanguages(category: String, english: String) {
-        #expect(SearchMeta.category(category).english == english)
-        #expect(!SearchMeta.category(category).japanese.isEmpty)
+    @Test(arguments: PlaceFacts.categories.keys.sorted() + ["other"])
+    func aPlaceHasTheSameKindAsOnItsOwnPage(category: String) {
+        let hit = PlaceSearchHit(id: "P1", category: category, name: PreviewData.kyotoSummary.name, city: nil)
+        #expect(SearchMeta.place(hit) == PlaceFacts.category(category))
     }
 
     @Test func placeMetaAddsTheCityWhenKnown() {
@@ -44,7 +41,7 @@ struct SearchPresentationTests {
         let hit = PlaceSearchHit(id: "P1", category: "temple", name: city, city: city)
         #expect(SearchMeta.place(hit) == LocalizedText(japanese: "寺院 · 京都市南区", english: "Temple · Minami-ku, Kyoto"))
         let bare = PlaceSearchHit(id: "P2", category: "view", name: city, city: nil)
-        #expect(SearchMeta.place(bare).english == "View")
+        #expect(SearchMeta.place(bare).english == "Viewpoint")
         #expect(SearchResult(place: bare).route == .place("P2"))
     }
 

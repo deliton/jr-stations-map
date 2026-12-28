@@ -1,9 +1,12 @@
 package net.sakurabit.japanstationmap.feature.places
 
+import java.io.File
+import kotlinx.coroutines.test.runTest
 import net.sakurabit.japanstationmap.core.data.LineSample
 import net.sakurabit.japanstationmap.core.data.LocalizedText
 import net.sakurabit.japanstationmap.core.data.PlaceSearchHit
 import net.sakurabit.japanstationmap.core.data.SearchResults
+import net.sakurabit.japanstationmap.core.data.StationLibrary
 import net.sakurabit.japanstationmap.core.data.TravelDistance
 import net.sakurabit.japanstationmap.core.design.CreditLine
 import org.junit.Assert.assertEquals
@@ -48,20 +51,39 @@ class SearchPresentationTest {
     }
 
     @Test
-    fun placeCategoriesHaveANameInBothLanguages() {
+    fun aPlaceIsNamedForWhatItIs() {
         val names = mapOf(
-            "view" to "View",
-            "food" to "Food",
-            "museum" to "Museum",
-            "shrine" to "Shrine",
-            "castle" to "Castle",
-            "garden" to "Garden",
-            "temple" to "Temple",
-            "other" to "Temple"
+            "temple" to LocalizedText("寺院", "Temple"),
+            "shrine" to LocalizedText("神社", "Shrine"),
+            "castle" to LocalizedText("城", "Castle"),
+            "garden" to LocalizedText("庭園", "Garden"),
+            "museum" to LocalizedText("博物館", "Museum"),
+            "food" to LocalizedText("グルメ", "Food"),
+            "view" to LocalizedText("展望", "Viewpoint"),
+            "park" to LocalizedText("公園", "Park"),
+            "nature" to LocalizedText("自然", "Nature"),
+            "onsen" to LocalizedText("温泉", "Onsen"),
+            "leisure" to LocalizedText("レジャー", "Leisure"),
+            "roadside" to LocalizedText("道の駅", "Roadside station"),
+            "historic" to LocalizedText("史跡", "Historic site"),
+            "other" to LocalizedText("スポット", "Place")
         )
-        for ((category, english) in names) {
-            assertEquals(english, SearchMeta.category(category).english)
-            assertTrue(SearchMeta.category(category).japanese.isNotEmpty())
+        for ((category, name) in names) assertEquals(category, name, SearchMeta.place(hit("P1", category)))
+    }
+
+    @Test
+    fun theDatabaseAnswersWithTheKindOfEachPlace() = runTest {
+        val library = StationLibrary(File(checkNotNull(System.getProperty("jr.database"))))
+        val kinds = mapOf(
+            "代々木公園" to "Park",
+            "相模湖" to "Nature",
+            "別府温泉" to "Onsen",
+            "海遊館" to "Leisure",
+            "三内丸山遺跡" to "Historic site"
+        )
+        for ((name, kind) in kinds) {
+            val found = library.search(name).places.first { it.name.japanese == name }
+            assertEquals(name, "$kind · ${found.city?.english}", SearchFindings.place(found).meta.english)
         }
     }
 
@@ -70,7 +92,7 @@ class SearchPresentationTest {
         val whole = LocalizedText("寺院 · 京都市南区", "Temple · Minami-ku, Kyoto")
         assertEquals(whole, SearchMeta.place(hit("P1", "temple", city)))
         val bare = hit("P2", "view")
-        assertEquals("View", SearchMeta.place(bare).english)
+        assertEquals("Viewpoint", SearchMeta.place(bare).english)
         assertEquals("place/P2", SearchFindings.place(bare).id)
     }
 
