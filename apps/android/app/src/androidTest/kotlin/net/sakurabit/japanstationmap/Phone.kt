@@ -13,6 +13,7 @@ import android.net.ConnectivityManager
 import android.os.Bundle
 import android.os.LocaleList
 import android.os.ParcelFileDescriptor
+import android.view.WindowInsets
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.semantics.SemanticsNode
@@ -97,6 +98,27 @@ class Phone : TestRule {
     fun write(scale: Float) = run("settings put system font_scale $scale")
 
     fun animate(isOn: Boolean) = run("settings put global animator_duration_scale ${if (isOn) 1 else 0}")
+
+    fun darken(isOn: Boolean) = run("cmd uimode night ${if (isOn) "yes" else "no"}")
+
+    fun navigate(withButtons: Boolean) {
+        val kind = if (withButtons) "threebutton" else "gestural"
+        run("cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.$kind")
+        val end = System.currentTimeMillis() + WAIT
+        while ((shell("settings get secure navigation_mode").trim() == "0") != withButtons) {
+            check(System.currentTimeMillis() < end) { "the phone did not change to $kind" }
+            Thread.sleep(PAUSE)
+        }
+    }
+
+    fun buttonBar(): Int {
+        var height = 0
+        checkNotNull(screen).onActivity {
+            val insets = it.window.decorView.rootWindowInsets
+            height = insets.getInsets(WindowInsets.Type.navigationBars()).bottom
+        }
+        return height
+    }
 
     fun described(text: String): AndroidRect {
         val end = System.currentTimeMillis() + 2 * WAIT

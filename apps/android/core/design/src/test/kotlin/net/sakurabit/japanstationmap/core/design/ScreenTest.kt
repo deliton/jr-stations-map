@@ -4,6 +4,7 @@ import android.graphics.Bitmap
 import android.graphics.Insets
 import android.view.WindowInsets as PhoneInsets
 import androidx.activity.ComponentActivity
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -176,6 +177,42 @@ class ScreenTest {
         activity.runOnUiThread { activity.window.decorView.dispatchApplyWindowInsets(insets) }
         rule.waitForIdle()
         assertEquals(50f, rule.onNodeWithTag("screen.back").getUnclippedBoundsInRoot().top.value, 0.5f)
+    }
+
+    private fun edgeOfThePage(isDark: Boolean, buttons: Int): Color {
+        val activity = rule.activity
+        activity.runOnUiThread { WindowCompat.enableEdgeToEdge(activity.window) }
+        rule.setContent {
+            CompositionLocalProvider(LocalDarkMode provides isDark) {
+                ScreenChrome({}, Modifier.testTag("page")) { Box(Modifier.fillMaxSize().background(Color.Red)) }
+            }
+        }
+        val density = activity.resources.displayMetrics.density.toInt()
+        val insets = PhoneInsets.Builder()
+            .setInsets(PhoneInsets.Type.navigationBars(), Insets.of(0, 0, 0, 48 * density))
+            .setInsets(PhoneInsets.Type.tappableElement(), Insets.of(0, 0, 0, buttons * density))
+            .build()
+        activity.runOnUiThread { activity.window.decorView.dispatchApplyWindowInsets(insets) }
+        rule.waitForIdle()
+        val pixels = rule.onNodeWithTag("page").captureToImage().toPixelMap()
+        assertEquals(Color.Red, pixels[pixels.width / 2, pixels.height - 49 * density])
+        val edge = (1..47).map { pixels[pixels.width / 2, pixels.height - it * density] }.toSet()
+        return edge.single()
+    }
+
+    @Test
+    fun thePageDoesNotRunBehindThePhonesButtons() {
+        assertEquals(Color(JRColor.BgPage.light), edgeOfThePage(isDark = false, buttons = 48))
+    }
+
+    @Test
+    fun theButtonsStandOnTheDarkPageToo() {
+        assertEquals(Color(JRColor.BgPage.dark), edgeOfThePage(isDark = true, buttons = 48))
+    }
+
+    @Test
+    fun thePageRunsToTheEdgeWhenThePhoneHasNoButtons() {
+        assertEquals(Color.Red, edgeOfThePage(isDark = false, buttons = 0))
     }
 
     @Test
